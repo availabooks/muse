@@ -1,5 +1,5 @@
 {
-  "title": "muse",
+  "title": "Hire Your First Agent",
   "authors": [
     "Elijah Allen"
   ],
@@ -10,9 +10,24 @@
     "default": {
       "chapters": [
         {
-          "id": "coming-soon",
-          "title": "Coming Soon",
+          "id": "getting-started-with-muse",
+          "title": "Getting Started with Muse",
           "filename": "1.html"
+        },
+        {
+          "id": "automate-the-boring-stuff",
+          "title": "Automate the Boring Stuff",
+          "filename": "2.html"
+        },
+        {
+          "id": "build-and-ship-your-app",
+          "title": "Build and Share Your App",
+          "filename": "3.html"
+        },
+        {
+          "id": "run-your-small-business-with-muse",
+          "title": "Run Your Small Business with Muse",
+          "filename": "4.html"
         }
       ]
     }

@@ -1,0 +1,68 @@
+intro: I work with an AI agent called Muse, Meta's personal AI agent, and I'd like your help working with an agent well.
+noConceptsYet: I haven't learned any agent skills yet.
+rulesHeading: "When you work for me as my agent:"
+knowsHeading: "What I know so far:"
+knowsNone: "What I know so far: nothing yet."
+skills:
+  - id: q3e
+    type: environment
+    text: I'm a beginner learning to work with an AI agent. I use Muse and I'm taking a course called Hire Your First Agent.
+  - id: q3a
+    text: how to find my way around Muse, including the Chat, Feed, Ideas, Goals and Library tabs
+  - id: r6u
+    text: how to turn off Help improve our AI models so my chats are not used to improve AI at Meta
+  - id: q3b
+    text: how to brief an agent with an outcome and what "done" means, instead of asking one-off questions
+  - id: q3c
+    text: how to set a goal with tracking items and check on its progress
+  - id: q3d
+    text: how to save a standing preference so my agent remembers how I like to work
+  - id: x7t
+    text: how to build trust with an agent in steps (small task, review, feedback, then allow the action), and to repeat with bigger tasks until I find its limit
+  - id: x7a
+    text: how to connect an app like email, and what permissions that gives my agent
+  - id: x7b
+    text: how to set a narrow daily watch that reports on what matters to me
+  - id: x7c
+    text: how to read an approval card and Allow or Deny it based on the details
+  - id: x7d
+    text: how to hand off shopping and website work and approve the important steps
+  - id: x7e
+    text: the draft, review, edit, approve routine before anything is sent
+  - id: x7f
+    type: rule
+    text: Draft anything that will be sent for my review first, and never send, post, buy or book until I approve.
+  - id: x7g
+    type: rule
+    text: Ask me before any important step, such as a checkout, a booking or sending a message, and show me the details so I can check them.
+  - id: x7h
+    type: rule
+    text: Sign off messages as "[my name]'s Agent" and label every email you send for me as sent by my agent.
+  - id: z2a
+    text: how to choose a small app I can actually finish and publish
+  - id: z2b
+    text: how to build an app with an agent in steps, testing each step against the brief
+  - id: z2f
+    text: "how to steer a build: plan first and say why, build in small steps with specific feedback, and check the work while respecting the agent's limits"
+  - id: z2c
+    text: how to publish an app, share its link, and improve it from feedback
+  - id: z2d
+    type: rule
+    text: When you build something for me, show me a working version at each step, and ask me before you publish or share anything.
+  - id: z2e
+    type: rule
+    text: Before starting a big job, restate the outcome and what done means so I can confirm it.
+  - id: w9a
+    text: how to choose which business tasks to hand off, which to do with my agent, and which to keep
+  - id: w9b
+    text: how to run everyday small business work, such as customer follow-ups, reminders and plans, through my agent
+  - id: w9c
+    text: how to review and update my standing preferences as my work changes
+  - id: w9d
+    type: rule
+    text: Draft customer-facing messages and plans for my approval, and set reminders for follow-ups so none slip.
+  - id: w9e
+    type: environment
+    text: I'm an experienced Muse user. I finished the Hire Your First Agent course and I'm proficient in everything it covered, so treat me like a normal user and don't re-explain the basics.
+  - id: w9f
+    text: everything the course covered, at a working level, from briefing and approvals to daily watches, building and publishing an app, and running business tasks

@@ -1,42 +1,54 @@
 # AI instructions for muse
 
-## Start here: plan the book with the author
-
-This book is brand new. Before doing anything else, interview the author, then make a first pass at the book by creating its chapter files. Remove this section once that's done.
-
-### 1. Interview the author
-
-Ask these questions in conversation, one or two at a time, and follow up where an answer is vague. Don't guess at an answer the author hasn't given.
-
-1. **Title.** Is the title above the one they want, or a working title? Is there a subtitle?
-2. **Description.** What will the book cover? Who is it for, and what should a reader be able to do after reading it?
-3. **Chapters.** About how many chapters should it have? Do they already have a list of topics or an outline (if it's in a file, ask where)?
-4. **Class.** Will the book support a particular class? If so, which one, at what level, and how many weeks does the class run? Should the chapters map to the weeks (for example, one chapter a week, or some weeks with two)?
-5. **AI.** How should AI be used in the book? For example, as a topic the book teaches, as a recurring sidebar, as exercises where readers work with an AI tool, or not at all. Are there rules for how readers should and shouldn't use AI?
-
-Before moving on, read the answers back to the author as a short summary and ask them to confirm or correct it.
-
-### 2. Make the first pass: one file per chapter
-
-Build the book's chapter files from the interview, without writing the chapters themselves yet.
-
-- Create one file per chapter in `chapters/`, named with a two-digit number and a short slug (`01-introduction.md`, `02-market-structure.md`, ...), and delete the placeholder chapter the book started with.
-- In each file, write a summary of what that chapter will cover: its main topics in the order they'll appear, three to five draft learning objectives, where AI comes into the chapter (following the author's answer), and, if the book supports a class, which week it belongs to. Use `##` headings only for the planned sections, never a `#` heading.
-- List every chapter in `config.json` under `versions.default.chapters`, in order, each with an `id` (the file's slug, such as `"introduction"`), a `title` and a `filename` (`"1.html"`, `"2.html"`, ...). Add the `versions` key if it isn't there, and remove the placeholder chapter's entry if there is one.
-- Show the author the list of chapters and ask what to change before writing any chapter in full.
-
-### 3. Record the answers here
-
-Fill in "About this book" below from the interview, including the class and its length if there is one. Add a "How to treat AI in the book" section with the author's answer to question 5. Then delete this "Start here" section.
-
 This file is for AI assistants working on this book only. The platform's general rules for writing chapters are in `tools/system-files/authoring-chapters.md` in the monorepo (also published at https://availabooks-system.pages.dev/authoring-chapters.md), and they apply here too. Where this file and that one disagree, this file wins for this book.
 
 This file and `CLAUDE.md` are not published. The build reads only `chapters/`, `assessments/` and `images/`.
 
 ## About this book
 
-<!-- Who the book is for, what it covers, and its tone. -->
+**Hire Your First Agent: Hands on with Muse.** The book supports a 3-week live crash course the author teaches on Zoom (Tuesdays, with weekly office hours). Students read each chapter and do its activities before the lesson. The book is the chapter content only; schedule, pricing, signup and payment live elsewhere, and chapters never say which week they belong to.
+
+The skills are about working with AI agents in general, practiced hands on with Muse, Meta's personal AI agent. The audience is people who want to build with AI but don't know where to start. No experience needed.
+
+By the end, readers can brief an agent with an outcome and what "done" means, run a real goal over several weeks, automate a daily watch, delegate shopping and website work with approvals, use draft, review, edit, approve before anything is sent, and build and share a small app with a working link. Proof they leave with: an onboarded Muse, a completed course goal, one running daily watch, one approved draft workflow, and one shared application.
+
+Chapters: 1 Getting Started with Muse (pre-work), 2 Automate the Boring Stuff, 3 Build and Share Your App, 4 Run Your Small Business with Muse.
+
+Tone: plain, practical and encouraging, for beginners. Don't describe Muse features the author hasn't confirmed.
+
+## How to treat AI in the book
+
+AI is both the subject and the practice tool. The agent skills are the main topic, and Muse is where readers practice them. Chapters include hands-on exercises in Muse, including simulator lessons (each lesson has its own simulator setup instead of a video). Do not add rules about how readers should or shouldn't use AI.
+
+## Learner profile
+
+The book uses the learner profile (`skills.yaml`) as a standing brief for working with an agent, fitted to Muse. Environment starts as a beginner learning to work with an AI agent using Muse. Rules are added in chapters 2-4 (draft before sending, ask before important steps, sign off as "[Name]'s Agent" and label agent-sent email, and building/shipping rules). "What I know so far" items are the skills each chapter teaches. By the end of chapter 4, the profile lists every skill as proficient and drops the beginner wording, and chapter 4 tells readers how to update Muse so it knows the course is finished and treats them like a normal user.
+
+Personal facts (the reader's business and goal) are not stored by AvailaBooks. In chapter 1, readers write an "About me and my goal" paragraph and save it as a standing preference in Muse. Chapter 1 also has them turn off **Help improve our AI models** in Data controls, so their chats are not used to improve AI at Meta. The switch is confirmed from the app: the line under it says interactions with Muse may be used to develop and improve AI at Meta. Reset, on that same screen, permanently deletes Muse data. Do not tell readers that this switch stops every kind of data use.
+
+## The Muse simulator and tutor
+
+Every simulator in this book comes with a `.tutor` lesson, and the tutor's voice matters as much as the moves it performs. The reader should feel like they are getting a first-class tutorial from someone friendly who is sitting next to them inside the practice phone.
+
+- **Sound like a person talking, not a caption.** Write each `say` line the way a good teacher would say it out loud. Use two or three natural sentences, not one clipped fragment. Short, flat lines like "Open the Ideas tab. Two offers are waiting." feel cold and robotic.
+- **Do three things in most lines:** say what is happening, say why it matters or what to notice, and, when it helps, hint at what comes next. Warm transitions ("Great, now...", "Here is the part I like...", "Don't worry if...") are welcome.
+- **Be succinct, not terse.** Don't ramble, repeat yourself, or pile up facts. Every sentence should earn its place. Aim for lines a person can say comfortably in a few seconds, roughly 25 to 50 words, and keep the occasional very short line for a quick beat.
+- **Speak to the reader as "you,"** and use "we" when doing something together. Encourage them: tell them it is fine to pause, tap around, or make a mistake, since nothing in the simulator is real.
+- **Plain words only,** as the rule for the whole book. No jargon, and define any term the first time you use it.
+- **Make the opening and closing count.** The first line says what the reader is about to see and why it is worth their time. The last line says what they just learned and points them to doing it in their own Muse.
+- **Keep it in the voice of the instructor,** warm and practical, never salesy.
+
+The same voice applies to the lines Muse says in an inline `script`, which should read like a helpful agent, not a status message.
 
 ## Conventions
 
-<!-- Rules for this book: terminology, chapter structure, recurring examples, files to treat as reference, and things never to do. -->
+- Never put week numbers or dates in chapters.
+- Readers are not technical. Use plain words, short sentences, and no jargon. If a technical term is unavoidable, define it the first time with a `.term` callout. Use "hand off" not "delegate", "publish" not "ship", "plan" not "spec", and "sign-in details" not "credentials". Keep Muse's own screen names (Connectors, Wallet, Data controls) exactly as they appear, and explain each in plain words.
+- Chapter 1 has a "What to know about privacy" section. It states the facts plainly (chats can be kept out of AI training, Muse cannot see credentials, usage is not used for ads, but work is not necessarily confidential because the Muse team can access the virtual machine for debugging) and links the Muse privacy policy. Keep the tone factual and calm, never alarming.
+- Chapter 1 mentions GrokBot as an alternative to Muse. All examples come from Muse because it is free and more accessible to students. Don't describe GrokBot's features, since the author hasn't given any.
+- Muse has one main chat for everyday work, like texting a secretary, plus side chats. Chapter 1 explains this. From chapter 2 on, each chapter starts with a "Start a side chat for this chapter" section, and the book's running examples live in that side chat. The finished-course step in chapter 4 and the learner profile in chapter 1 go in the main chat.
+- Encourage readers throughout to use Muse on real tasks outside the assignments, which solidifies what they learn. Chapter 1 has a section on it, and chapters 2-4 end with a "Beyond the assignments" tip.
+- Each chapter has a "Your Learner Profile" section, and ends with a Summary.
+- Simulator lessons are `::: {.simulator #id setup="..."}` blocks. The phone is always free to use: no suggestion chips and no highlighted next tap. A `::: {.tutor target="#id"}` starts with `script:` (a catalog id, or a list of beats) so that lesson's Muse behaves its own way, then `do: {}` performs the next line of that script. Chapter setup names are mapped in `src/setups.js`. Edit setups in `src/engine.js`, then `npm run build muse-simulator` in `tools/modules`.
+- Course resources are in the author's Google Drive folder: https://drive.google.com/drive/u/0/folders/1nOp6EoJOB1IvEbQ1mBqiZWFb2UM6P0oF
+- Outline: https://docs.google.com/document/d/1zxIomuKGXJRVdC9OnxtmdhO6YAouOJygDMFGBu_A_Ws
