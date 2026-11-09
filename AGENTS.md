@@ -12,7 +12,14 @@ The skills are about working with AI agents in general, practiced hands on with 
 
 By the end, readers can brief an agent with an outcome and what "done" means, run a real goal over several weeks, automate a daily watch, delegate shopping and website work with approvals, use draft, review, edit, approve before anything is sent, and build and share a small app with a working link. Proof they leave with: an onboarded Muse, a completed course goal, one running daily watch, one approved draft workflow, and one shared application.
 
-Chapters: 1 Getting Started with Muse (pre-work), 2 Automate the Boring Stuff, 3 Build and Share Your App, 4 Run Your Small Business with Muse.
+Chapters: 1 Getting Started with Muse (pre-work), 2 Automate the Boring Stuff, 3 Build and Share Your App, 4 Running the Business of Life. Appendix A, Watch a Real Build, holds the replay of the chat the author used to build the simulator; Chapter 3 links to it. The appendix has no Learner Profile or Summary section.
+
+Outline (current): https://docs.google.com/document/d/1q8mJB44je7kAMQRtbwwpMm9qRe6o8txw-zSXCOekzic. It also has the source page on Spaces for Chapter 3.
+
+- Chapter 1 opens with Welcome (and a "How to use this book" subsection covering the learner profile and simulators), then "Why we are using Muse" with an "Other agents you could use" subsection. Setting up Muse gives the author's referral code, S7Y8KZ, which gives students 1 billion tokens that never expire; say plainly that it is the author's code.
+- Chapter 2 opens with "The Importance of Critical Thinking": checking an agent's work instead of trusting it because it sounds sure.
+- Chapter 3 teaches Spaces. A Space is a page or small app Muse builds and keeps in the Library. A page can be published to a public link (approved every time, including updates; a published page is a snapshot). An app that stores information cannot be made public; students show it in class or share screenshots. Deleting a Space is permanent. Never promise that every Space can get a public link.
+- Chapter 4 is about the "business of life": a small business, a job, a household, a club or a volunteer group, not only a business.
 
 Tone: plain, practical and encouraging, for beginners. Don't describe Muse features the author hasn't confirmed.
 
@@ -44,11 +51,13 @@ The same voice applies to the lines Muse says in an inline `script`, which shoul
 
 - Never put week numbers or dates in chapters.
 - Readers are not technical. Use plain words, short sentences, and no jargon. If a technical term is unavoidable, define it the first time with a `.term` callout. Use "hand off" not "delegate", "publish" not "ship", "plan" not "spec", and "sign-in details" not "credentials". Keep Muse's own screen names (Connectors, Wallet, Data controls) exactly as they appear, and explain each in plain words.
-- Chapter 1 has a "What to know about privacy" section. It states the facts plainly (chats can be kept out of AI training, Muse cannot see credentials, usage is not used for ads, but work is not necessarily confidential because the Muse team can access the virtual machine for debugging) and links the Muse privacy policy. Keep the tone factual and calm, never alarming.
-- Chapter 1 mentions GrokBot as an alternative to Muse. All examples come from Muse because it is free and more accessible to students. Don't describe GrokBot's features, since the author hasn't given any.
+- Chapter 1 has a "What to know about privacy" section. It states the facts plainly (chats can be kept out of AI training, Muse cannot see credentials, usage is not used for ads, but on a standard Muse setup work is not necessarily confidential because the Muse team can access the virtual machine for debugging; confidential setups, where Meta cannot access private content, are not out yet and are expected in 2027) and links the Muse privacy policy. Keep the tone factual and calm, never alarming.
+- Chapter 1 names Grok (xAI), ChatGPT agent (OpenAI) and Claude (Anthropic) as alternatives to Muse, with links. All examples come from Muse because it is free to start (free use has a limit; paid plans exist) and more accessible to students. Don't describe the other agents' features, since the author hasn't given any.
+- Muse runs on phone, on the web at muse.ai, and as a Mac app. The Feed is short posts the agent writes for the user, not posts it schedules.
+- Side chat names use the full chapter title, for example "Chapter 2: Automate the Boring Stuff". Example sign-offs use the placeholder "[Your Name]'s Agent", never the author's name.
 - Muse has one main chat for everyday work, like texting a secretary, plus side chats. Chapter 1 explains this. From chapter 2 on, each chapter starts with a "Start a side chat for this chapter" section, and the book's running examples live in that side chat. The finished-course step in chapter 4 and the learner profile in chapter 1 go in the main chat.
 - Encourage readers throughout to use Muse on real tasks outside the assignments, which solidifies what they learn. Chapter 1 has a section on it, and chapters 2-4 end with a "Beyond the assignments" tip.
 - Each chapter has a "Your Learner Profile" section, and ends with a Summary.
 - Simulator lessons are `::: {.simulator #id setup="..."}` blocks. The phone is always free to use: no suggestion chips and no highlighted next tap. A `::: {.tutor target="#id"}` starts with `script:` (a catalog id, or a list of beats) so that lesson's Muse behaves its own way, then `do: {}` performs the next line of that script. Chapter setup names are mapped in `src/setups.js`. Edit setups in `src/engine.js`, then `npm run build muse-simulator` in `tools/modules`.
 - Course resources are in the author's Google Drive folder: https://drive.google.com/drive/u/0/folders/1nOp6EoJOB1IvEbQ1mBqiZWFb2UM6P0oF
-- Outline: https://docs.google.com/document/d/1zxIomuKGXJRVdC9OnxtmdhO6YAouOJygDMFGBu_A_Ws
+- Older outline: https://docs.google.com/document/d/1zxIomuKGXJRVdC9OnxtmdhO6YAouOJygDMFGBu_A_Ws (the current outline is linked under "About this book")

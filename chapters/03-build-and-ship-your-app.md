@@ -7,11 +7,12 @@ Learning Objectives
 
 ::: {.objectives}
 1. Choose a small app that you can finish and share with other people.
-2. Write a brief for an app: outcome, audience, and what done means.
-3. Build the app step by step with Muse and review each step.
-4. Test the app against the brief and direct fixes.
-5. Publish the app and share a working link.
-6. Steer a build with small, specific feedback and real examples.
+2. Explain what a Space is in Muse, and decide whether your project is a page or an app.
+3. Write a brief for an app: outcome, audience, and what done means.
+4. Build the app step by step with Muse and review each step.
+5. Test the app against the brief and direct fixes.
+6. Share what you built: publish a page to a working link, or show an app that keeps its information private.
+7. Steer a build with small, specific feedback and real examples.
 :::
 :::
 
@@ -27,7 +28,22 @@ That does not make it effortless. A vague idea gets you a vague app. The skill i
 
 ## Start a side chat for this chapter
 
-Open Muse and create a new side chat named "Chapter 3: Build an App". Do the examples and assignments in this chapter there, so they stay in one place and apart from your main chat. Your whole build, from brief to feedback, lives in this chat, so you can scroll back through every version.
+Open Muse and create a new side chat named "Chapter 3: Build and Share Your App". Do the examples and assignments in this chapter there, so they stay in one place and apart from your main chat. Your whole build, from brief to feedback, lives in this chat, so you can scroll back through every version.
+
+The chat is where you talk. What you build lives somewhere else: Muse makes it as a **Space**. Your side chat is where you give instructions, and your Space is the thing you are building.
+
+::: {.z2g}
+A Space is a web page or a small app that Muse builds for you and keeps for you. You describe what you want in plain words, Muse builds it, and the finished Space lives in your Library, where you can open it any time. It can also sit in your sidebar, like an app on your phone's home screen. Spaces come in two kinds:
+
+1. **A page.** It shows content: text, pictures, a schedule, a sign-up sheet people can read. Pages are for looking at.
+2. **An app.** It does something and remembers things: it can hold a list, save entries, track sign-ups or keep scores. If your project needs to collect or store information, it is an app. What an app collects is stored inside that Space, in your own Muse, not scattered on the public internet.
+:::
+
+::: {.term}
+> **Space**: A web page or small app that Muse builds and keeps for you in your Library. A page shows content. An app also collects and remembers information.
+:::
+
+The kind you build changes how you can share it, so you will decide which one you want before you build. The rest of this chapter shows you how.
 
 ## Choose something small worth sharing
 
@@ -37,11 +53,14 @@ Your first app should be small enough to finish and useful enough that someone e
 Good first apps do one thing for one group of people. A sign-up page for your club, a price calculator for your customers, a checklist for a recurring event, or a quiz for your class. If you can describe the app in one sentence, it is small enough. If you need three sentences and an "and also," split it and build the first part.
 :::
 
+Each of these is a page or an app. A schedule of club events that people only read is a page. A sign-up form that collects names is an app, and its list of names lives inside the Space. A price calculator or a quiz is an app if it keeps scores or entries, and a page if it only shows content.
+
 Answer these before you start:
 
 - Who will use it?
 - What is the one thing it does?
-- How will they get to it? A link is enough.
+- Is it a page or an app? Does it need to collect or remember anything?
+- How will people get to it? For a page, a link is enough. For an app, plan to show it to people yourself.
 - What does done look like?
 
 ::: {.tip}
@@ -50,9 +69,9 @@ Answer these before you start:
 
 ## Write the brief
 
-Turn your answers into a brief, which is your instructions to your agent. A good brief for an app has three parts: the outcome, the audience, and what done means.
+Turn your answers into a brief, which is your instructions to your agent. A good brief for an app has three parts: the outcome, the audience, and what done means. Also say whether you want a page or an app, and why. Muse builds your Space from this brief.
 
-> Build a one-page sign-up form for our community garden's volunteer days. The audience is neighbors who may be using a phone. Done means: someone can pick a date, enter their name and email, and see a confirmation, and I can see who signed up.
+> Build a page for our community garden's volunteer days. It is a page, not an app, because it only needs to show information and I want to share it with a public link. The audience is neighbors who may be using a phone. Done means: someone can see the next four volunteer dates, what to bring, and who to text to sign up, all without scrolling sideways.
 
 ::: {.z2e}
 Before your agent starts a big job, have it say the brief back to you in its own words. If it got something wrong, you caught it before it built the wrong thing. You can make this a standing rule: before starting a big job, your agent restates the outcome and what done means so you can confirm it.
@@ -98,88 +117,21 @@ Keep control by asking your agent to show you a working version at each step and
 
 Now build yours. Get started before you read the next section if you can. Your app does not have to be perfect, but it should work.
 
-## Watch a real build
+### Making it a Space
 
-The best way to learn how a build goes is to watch one. This one is real. The practice phones in this course were built with Muse, in one long chat, by your instructor Eli. He wanted a simulator to use in place of videos, and he built it by talking to his agent the way you are about to talk to yours.
+What Muse builds at each step is your Space. When your agent shows you a working version, it is showing you the Space as it stands right now. Open it from your Library and try it.
 
-The phone below replays that chat in a shortened form. Eli's lines and Muse's replies are trimmed from the real conversation, so it reads quickly. Press Play and watch it go. Pause at any point and tap around if you like, since the phone is yours to use.
+**A Space is not the chat.** The chat is where you talk to Muse and give instructions. The Space is the thing itself: the page, the calculator, the tracker, the little game. Chats scroll away. A Space stays put, ready to use.
 
-::: {.term}
-> **GitHub**: A website where people store and share computer code. Near the end of this chat, Eli wants to save his finished code there.
+**A Space is not a document either.** A document is a file you download and keep. A Space is live. You open it, tap around in it, and use it. When you want something changed, you do not edit it yourself, and you never touch code. You go back to your chat, tell Muse what to change in plain words, and Muse updates the Space for you. Small, specific requests work best, the same build loop as above: look at it, correct one thing at a time, repeat.
+
+::: {.caution}
+> Deleting a Space is permanent. It removes the Space and everything stored in it, so delete one only when you mean it.
 :::
 
-**Simulator: How the simulator was built.** Watch a real build, from the first request to the finished code.
+### Watch a real build
 
-::: {.simulator #simulator-how-it-was-built setup="first-five-minutes"}
-*The interactive simulator appears here. If it does not load, read the lessons below, which cover the same chat.*
-:::
-
-::: {.tutor target="#simulator-how-it-was-built"}
-- script:
-    - user: "I want to build a Muse simulator for my class. Like a video, but interactive. Can you put together a plan with screenshots of how Muse works on the phone?"
-      muse:
-        - "The plan is done. It describes a tappable copy of the Muse phone app that runs as one web page. The agent's replies are pre-written, the data is made up, no accounts are needed, and it takes about 20 to 30 minutes."
-        - "It also lists 27 Muse features, each marked as fully working, partly working, only shown, or left out, so we know what the practice phone will and will not do."
-    - user: "The goal is to use it instead of videos in the textbook. Each lesson gets a practice scenario that shows certain topics."
-      muse: "That changes the shape of it in a good way. One shared phone for the whole book, and every lesson loads its own practice scenario. I updated the plan with ten scenarios matched to your chapters."
-    - user: "The plan should be built for the phone screen. That makes it easy to fit a computer or a phone."
-      muse: "Done. The replica copies the phone app at phone width. On a computer the same column sits centered, so nothing needs redesigning per device."
-    - user: "Let's build it so it can drop onto any page with one line, and give it a light look and a dark look."
-      muse: "Both are in the plan. One line will put a practice phone on any lesson page, and the light and dark looks are each fully designed."
-    - user: "Can you give a crack at building this?"
-      muse:
-        - "Built it, and it works. Six scenarios are ready, and I ran every one of them from start to finish on my own to test them."
-        - "Testing found two problems with timing, where taps landed while the agent was still typing. Both are fixed."
-    - user: "Messages and goals should be outside of the simulator itself, so they are not distracting from the real features."
-      muse: "Done. The phone is now just the app. The instructions moved into a panel above it. I ran all six scenarios again and they still work."
-    - user: "Here is a real screenshot of the main chat in dark mode. It could help you be more accurate about where things go. [screenshot attached]"
-      muse: "Comparing it side by side, I changed four things. Agent messages are plain text with no bubbles, the tabs are icons only, the top bar matches yours, and the message box is one rounded pill."
-    - user: "Show one goal at a time with a drop down to see the rest. Put the message area under that. Then the your move area should say instructions and stand out more."
-      muse: "Done. The goal row shows only the goal you are on, with a drop down for the full list. The block now says Instructions and has a colored edge so your eye lands on it."
-    - user: "In free explore I should be able to open the sidebar and every view, even if some are not fully supported. Use a simple chat script so we can pretend to chat with a real agent, with a little fake delay."
-      muse: "Free Explore is a playground now. The sidebar opens every view, the chat runs on a simple script, and every reply follows the same rhythm: an emoji reaction, a short answer, then a longer follow up."
-    - user: "Support this real onboarding flow for sure. [pastes the real first conversation] We do not need the tips part. Just the initial onboarding."
-      muse: "Supported, and kept to the size you said. It is a new practice scenario called Your First Run, with the greeting, the name picker and the Connect your apps card, and no tips series anywhere."
-    - user: "Can you finish out the rest of the features we planned?"
-      muse: "Done. All ten scenarios are built and each was tested from start to finish, including four finished in this pass."
-    - user: "Can you save this code to my GitHub account?"
-      muse: "Your GitHub connection cannot set up a new place to keep code, and when I tried, it refused. That is a hard limit, not something you skipped. If you create an empty one yourself, I can put the code in it."
-    - user: "I do not really want to set that up now. Is there another way to get this code into my GitHub?"
-      muse: "Yes. Create a new, empty place for the code on github.com. Then say done, and I will put the code, the practice page and a short guide into it through the connection you already have."
-    - user: "Here it is: the new place for the code."
-      muse: "Your code is on GitHub. I checked it against my copy, so nothing was cut off or changed."
-  say: "This is a shortened replay of the real chat. Eli did not write any code. He described what he wanted, looked at what came back, and corrected it."
-- do: {}
-  say: "Eli starts with the outcome and the reason, a simulator that replaces videos. He asks for a plan first. A plan is cheap to change, and finished code is not."
-- do: {}
-  say: "His second message adds the real purpose. Each lesson gets its own setup. Notice that Muse reshapes the whole plan around it."
-- do: {}
-  say: "Constraints arrive one at a time. Phone width first. Each one is a small, easy decision, and each one is checked before the next."
-- do: {}
-  say: "One line to add it to any page, a light look and a dark look. Four messages in, and the plan is clear enough to build from."
-- do: {}
-  say: "Only now does he ask for a first version, and he asks casually. Muse builds it, tests it and reports what it fixed. Eli reviews something real."
-- do: {}
-  say: "His first feedback is specific and gives a reason. Messages and goals do not belong inside the phone, because they distract from the real features."
-- do: {}
-  say: "Then he shows instead of describes. A real screenshot lets Muse correct details that words could never pin down."
-- do: {}
-  say: "More feedback, still small. Two or three changes in one message, each one clear enough to check by looking."
-- do: {}
-  say: "Now he adds features, one area at a time. A side menu, a chat script, a little fake delay. The rhythm is ask, look, adjust."
-- do: {}
-  say: "Eli pastes the real thing and then decides on purpose what to leave out. We do not need the tips. Deciding what to leave out is as important as deciding what to include."
-- do: {}
-  say: "With the plan proven, he tells Muse to finish the rest. This is the trust loop from Chapter 2. After enough good laps, he hands over a bigger job."
-- do: {}
-  say: "Here is the agent's limit. Muse cannot set up a new place to keep code, and it says so plainly, with the reason. A good agent tells you what it cannot do instead of pretending."
-- do: {}
-  say: "Eli decides not to set up the sign-in. He is allowed to say no, and he asks for another way. Muse finds one."
-- do: {}
-  say: "One step belongs only to Eli, creating the empty place for the code. He does it, and the agent takes it from there. Then Muse checks the result instead of just saying done."
-:::
-
-Look at what Eli did and did not do. He never wrote code, and he never started with a long, perfect description. He worked in a loop.
+Want to see a whole build from start to finish? [Watch a Real Build](appendix-watch-a-real-build){.book-link} replays the real chat your instructor Eli used to build the practice phones in this course, trimmed so it reads quickly. He never wrote code. He described what he wanted, looked at what came back, and corrected it.
 
 ::: {.z2f}
 Three habits from this real build are worth taking into your own:
@@ -189,26 +141,31 @@ Three habits from this real build are worth taking into your own:
 3. **Check the work and respect the limits.** Ask your agent to test its own work and to confirm the finish. When it says it cannot do something, take that seriously, choose another way, and keep for yourself the steps only you can do.
 :::
 
-Compare these habits with the build steps above. They are the same moves. The chat just shows them with real stakes and real mistakes, which is why the build took one long conversation and not one perfect message.
+Compare these habits with the build steps above. They are the same moves. The replay just shows them with real stakes and real mistakes, which is why the build took one long conversation and not one perfect message.
 
 ## Test it and fix it
 
 An app is not done when it exists. It is done when it does what the brief says.
 
-Go back to your definition of done and test each part as a real user would. Use it on your phone and on a computer if you can. Try something unexpected, such as leaving a field blank.
+Go back to your definition of done and test each part as a real user would. Use it on your phone and on a computer if you can. Try something unexpected, such as leaving a field blank or turning your phone sideways.
 
 When you find a problem, describe it clearly: what you did, what you expected, and what happened.
 
-> I picked a date and tapped Sign Up without entering my email. It showed a blank confirmation. It should ask me for my email first.
+> I opened the page on my phone. The list of dates ran off the right edge, so I had to scroll sideways to read it. All four dates should fit on the screen.
 
 That is much easier for your agent to act on than "it's broken." Ask for the fix, then test again.
 
 ## Publish it and share the link
 
-Publishing means other people can use it. When your app matches the brief, ask Muse for a link you can share, and approve the step when it asks. Because this is publishing, take a moment to check what you are about to share. Make sure it has no private information in it, and make sure it says what it is.
+Publishing means other people can use what you built. How you share it depends on which kind of Space it is.
+
+- **A page can be published to a public link that anyone can open.** When your page matches the brief, ask Muse to publish it. Muse asks you to approve before anything is published, every time, including later updates to a link you already shared. A published page is a snapshot of how it looks at that moment. It does not keep updating itself, so after you change it, you publish again.
+- **An app that stores its own information cannot be made public that way.** It stays in your Library, yours to use. That is on purpose: what your app remembers stays yours. To share an app, show it to people in class, or share screenshots and the story of how you built it.
+
+Before you publish, take a moment to check what you are about to share. Make sure it has no private information in it, and make sure it says what it is.
 
 ::: {.z2c}
-Send the link to a few real people, such as a friend, a customer, or someone in the club. Ask them to try it and tell you what confused them. Their feedback is your next brief. Fix one or two things, approve version two, and share it again. Publishing is not a one-time event. It is a loop.
+Share your work with a few real people, such as a friend, a customer, or someone in the club. Send the link to a page, or show them your app. Ask them to try it and tell you what confused them. Their feedback is your next brief. Fix one or two things, approve version two, and share it again. Publishing is not a one-time event. It is a loop.
 :::
 
 **Simulator: Share It and Publish Again.** Share the app link, read the feedback, and publish the one change it asked for.
@@ -230,18 +187,18 @@ Send the link to a few real people, such as a friend, a customer, or someone in 
   say: "Open Activity. The whole story is there: the link, the feedback, and the second version."
 :::
 
-You are done with this chapter's main assignment when you have a working link and have shared it with at least one other person. That link is the shared application you take away from the course.
+You are done with this chapter's main assignment when you have shared what you built with at least one other person: a working link to your page, or your app shown in class or through screenshots and your story. That is the shared application you take away from the course.
 
 ## Your Learner Profile
 
-Your learner profile now includes building and publishing. It lists what you know: choosing a small app, building in steps and testing against the brief, and publishing and improving from feedback. It also gains two rules: show a working version at each step and ask before publishing, and restate the outcome and what done means before starting a big job.
+Your learner profile now includes building and publishing. It lists what you know: choosing a small app, what a Space is and the difference between a page and an app, building in steps and testing against the brief, and publishing and improving from feedback. It also gains two rules: show a working version at each step and ask before publishing, and restate the outcome and what done means before starting a big job.
 
 Copy the updated profile from the learner profile panel and use it at the start of your next build in this side chat.
 
 ::: {.tip}
-> **Beyond the assignments.** The best way to get better at building is to build more. Ask Muse for a tiny tool you would use yourself this week, such as a checklist, a calculator or a tracker, and see how fast you can get from idea to a working link.
+> **Beyond the assignments.** The best way to get better at building is to build more. Ask Muse for a tiny tool you would use yourself this week, such as a checklist, a calculator or a tracker, and see how fast you can get from idea to a working Space.
 :::
 
 ## Summary
 
-You chose a small app, wrote a brief, built it in steps, tested it, published it and shared the link. You did not need to learn to code. You needed to decide clearly and check carefully. In the last chapter, you use the same skills for the everyday work of a small business.
+You chose a small app, decided whether it was a page or an app, wrote a brief, and built it in steps as a Space in Muse. You tested it, then shared it with real people. You did not need to learn to code. You needed to decide clearly and check carefully. In the last chapter, you use the same skills for the everyday business of life.

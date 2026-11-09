@@ -6,19 +6,41 @@ _$_import: muse-simulator
 Learning Objectives
 
 ::: {.objectives}
-1. Build trust with an agent in steps, so you know how much to hand it.
-2. Connect email and understand what you are allowing Muse to do.
-3. Set up and adjust a focused daily watch.
-4. Read an approval card and decide whether to Allow or Deny it.
-5. Hand off shopping and website work and approve its important steps.
-6. Use draft, review, edit, approve before anything goes out.
-7. Save standing preferences so Muse signs off and labels email as your agent.
+1. Check an agent's work with a critical eye instead of trusting it because it sounds sure.
+2. Build trust with an agent in steps, so you know how much to hand it.
+3. Connect email and understand what you are allowing Muse to do.
+4. Set up and adjust a focused daily watch.
+5. Read an approval card and decide whether to Allow or Deny it.
+6. Hand off shopping and website work and approve its important steps.
+7. Use draft, review, edit, approve before anything goes out.
+8. Save standing preferences so Muse signs off and labels email as your agent.
 :::
 :::
 
 Every day has small jobs that eat your attention: checking email, comparing prices, filling out forms, tracking a ticket price. None of them is hard. They are just boring, and they add up.
 
 This chapter is about handing those jobs to your agent without losing control. The key idea is trust that you build in steps. At first your agent drafts and you decide. As you see it do good work, you let it do more.
+
+## The Importance of Critical Thinking
+
+Before you hand an agent anything, there is one habit that matters more than any feature: thinking for yourself about what it gives you.
+
+An agent writes clearly and sounds sure of itself, even when it is wrong. It can misread an email, mix up two dates, pick the wrong size, or fill a gap with a detail that sounds right but is made up. It does not do this to trick you. It simply does not always know when it has made a mistake. That is why the person checking the work matters so much, and that person is you.
+
+::: {.x7k}
+Thinking critically about an agent's work comes down to a few questions you ask every time it matters:
+
+- **Is this true?** Check the facts that matter, such as names, dates, prices and amounts, against what you know or against the source.
+- **Where did this come from?** Ask your agent where it found something. "Which email said that?" is a fair question, and a good agent can show you.
+- **Does this make sense?** If a price is much lower than expected, or a reply says something you never agreed to, stop and look closer.
+- **What is missing?** A summary can be accurate and still leave out the one thing you needed. Ask what it left out.
+:::
+
+Checking does not mean doubting everything forever. It means you look carefully at first, and you look most carefully when the stakes are high, such as money, other people, or anything sent in your name. As your agent proves itself on a kind of task, you can check less. The next section shows how that trust is built.
+
+::: {.tip}
+> You are still responsible for what your agent does for you. "The AI got it wrong" will not help much if the wrong thing was already sent or bought. A minute of checking is cheap.
+:::
 
 ## Build trust before you hand things off
 
@@ -47,7 +69,7 @@ The rest of this chapter is this loop, one job at a time. Email, shopping and se
 
 ## Start a side chat for this chapter
 
-Open Muse and create a new side chat named "Chapter 2: Boring Stuff". Do the examples and assignments in this chapter there, so they stay in one place and apart from your main chat. This keeps the chapter's work together, so you can find it again.
+Open Muse and create a new side chat named "Chapter 2: Automate the Boring Stuff". Do the examples and assignments in this chapter there, so they stay in one place and apart from your main chat. This keeps the chapter's work together, so you can find it again.
 
 ## Connect your email
 
@@ -123,7 +145,17 @@ In your own Muse, send your watch brief. Then open the status screen and look un
 > Start with one watch and make it good. Five vague watches are worse than one that you actually read.
 :::
 
-## Read the approval card
+## Hand off shopping and website work
+
+Muse can use a web browser on its own computer online, and it shows its progress right in the chat. That means it can go shopping for you, sign in to a website, and do real work there, while you approve the important steps.
+
+::: {.x7d}
+Give a task like this clear instructions with a limit. "Find a pair of black running shoes in my size under $80 and bring me the best two options" is a good set of instructions. It says what done means, and it says where the agent should stop and ask. Your agent does the searching and comparing. You make the final choice at the approval card.
+:::
+
+For sign-ins and payments, use the places Muse provides for them, such as Wallet and the secure credentials store (its locked place for passwords), instead of typing secrets into chat. You can find them in Settings.
+
+### Read the approval card
 
 Muse asks before important actions. A purchase, an email or a booking shows up as a card with two buttons: Allow and Deny.
 
@@ -160,15 +192,9 @@ In the simulator, two purchase cards arrive. One is clean. The other has a wrong
 > A card that looks almost right is the one to read twice. A wrong size, a higher price than you were quoted, or a different shipping address are the kinds of mistakes an approval card is there to catch.
 :::
 
-## Hand off shopping and website work
+### A job on a website
 
-Muse can use a web browser on its own computer online, and it shows its progress right in the chat. That means it can go shopping for you, sign in to a website, and do real work there, while you approve the important steps.
-
-::: {.x7d}
-Give a task like this clear instructions with a limit. "Find a pair of black running shoes in my size under $80 and bring me the best two options" is a good set of instructions. It says what done means, and it says where the agent should stop and ask. Your agent does the searching and comparing. You make the final choice at the approval card.
-:::
-
-For sign-ins and payments, use the places Muse provides for them, such as Wallet and the secure credentials store (its locked place for passwords), instead of typing secrets into chat. You can find them in Settings.
+Shopping is not the only website work. Your agent can also sign in to a site and fill out a form or make a booking, and it stops for your approval before anything is final.
 
 **Simulator: A Job on a Website.** Send Muse onto a site, pick the seats, and approve before anything is booked.
 
@@ -191,7 +217,11 @@ For sign-ins and payments, use the places Muse provides for them, such as Wallet
 
 Now give your own Muse one small task on a website. Pick something low-stakes, such as comparing two products, tracking a price, or finding a place to eat. Watch its progress card in the chat, and approve or deny the steps that matter.
 
-## Draft, review, edit, approve
+## Make it clear it is your agent
+
+When your agent writes to other people, they should know it is an agent. That is honest, and it protects your reputation. If a reader finds out later that an AI wrote to them without saying so, trust drops. Two habits make sure of that: you see every message before it goes out, and every message says it came from your agent.
+
+### Draft, review, edit, approve
 
 Before you let any agent send something in your name, have it draft first. This routine has four steps:
 
@@ -231,19 +261,17 @@ You can also set a rule about important steps: your agent should ask before a pu
 
 Do it for real with one email you actually need to send. Ask your agent to draft a reply, read it carefully, ask for one change, and then approve it. This is your approved draft routine, and it is one of the things you will show at the end of the course.
 
-## Make it clear it is your agent
-
-When your agent writes to other people, they should know it is an agent. That is honest, and it protects your reputation. If a reader finds out later that an AI wrote to them without saying so, trust drops.
+### Sign off as your agent
 
 ::: {.x7h}
-Teach Muse to sign off as your agent, for example "Elijah's Agent," and to label every email it sends for you as sent by your agent. Tell it once, then save both as standing preferences so they apply every time.
+Teach Muse to sign off as your agent, for example "[Your Name]'s Agent," and to label every email it sends for you as sent by your agent. Tell it once, then save both as standing preferences so they apply every time.
 :::
 
 After you save them, test the preferences. Ask Muse to draft a short email and check that the sign-off and the label are there. If they are missing, say so and ask Muse to fix it, then confirm it will remember.
 
 ## Your Learner Profile
 
-Your learner profile now carries what this chapter taught. It lists what you know: connecting an app, setting a daily watch, reading approval cards, handing off shopping and website work, and the draft, review, edit, approve routine. It also gains three rules for your agent: draft first and never send until you approve, ask before important steps, and sign off and label messages as your agent.
+Your learner profile now carries what this chapter taught. It lists what you know: checking an agent's work with a critical eye, building trust in steps, connecting an app, setting a daily watch, reading approval cards, handing off shopping and website work, and the draft, review, edit, approve routine. It also gains three rules for your agent: draft first and never send until you approve, ask before important steps, and sign off and label messages as your agent.
 
 Copy the updated profile from the learner profile panel on this page and paste it into your chapter's side chat. Then ask your agent to restate the rules it will follow. If one is missing or wrong, fix it now.
 
@@ -253,4 +281,4 @@ Copy the updated profile from the learner profile panel on this page and paste i
 
 ## Summary
 
-You connected your email, set up a daily watch, learned to read approval cards, handed off shopping and website work, and practiced draft, review, edit, approve. You saved standing preferences so your agent signs off as your agent and labels what it sends. Your agent is doing real work, and you are still the one who decides. In the next chapter, you build something with it.
+You learned to check an agent's work instead of trusting it because it sounds sure, and to build trust in steps. You connected your email, set up a daily watch, learned to read approval cards, handed off shopping and website work, and practiced draft, review, edit, approve. You saved standing preferences so your agent signs off as your agent and labels what it sends. Your agent is doing real work, and you are still the one who decides. In the next chapter, you build something with it.

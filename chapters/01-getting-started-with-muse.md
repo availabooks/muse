@@ -15,13 +15,13 @@ Learning Objectives
 :::
 :::
 
+## Welcome
+
 Most people use AI like a search box. They type a question, read the answer, and start over the next time. That works for quick questions. It does not work for getting things done.
 
 This course is about the other way to use AI: hiring an agent. An agent is an AI that can act, not just answer. It can check your email, fill out a form, shop on a website, or build a small app, and it can keep working on a goal over days and weeks. Like any new hire, it does its best work when you tell it clearly what you want, check what it does, and teach it how you like things done.
 
 The skills in this course apply to any AI agent. We practice them with Muse, Meta's personal AI agent. You do not need any experience, and you do not need to know how to code.
-
-## What this course is about
 
 Here is the difference you should notice by the end.
 
@@ -37,18 +37,34 @@ You will leave with five things to show for it:
 - one approved draft routine
 - one app you shared with other people
 
-Each chapter follows the same rhythm: you read, you try the move in a simulator where nothing is live, and then you do it for real in your own Muse.
+### How to use this book
 
-## Which agent to use
+Each chapter follows the same rhythm: you read, you try the move in a simulator where nothing is live, and then you do it for real in your own Muse. Two tools on these pages help you along the way.
 
-Muse is not the only AI agent. GrokBot is another one, and you are welcome to use it if you already do or prefer it. The skills in this course (giving clear instructions, building trust, approving, drafting and reviewing) apply to any agent, so nothing you learn here is locked to one product.
+**Your learner profile.** Each chapter has a learner profile panel. The profile is a short note you paste into a chat with your agent, so it knows what you have learned and how you want it to work with you. It grows with every chapter. The end of this chapter shows you how to use it.
 
-We use Muse for every example in this book because it is free, which makes it the easiest for everyone in the course to get started with. Screens, steps and simulators all come from Muse. If you use GrokBot, expect to translate the examples to its screens, and look for the same ideas under nearby names.
+**Simulator lessons.** Most sections include a simulator, a practice copy of the Muse phone that you can tap around in. Press Play and a short lesson shows you the move, step by step. Nothing in it is your real account, so you cannot break anything. A section later in this chapter explains the simulators in full.
+
+## Why we are using Muse
+
+We use Muse for every example in this book because it is free to start, which makes it the easiest for everyone in the course to get started with. Free use has a limit, and paid plans give you more if you need it. Screens, steps and simulators all come from Muse.
+
+### Other agents you could use
+
+Muse is not the only AI agent. Others include [Grok](https://grok.com) from xAI, [ChatGPT agent](https://chatgpt.com) from OpenAI, and [Claude](https://claude.ai) from Anthropic, and you are welcome to use one of them if you already do or prefer it. The skills in this course (giving clear instructions, building trust, approving, drafting and reviewing) apply to any agent, so nothing you learn here is locked to one product.
+
+If you use a different agent, expect to translate the examples to its screens, and look for the same ideas under nearby names.
 
 ## Setting up Muse
 
 ::: {.q3e}
-Install Muse on your phone and sign in. Muse works like texting a friend: you talk to your agent in a chat, and the work it does shows up right in the conversation, such as documents it filled out, reminders it set, and follow-up questions it asks.
+Install Muse on your phone and sign in. You can also use Muse on the web at [muse.ai](https://muse.ai), or in the Mac app. Muse works like texting a friend: you talk to your agent in a chat, and the work it does shows up right in the conversation, such as documents it filled out, reminders it set, and follow-up questions it asks.
+:::
+
+When you sign up, you can enter the referral code **S7Y8KZ**. It is the author's own referral code, and it gives you 1 billion tokens that never expire, which is far more than you will need for this course.
+
+::: {.term}
+> **Token**: A small unit Muse uses to measure how much you use it. The more work you ask your agent to do, the more tokens it uses.
 :::
 
 Take a moment to look at the five tabs along the bottom of the screen. You will use all of them in this course.
@@ -56,7 +72,7 @@ Take a moment to look at the five tabs along the bottom of the screen. You will 
 | Tab | What it is for |
 |---|---|
 | Chat | Home base. Talk to your agent and see its work right in the conversation. |
-| Feed | Posts your agent schedules for you. |
+| Feed | Short posts your agent writes for you. |
 | Ideas | Things your agent offers to take on, waiting for your yes or no. |
 | Goals | What you are working toward, what your agent is tracking, and progress. |
 | Library | Documents and other things your agent made, collected in one place. |
@@ -72,13 +88,13 @@ Before you hand an agent real work, it helps to know how your information is han
 - **Your chats do not have to be used to train AI.** You control this with a switch in Settings, and the next section shows you where it is.
 - **Muse cannot see the sign-in details you give it.** Passwords and similar details go into Muse's secure credentials store, and the agent itself cannot read them.
 - **Your usage is not used for ads.**
-- **Your work in Muse is not necessarily confidential.** Muse does its work on its own computer, which lives online. It uses that computer to browse websites and do tasks. The Muse team can still get into that computer, and they may look at it to find and fix problems. Meta's policy calls this computer a virtual machine.
+- **Your work in Muse is not necessarily confidential.** Muse does its work on its own computer, which lives online. It uses that computer to browse websites and do tasks. The Muse team can still get into that computer, and they may look at it to find and fix problems. Meta's policy calls this computer a virtual machine. This describes a standard Muse setup. Muse also plans to offer confidential setups, where Meta cannot access your private content at all. They are not available yet and are expected in 2027.
 
 The last point is the one to keep in mind. Treat Muse like a capable assistant at a company that has a support team: it is safe and useful for everyday work, and it is a good idea not to hand it anything you would never want a support engineer to see. For almost everything in this course, such as email summaries, shopping, and building a small app, that is not a concern.
 
 Meta's full details are in the [Muse privacy policy](https://muse.ai/privacy). It is worth reading once, and policies can change, so check it again from time to time.
 
-## Turn off sharing your chats
+### Turn off sharing your chats
 
 Muse can use your chats to improve AI at Meta. That is a choice, and you can say no before you tell it anything personal.
 
@@ -88,7 +104,7 @@ Open Settings, then tap **Data controls**. Find the switch labeled **Help improv
 The same screen lists archived side chats, a way to import memory, and a way to download your agent data. **Reset** is different. It is shown in red, and it permanently deletes your Muse data, including chat history, files, and active tasks. Leave it alone unless you mean to erase the account. The name on the button is your agent's name.
 :::
 
-The phone below is a practice copy of Muse. Press Play and it opens Settings and turns the switch off. Nothing on it is your account, and you can pause and tap around yourself. A later section explains these lessons in full.
+The phone below is a practice copy of Muse. Press Play and it opens Settings and turns the switch off. Nothing on it is your account, and you can pause and tap around yourself.
 
 **Simulator: Data controls.** Open Settings and turn off the switch that shares your chats.
 
@@ -125,17 +141,9 @@ You can also create **side chats**. A side chat is a second, separate conversati
 > **Side chat**: A separate conversation with your agent, kept apart from your main chat so topics do not mix.
 :::
 
-In this course, the book's running examples live in side chats. This chapter's setup happens in your main chat. Starting with Chapter 2, **create a new side chat for each chapter you work on.** Name it after the chapter, for example "Chapter 2: Boring Stuff". Keep that chapter's exercises in it. That keeps the course work together and out of your everyday chat, and you can look back at a chapter's work whenever you like.
+In this course, the book's running examples live in side chats. This chapter's setup happens in your main chat. Starting with Chapter 2, **create a new side chat for each chapter you work on.** Name it after the chapter, for example "Chapter 2: Automate the Boring Stuff". Keep that chapter's exercises in it. That keeps the course work together and out of your everyday chat, and you can look back at a chapter's work whenever you like.
 
-Your main chat stays yours. Use it for your real, everyday requests, which brings us to the most important advice in this chapter.
-
-## Use Muse every day, not only for class
-
-The assignments in this book are the starting point. The real learning happens when you use Muse for the rest of your life too.
-
-Each time you use Muse on something you actually need, such as a reminder, a message to draft, or a question about your day, you practice giving instructions, checking and approving without a lesson attached. That practice is what makes the skills stick. People who use their agent a little every day are far more comfortable with it by the end of the course than people who only open it for assignments.
-
-You do not need a big plan. Each day, hand your agent one small, real thing, and notice how it went. If you are not sure what to try, open the Ideas tab and see what Muse offers.
+Your main chat stays yours. Use it for your real, everyday requests. The end of this chapter says more about why that matters.
 
 ## How the simulator lessons work
 
@@ -223,7 +231,7 @@ Now do it in your own Muse. Open the Goals tab, create your course goal, and loo
 
 Muse does not only wait for you to ask. The Ideas tab holds things your agent offers to take on, written for you. You can accept an idea, which starts a short job, or dismiss one that does not fit. Dismissing is a perfectly good choice. You are the one deciding what your agent works on.
 
-The Feed holds posts your agent has scheduled for you. Anything your agent makes ends up in the Library, so you can find it later.
+The Feed holds short posts your agent writes for you. Anything your agent makes ends up in the Library, so you can find it later.
 
 **Simulator: Ideas and the Feed.** Accept one idea, dismiss one, read the day's Feed posts, then find the result in the Library.
 
@@ -241,7 +249,7 @@ The Feed holds posts your agent has scheduled for you. Anything your agent makes
 - do: {}
   say: "Dismiss the birthday idea. Dismissing is a perfectly good choice."
 - do: {}
-  say: "The Feed holds posts your agent has scheduled. Read what is there."
+  say: "The Feed holds short posts your agent writes for you. Read what is there."
 - do: {}
   say: "The Library is where the draft from the idea you accepted ended up."
 :::
@@ -270,6 +278,14 @@ Then tell Muse to remember it as a standing preference. Keep the paragraph somew
 ::: {.caution}
 > Do not put passwords, card numbers or other secrets in this paragraph. It is meant to describe you, not to unlock anything. Later chapters show how Muse handles sign-ins and payments with its own protections.
 :::
+
+## Use Muse every day, not only for class
+
+The assignments in this book are the starting point. The real learning happens when you use Muse for the rest of your life too. This is the most important advice in this chapter.
+
+Each time you use Muse on something you actually need, such as a reminder, a message to draft, or a question about your day, you practice giving instructions, checking and approving without a lesson attached. That practice is what makes the skills stick. People who use their agent a little every day are far more comfortable with it by the end of the course than people who only open it for assignments.
+
+You do not need a big plan. Each day, hand your agent one small, real thing, and notice how it went. If you are not sure what to try, open the Ideas tab and see what Muse offers.
 
 ## Your Learner Profile
 

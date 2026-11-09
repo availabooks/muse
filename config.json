@@ -26,8 +26,14 @@
         },
         {
           "id": "run-your-small-business-with-muse",
-          "title": "Run Your Small Business with Muse",
+          "title": "Running the Business of Life",
           "filename": "4.html"
+        },
+        {
+          "id": "appendix-watch-a-real-build",
+          "title": "Watch a Real Build",
+          "filename": "appendix-a.html",
+          "appendix": true
         }
       ]
     }

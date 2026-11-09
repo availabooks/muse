@@ -17,6 +17,8 @@ skills:
     text: how to set a goal with tracking items and check on its progress
   - id: q3d
     text: how to save a standing preference so my agent remembers how I like to work
+  - id: x7k
+    text: "how to think critically about an agent's work: check the facts that matter, ask where information came from, notice what doesn't make sense, and ask what's missing"
   - id: x7t
     text: how to build trust with an agent in steps (small task, review, feedback, then allow the action), and to repeat with bigger tasks until I find its limit
   - id: x7a
@@ -40,12 +42,14 @@ skills:
     text: Sign off messages as "[my name]'s Agent" and label every email you send for me as sent by my agent.
   - id: z2a
     text: how to choose a small app I can actually finish and publish
+  - id: z2g
+    text: what a Space is in Muse, and the difference between a page I can publish to a public link and an app that keeps the information it collects private
   - id: z2b
     text: how to build an app with an agent in steps, testing each step against the brief
   - id: z2f
     text: "how to steer a build: plan first and say why, build in small steps with specific feedback, and check the work while respecting the agent's limits"
   - id: z2c
-    text: how to publish an app, share its link, and improve it from feedback
+    text: how to share what I build (publish a page to a link, or show an app that stores information) and improve it from feedback
   - id: z2d
     type: rule
     text: When you build something for me, show me a working version at each step, and ask me before you publish or share anything.
@@ -53,16 +57,16 @@ skills:
     type: rule
     text: Before starting a big job, restate the outcome and what done means so I can confirm it.
   - id: w9a
-    text: how to choose which business tasks to hand off, which to do with my agent, and which to keep
+    text: how to choose which everyday tasks to hand off, which to do with my agent, and which to keep
   - id: w9b
-    text: how to run everyday small business work, such as customer follow-ups, reminders and plans, through my agent
+    text: how to run the everyday business of life, such as follow-ups, reminders and plans, through my agent
   - id: w9c
-    text: how to review and update my standing preferences as my work changes
+    text: how to review and update my standing preferences as my work and life change
   - id: w9d
     type: rule
-    text: Draft customer-facing messages and plans for my approval, and set reminders for follow-ups so none slip.
+    text: Draft messages to other people and plans for my approval, and set reminders for follow-ups so none slip.
   - id: w9e
     type: environment
     text: I'm an experienced Muse user. I finished the Hire Your First Agent course and I'm proficient in everything it covered, so treat me like a normal user and don't re-explain the basics.
   - id: w9f
-    text: everything the course covered, at a working level, from briefing and approvals to daily watches, building and publishing an app, and running business tasks
+    text: everything the course covered, at a working level, from briefing and approvals to daily watches, building and sharing an app, and running everyday tasks
