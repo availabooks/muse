@@ -61,7 +61,9 @@ If you use a different agent, expect to translate the examples to its screens, a
 Install Muse on your phone and sign in. You can also use Muse on the web at [muse.ai](https://muse.ai), or in the Mac app. Muse works like texting a friend: you talk to your agent in a chat, and the work it does shows up right in the conversation, such as documents it filled out, reminders it set, and follow-up questions it asks.
 :::
 
-When you sign up, you can enter the referral code **S7Y8KZ**. It is the author's own referral code, and it gives you 1 billion tokens that never expire, which is far more than you will need for this course.
+::: {.tip}
+> **Referral code**: When you sign up, you can enter the referral code **S7Y8KZ**. It is the author's own referral code, and it gives you 1 billion tokens that never expire, which is far more than you will need for this course.
+:::
 
 ::: {.term}
 > **Token**: A small unit Muse uses to measure how much you use it. The more work you ask your agent to do, the more tokens it uses.
