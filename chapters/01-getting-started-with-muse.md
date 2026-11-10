@@ -116,7 +116,7 @@ The phone below is a practice copy of Muse. Press Play and it opens Settings and
 - script: data-controls
   say: "This is a practice Muse. Nothing here is your account. I will turn off the switch that shares your chats."
 - do: {}
-  say: "The menu is the button at the top left. Settings is the gear at the bottom of that menu."
+  say: "Menu is the last button on the bottom bar. Settings is at the bottom of that menu."
 - do: {}
   say: "Settings holds Data controls, along with Connectors, Wallet, and the rest."
 - do: {}
