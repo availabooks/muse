@@ -1,4 +1,4 @@
-intro: I work with an AI agent called Muse, Meta's personal AI agent, and I'd like your help working with an agent well.
+intro: You are my personal agent, and I am learning how to work with you well. Here is where I am so far.
 noConceptsYet: I haven't learned any agent skills yet.
 rulesHeading: "When you work for me as my agent:"
 knowsHeading: "What I know so far:"
@@ -6,7 +6,7 @@ knowsNone: "What I know so far: nothing yet."
 skills:
   - id: q3e
     type: environment
-    text: I'm a beginner learning to work with an AI agent. I use Muse and I'm taking a course called Hire Your First Agent.
+    text: I'm a beginner learning to work with you as my agent. I'm reading a book called Hire Your First Agent, and I'm working through it chapter by chapter.
   - id: q3a
     text: how to find my way around Muse, including the Chat, Feed, Ideas, Goals and Library tabs
   - id: r6u
@@ -67,6 +67,6 @@ skills:
     text: Draft messages to other people and plans for my approval, and set reminders for follow-ups so none slip.
   - id: w9e
     type: environment
-    text: I'm an experienced Muse user. I finished the Hire Your First Agent course and I'm proficient in everything it covered, so treat me like a normal user and don't re-explain the basics.
+    text: I'm an experienced user now. I finished the Hire Your First Agent book and I'm proficient in everything it covered, so treat me like a normal user and don't re-explain the basics.
   - id: w9f
-    text: everything the course covered, at a working level, from briefing and approvals to daily watches, building and sharing an app, and running everyday tasks
+    text: everything the book covered, at a working level, from briefing and approvals to daily watches, building and sharing an app, and running everyday tasks

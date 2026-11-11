@@ -2,7 +2,7 @@
 _$_import: muse-simulator
 ---
 
-The best way to learn how a build goes is to watch one. This one is real. The practice phones in this course were built with Muse, in one long chat, by your instructor Eli. He wanted a simulator to use in place of videos, and he built it by talking to his agent the way you are about to talk to yours.
+The best way to learn how a build goes is to watch one. This one is real. The practice phones in this book were built with Muse, in one long chat, by Eli, the author. He wanted a simulator to use in place of videos, and he built it by talking to his agent the way you are about to talk to yours.
 
 The phone below replays that chat in a shortened form. Eli's lines and Muse's replies are trimmed from the real conversation, so it reads quickly. Press Play and watch it go. Pause at any point and tap around if you like, since the phone is yours to use.
 
@@ -18,7 +18,7 @@ The phone below replays that chat in a shortened form. Eli's lines and Muse's re
 
 ::: {.tutor target="#simulator-how-it-was-built"}
 - script:
-    - user: "I want to build a Muse simulator for my class. Like a video, but interactive. Can you put together a plan with screenshots of how Muse works on the phone?"
+    - user: "I want to build a Muse simulator. Like a video, but interactive. Can you put together a plan with screenshots of how Muse works on the phone?"
       muse:
         - "The plan is done. It describes a tappable copy of the Muse phone app that runs as one web page. The agent's replies are pre-written, the data is made up, no accounts are needed, and it takes about 20 to 30 minutes."
         - "It also lists 27 Muse features, each marked as fully working, partly working, only shown, or left out, so we know what the practice phone will and will not do."

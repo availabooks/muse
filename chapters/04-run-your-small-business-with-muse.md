@@ -9,10 +9,10 @@ Learning Objectives
 1. Choose which everyday tasks to hand off to an agent, which to do together, and which to keep.
 2. Review and update standing preferences as your work and life change.
 3. Run real everyday tasks through Muse with clear instructions and approvals.
-4. Judge your course goal against its definition of done.
-5. Update your learner profile to show proficiency in everything the course covered.
-6. Update Muse so it knows the course is finished and treats you like a normal user.
-7. Carry your learner profile to other agents.
+4. Judge your goal against its definition of done.
+5. Update your learner profile to show proficiency in everything the book covered.
+6. Update Muse so it knows you have finished the book and can treat you like an experienced user.
+7. Keep your learner profile updated in Muse as your skills grow.
 :::
 :::
 
@@ -20,7 +20,7 @@ You now have the skills. This chapter puts them together on the business of life
 
 ## Start a side chat for this chapter
 
-Open Muse and create a new side chat named "Chapter 4: Running the Business of Life". Do the examples and assignments in this chapter there, so they stay in one place and apart from your main chat. Run your example tasks from this chapter there. Your real, everyday requests can keep going in your main chat.
+Open Muse and create a new side chat named "Chapter 4: Running the Business of Life". Do the examples and exercises in this chapter there, so they stay in one place and apart from your main chat. Run your example tasks from this chapter there. Your real, everyday requests can keep going in your main chat.
 
 ## Find the work to hand off
 
@@ -97,20 +97,20 @@ Return to the goal you set in Chapter 1. Open the Goals tab and look at what you
 
 Any of these is a good result if you can say why. Knowing what you would do differently next time is part of the skill.
 
-## Tell Muse you've finished the course
+## Tell Muse you've finished the book
 
-During the course, you may have asked Muse to explain things step by step or to check in more often. Now that you are finished, update Muse so it treats you like any other experienced user.
+As you worked through this book, you may have asked Muse to explain things step by step or to check in more often. Now that you have reached the end, update Muse so it treats you like any other experienced user.
 
-1. **Paste the final learner profile** into your main chat (copy it from the learner profile panel; the Your Learner Profile section below says what is in it), not a side chat, and tell Muse: "I have finished the Hire Your First Agent course. This is my final learner profile."
-2. **Save a standing preference** that says you have completed the course and are an experienced user. Ask Muse to confirm what it saved.
-3. **Review what is left over.** Ask Muse to list any standing preferences or instructions that were only for learning, such as extra explanations or reminders about course tasks. Remove them, and keep your rules about drafting, approvals and labeling messages.
+1. **Paste the final learner profile** into your main chat (copy it from the learner profile panel; the Your Learner Profile section below says what is in it), not a side chat, and tell Muse: "I have finished the Hire Your First Agent book. This is my final learner profile."
+2. **Save a standing preference** that says you have finished the book and are an experienced user. Ask Muse to confirm what it saved.
+3. **Review what is left over.** Ask Muse to list any standing preferences or instructions that were only for learning, such as extra explanations or reminders about learning tasks. Remove them, and keep your rules about drafting, approvals and labeling messages.
 4. **Check the result.** Give Muse a small task and see whether it skips the beginner steps and still asks you before important actions.
 
 If Muse still explains too much or asks too often, tell it exactly what to stop doing, and save the correction.
 
 ## Keep working with your agent
 
-The course ends, but your practice should not. The people who get the most from an agent are the ones who keep handing it real work, a little every day, in the main chat. Each task you hand off, check and approve makes you a better manager of your agent, and it makes your agent better at working for you.
+The book ends, but your practice should not. The people who get the most from an agent are the ones who keep handing it real work, a little every day, in the main chat. Each task you hand off, check and approve makes you a better manager of your agent, and it makes your agent better at working for you.
 
 Look at what you have now: Muse set up and working for you, a goal you worked on, a daily watch, an approved draft routine, and an app you shared. You also have a way of working that you can use with any agent: give clear instructions, check carefully, approve what matters, and keep teaching your agent how you like things done.
 
@@ -123,18 +123,18 @@ Some next steps:
 
 ## Your Learner Profile
 
-Your learner profile is now complete. It describes you as an experienced Muse user, replacing the beginner description from the first chapter, and it lists everything the course covered as skills you can do, not skills you are learning: finding your way around Muse, checking an agent's work with a critical eye, turning off sharing your chats to improve AI, giving clear instructions with an outcome, setting goals, saving standing preferences, connecting apps, running daily watches, reading approval cards, handing off website work, the draft, review, edit, approve routine, choosing, building and sharing an app as a Space, and running everyday tasks. It also carries all the rules you set for your agent, from drafting first to showing working versions to drafting messages to other people for approval.
+Your learner profile is now complete. It describes you as an experienced Muse user, replacing the beginner description from the first chapter, and it lists everything the book covered as skills you can do, not skills you are learning: finding your way around Muse, checking an agent's work with a critical eye, turning off sharing your chats to improve AI, giving clear instructions with an outcome, setting goals, saving standing preferences, connecting apps, running daily watches, reading approval cards, handing off website work, the draft, review, edit, approve routine, choosing, building and sharing an app as a Space, and running everyday tasks. It also carries all the rules you set for your agent, from drafting first to showing working versions to drafting messages to other people for approval.
 
 ::: {.w9e}
 The profile now says that you are proficient, so an agent reading it will not re-explain the basics or stop to ask about things you have already mastered.
 :::
 
 ::: {.w9f}
-It also lists the full set of skills from the course in one line, so the whole course travels with you.
+It also lists the full set of skills from the book in one line, so the whole book travels with you.
 :::
 
-Copy the final profile from the learner profile panel. It is not tied to Muse, so you can paste it at the start of a chat with any AI agent, and that agent will know how you work.
+Copy the final profile from the learner profile panel and paste it into your main chat. From then on, Muse knows how you work and what you can do, and you can update the profile there any time your skills or rules change.
 
 ## Summary
 
-You sorted the business of your life into tasks to hand off, do together and keep. You reviewed your standing preferences, then ran real tasks through Muse with clear instructions and approvals. You judged your goal, completed your learner profile, and told Muse you have finished the course. You started as someone who used AI like a search box. You are now someone who can hire an agent.
+You sorted the business of your life into tasks to hand off, do together and keep. You reviewed your standing preferences, then ran real tasks through Muse with clear instructions and approvals. You judged your goal, completed your learner profile, and told Muse you have finished the book. You started as someone who used AI like a search box. You are now someone who can hire an agent.

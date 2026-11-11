@@ -24,11 +24,11 @@ Many people think building an app means learning to code first. With an agent, i
 
 With an agent, you do not write the code. Your job is to decide what to build and to judge whether it works. Your agent's job is to do the building.
 
-That does not make it effortless. A vague idea gets you a vague app. The skill in this chapter is the same one from the rest of the course: say clearly what you want and what done means, and check the result.
+That does not make it effortless. A vague idea gets you a vague app. The skill in this chapter is the same one from the rest of the book: say clearly what you want and what done means, and check the result.
 
 ## Start a side chat for this chapter
 
-Open Muse and create a new side chat named "Chapter 3: Build and Share Your App". Do the examples and assignments in this chapter there, so they stay in one place and apart from your main chat. Your whole build, from brief to feedback, lives in this chat, so you can scroll back through every version.
+Open Muse and create a new side chat named "Chapter 3: Build and Share Your App". Do the examples and exercises in this chapter there, so they stay in one place and apart from your main chat. Your whole build, from brief to feedback, lives in this chat, so you can scroll back through every version.
 
 The chat is where you talk. What you build lives somewhere else: Muse makes it as a **Space**. Your side chat is where you give instructions, and your Space is the thing you are building.
 
@@ -50,7 +50,7 @@ The kind you build changes how you can share it, so you will decide which one yo
 Your first app should be small enough to finish and useful enough that someone else would use it.
 
 ::: {.z2a}
-Good first apps do one thing for one group of people. A sign-up page for your club, a price calculator for your customers, a checklist for a recurring event, or a quiz for your class. If you can describe the app in one sentence, it is small enough. If you need three sentences and an "and also," split it and build the first part.
+Good first apps do one thing for one group of people. A sign-up page for your club, a price calculator for your customers, a checklist for a recurring event, or a quiz for your group. If you can describe the app in one sentence, it is small enough. If you need three sentences and an "and also," split it and build the first part.
 :::
 
 Each of these is a page or an app. A schedule of club events that people only read is a page. A sign-up form that collects names is an app, and its list of names lives inside the Space. A price calculator or a quiz is an app if it keeps scores or entries, and a page if it only shows content.
@@ -131,7 +131,7 @@ What Muse builds at each step is your Space. When your agent shows you a working
 
 ### Watch a real build
 
-Want to see a whole build from start to finish? [Watch a Real Build](appendix-watch-a-real-build){.book-link} replays the real chat your instructor Eli used to build the practice phones in this course, trimmed so it reads quickly. He never wrote code. He described what he wanted, looked at what came back, and corrected it.
+Want to see a whole build from start to finish? [Watch a Real Build](appendix-watch-a-real-build){.book-link} replays the real chat Eli, the author, used to build the practice phones in this book, trimmed so it reads quickly. He never wrote code. He described what he wanted, looked at what came back, and corrected it.
 
 ::: {.z2f}
 Three habits from this real build are worth taking into your own:
@@ -160,7 +160,7 @@ That is much easier for your agent to act on than "it's broken." Ask for the fix
 Publishing means other people can use what you built. How you share it depends on which kind of Space it is.
 
 - **A page can be published to a public link that anyone can open.** When your page matches the brief, ask Muse to publish it. Muse asks you to approve before anything is published, every time, including later updates to a link you already shared. A published page is a snapshot of how it looks at that moment. It does not keep updating itself, so after you change it, you publish again.
-- **An app that stores its own information cannot be made public that way.** It stays in your Library, yours to use. That is on purpose: what your app remembers stays yours. To share an app, show it to people in class, or share screenshots and the story of how you built it.
+- **An app that stores its own information cannot be made public that way.** It stays in your Library, yours to use. That is on purpose: what your app remembers stays yours. To share an app, show it to people in person, or share screenshots and the story of how you built it.
 
 Before you publish, take a moment to check what you are about to share. Make sure it has no private information in it, and make sure it says what it is.
 
@@ -187,7 +187,7 @@ Share your work with a few real people, such as a friend, a customer, or someone
   say: "Open Activity. The whole story is there: the link, the feedback, and the second version."
 :::
 
-You are done with this chapter's main assignment when you have shared what you built with at least one other person: a working link to your page, or your app shown in class or through screenshots and your story. That is the shared application you take away from the course.
+You have finished this chapter's project when you have shared what you built with at least one other person: a working link to your page, or your app shown in person or through screenshots and your story. That is the shared application you take away from this book.
 
 ## Your Learner Profile
 
@@ -196,7 +196,7 @@ Your learner profile now includes building and publishing. It lists what you kno
 Copy the updated profile from the learner profile panel and use it at the start of your next build in this side chat.
 
 ::: {.tip}
-> **Beyond the assignments.** The best way to get better at building is to build more. Ask Muse for a tiny tool you would use yourself this week, such as a checklist, a calculator or a tracker, and see how fast you can get from idea to a working Space.
+> **Beyond the exercises.** The best way to get better at building is to build more. Ask Muse for a tiny tool you would use yourself this week, such as a checklist, a calculator or a tracker, and see how fast you can get from idea to a working Space.
 :::
 
 ## Summary

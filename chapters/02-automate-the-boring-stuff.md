@@ -69,7 +69,7 @@ The rest of this chapter is this loop, one job at a time. Email, shopping and se
 
 ## Start a side chat for this chapter
 
-Open Muse and create a new side chat named "Chapter 2: Automate the Boring Stuff". Do the examples and assignments in this chapter there, so they stay in one place and apart from your main chat. This keeps the chapter's work together, so you can find it again.
+Open Muse and create a new side chat named "Chapter 2: Automate the Boring Stuff". Do the examples and exercises in this chapter there, so they stay in one place and apart from your main chat. This keeps the chapter's work together, so you can find it again.
 
 ## Connect your email
 
@@ -163,7 +163,7 @@ Muse asks before important actions. A purchase, an email or a booking shows up a
 > **Approval card**: A card in your chat that shows exactly what Muse wants to do and waits for your yes (Allow) or no (Deny).
 :::
 
-This is the most important habit in the course, because it is what lets you hand work to an agent without worrying.
+This is the most important habit in the book, because it is what lets you hand work to an agent without worrying.
 
 ::: {.x7c}
 Read the whole card before you tap. Check the item, the price, the quantity or size, the recipient, and the payment method. Allow only if every detail is right. **Denying is a good answer** when something is wrong, and it costs nothing. Tell your agent what was wrong so it can try again.
@@ -259,7 +259,7 @@ You can also set a rule about important steps: your agent should ask before a pu
   say: "Open Activity from your agent's picture. The send is in the log."
 :::
 
-Do it for real with one email you actually need to send. Ask your agent to draft a reply, read it carefully, ask for one change, and then approve it. This is your approved draft routine, and it is one of the things you will show at the end of the course.
+Do it for real with one email you actually need to send. Ask your agent to draft a reply, read it carefully, ask for one change, and then approve it. This is your approved draft routine, and it is one of the main skills you will take from this book.
 
 ### Sign off as your agent
 
@@ -276,7 +276,7 @@ Your learner profile now carries what this chapter taught. It lists what you kno
 Copy the updated profile from the learner profile panel on this page and paste it into your chapter's side chat. Then ask your agent to restate the rules it will follow. If one is missing or wrong, fix it now.
 
 ::: {.tip}
-> **Beyond the assignments.** Use these moves on real tasks this week. Let your daily watch run every day, draft the next email you actually need to send, and ask Muse to compare prices the next time you shop. The more you use it outside of this chapter, the more natural it becomes.
+> **Beyond the exercises.** Use these moves on real tasks this week. Let your daily watch run every day, draft the next email you actually need to send, and ask Muse to compare prices the next time you shop. The more you use it outside of this chapter, the more natural it becomes.
 :::
 
 ## Summary
