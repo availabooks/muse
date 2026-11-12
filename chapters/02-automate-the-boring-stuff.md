@@ -97,8 +97,9 @@ In your own Muse, the job goes like this. Open Settings and find your connectors
   say: "A connector is access you grant on purpose. Read the card before you allow it."
 - do: {}
   say: "Open Connectors from the card in the chat. Nothing is linked yet."
-- do: {}
+- point: { at: next }
   say: "Tap Connect on Gmail. The next card lists what it is allowed to do."
+- do: {}
 - do: {}
   say: "It can read mail. Sending still waits for you, and you can turn it off in Settings. Allow the connection."
 :::

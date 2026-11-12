@@ -87,43 +87,51 @@ The phone below is a practice copy of Muse. Press Play and it walks the five tab
 
 **Simulator: Find Your Way Around.** Visit each tab, then open the status screen behind your agent's picture.
 
-::: {.simulator #simulator-find-your-way-around setup="first-five-minutes"}
+::: {.simulator #simulator-find-your-way-around}
+<script type="application/json" class="muse-setup">
+{
+  "title": "Find Your Way Around",
+  "tagline": "Visit each tab, then open the status screen behind your agent's picture.",
+  "checklist": ["Say hello", "Visit the Feed, Ideas, Goals and Library", "Come back to Chat", "Open the status screen"],
+  "world": {
+    "feed": [{ "kicker": "Getting started", "title": "Welcome to your Feed", "body": "Short updates your agent writes for you show up here." }],
+    "ideas": [],
+    "goals": [],
+    "library": []
+  },
+  "intro": [{ "from": "agent", "text": "Hi, I am Muse, your personal agent. Say hello whenever you like." }],
+  "steps": [
+    { "user": "Hi! I just signed up. Can you show me around?", "check": 0,
+      "muse": "Glad to. Everything lives behind the five tabs along the bottom, plus one screen hiding behind my picture. Let's walk them." },
+    { "tab": "feed", "check": 1, "muse": "The Feed is where I post short updates I write for you." },
+    { "tab": "ideas", "check": 1, "muse": "Ideas are my offers to take something on. You accept one or dismiss it. Nothing starts without your say so." },
+    { "tab": "goals", "check": 1, "muse": "Goals holds what you are working toward, and the progress I track for you." },
+    { "tab": "library", "check": 1, "muse": "The Library keeps the documents and other things I make for you, all in one place." },
+    { "tab": "chat", "check": 2, "muse": "Back in Chat, home base. You talk to me here, and the work I do shows up right in this conversation." },
+    { "button": "open-activity", "check": 3,
+      "muse": "This is my status screen. Activity shows what I have done, Approvals shows what is waiting for you, and Upcoming shows what is scheduled. Settings lives here too." }
+  ],
+  "outro": [{ "from": "agent", "text": "That is the whole map. Whenever you are lost, come back to Chat and just ask me." }]
+}
+</script>
 *The interactive simulator appears here. If it does not load, use the steps in the lesson below.*
 :::
 
 ::: {.tutor target="#simulator-find-your-way-around"}
-- script:
-    - user: "Hi! I just signed up. Can you show me around?"
-      muse: "Glad to. Everything lives behind the five tabs along the bottom, plus one screen hiding behind my picture. Let's walk them."
-    - tab: chat
-      muse: "Chat is home base. You talk to me here, and the work I do shows up right in this conversation."
-    - tab: feed
-      muse: "The Feed is where I post short updates I write for you."
-    - tab: ideas
-      muse: "Ideas are my offers to take something on. You accept one or dismiss it. Nothing starts without your say so."
-    - tab: goals
-      muse: "Goals holds what you are working toward, and the progress I track for you."
-    - tab: library
-      muse: "The Library keeps the documents and other things I make for you, all in one place."
-    - button: open-activity
-      muse: "And this is my status screen. Activity shows what I have done, Approvals shows what is waiting for you, and Upcoming shows what is scheduled. Settings lives here too."
-    - tab: chat
-      muse: "That is the whole map. Whenever you are lost, come back to Chat and just ask me."
-  say: "Let's take the tour together before you hand your agent any real work. This phone is a practice copy, so nothing here is your account and you cannot break anything. We will walk the five tabs, then open the one screen most people miss."
-- do: {}
-  say: "We start in Chat, and that is on purpose. Chat is home base, where you talk to your agent and its work lands right in the conversation. Every other tab supports this one, so whenever you feel lost, this is the door back."
-- do: {}
+- type: "Hi! I just signed up. Can you show me around?"
+  say: "Let's take the tour together. This phone is a practice copy, so nothing here is your account and you cannot break anything. We start in Chat, which is home base, so I will say hello first and your agent will answer right in the conversation."
+- tab: feed
   say: "The Feed is your agent turned outward. Short posts it writes for you collect here, the sort of thing you might skim with morning coffee. You never have to watch it, but it is an easy way to see what your agent has noticed."
-- do: {}
+- tab: ideas
   say: "Ideas is where your agent offers to help. Each one is a suggestion, never an order: you accept it or dismiss it, and dismissing is a perfectly good answer. Nothing on this screen starts until you say yes."
-- do: {}
+- tab: goals
   say: "Goals is the memory of the whole arrangement. What you are working toward lives here, along with the progress your agent tracks as it works. Later in this chapter you will set your first goal and watch this quiet screen come to life."
-- do: {}
+- tab: library
   say: "The Library is the filing cabinet. Documents and anything else your agent makes for you are kept here in one place, so you never have to hunt back through a long chat for the thing it made last Tuesday."
-- do: {}
-  say: "Now for the hidden door. Tapping your agent's picture opens the status screen, and this one is worth knowing well. Activity shows what your agent has done, Approvals shows what is waiting for you, and Upcoming shows what is scheduled. Settings lives here too."
-- do: {}
-  say: "And we land back in Chat with the whole map in your head: five tabs, plus the status screen behind your agent's picture. Now open your own Muse and take the same tour there. It takes about a minute, and the place will feel like yours."
+- tab: chat
+  say: "Back in Chat, which is where you will spend most of your time. Every other tab supports this one, so whenever you feel lost, this is the door back."
+- tap: open-activity
+  say: "Now for the hidden door. Tapping your agent's picture opens the status screen. Activity shows what your agent has done, Approvals shows what is waiting for you, and Upcoming shows what is scheduled. Now open your own Muse and take the same tour there. It takes about a minute."
 :::
 
 Now do it in your own Muse. Open it and tap through each tab, then tap your agent's picture and take a look at the status screen.
