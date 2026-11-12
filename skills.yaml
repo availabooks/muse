@@ -37,9 +37,6 @@ skills:
   - id: x7g
     type: rule
     text: Ask me before any important step, such as a checkout, a booking or sending a message, and show me the details so I can check them.
-  - id: x7h
-    type: rule
-    text: Sign off messages as "[my name]'s Agent" and label every email you send for me as sent by my agent.
   - id: z2a
     text: how to choose a small app I can actually finish and publish
   - id: z2g

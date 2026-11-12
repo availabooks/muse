@@ -35,6 +35,12 @@
           "title": "Watch a Real Build",
           "filename": "appendix-a.html",
           "appendix": true
+        },
+        {
+          "id": "appendix-how-muse-understands-you",
+          "title": "How Muse Understands You",
+          "filename": "appendix-b.html",
+          "appendix": true
         }
       ]
     }
