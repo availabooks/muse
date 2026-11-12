@@ -13,7 +13,6 @@ Learning Objectives
 5. Read an approval card and decide whether to Allow or Deny it.
 6. Hand off shopping and website work and approve its important steps.
 7. Use draft, review, edit, approve before anything goes out.
-8. Save standing preferences so Muse signs off and labels email as your agent.
 :::
 :::
 
