@@ -38,15 +38,15 @@ skills:
     type: rule
     text: Ask me before any important step, such as a checkout, a booking or sending a message, and show me the details so I can check them.
   - id: z2a
-    text: how to choose a small app I can actually finish and publish
+    text: how to choose something small to build in a Space, small enough to finish and share
   - id: z2g
-    text: what a Space is in Muse, and the difference between a page I can publish to a public link and an app that keeps the information it collects private
+    text: what a Space is in Muse, and the difference between a page I can publish to a public link and a Space that keeps the information it collects private
   - id: z2b
-    text: how to build an app with an agent in steps, testing each step against the brief
+    text: how to build in a Space with an agent in steps, testing each step against the brief
   - id: z2f
-    text: "how to steer a build: plan first and say why, build in small steps with specific feedback, and check the work while respecting the agent's limits"
+    text: "how to steer a build: plan first and say why, build in steps with specific feedback, one fix at a time, and check the work while respecting the agent's limits"
   - id: z2c
-    text: how to share what I build (publish a page to a link, or show an app that stores information) and improve it from feedback
+    text: how to share what I build (publish a page to a link, or show a Space that stores information) and improve it from feedback
   - id: z2d
     type: rule
     text: When you build something for me, show me a working version at each step, and ask me before you publish or share anything.

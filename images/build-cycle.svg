@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <title id="t">The build cycle, drawn as a Ferris wheel</title>
+  <desc id="d">The build cycle drawn as a Ferris wheel that slowly turns. Each cabin carries one step: write the brief, build it with Muse, test it, fix it. The cabins stay upright as the wheel goes around, and when a cabin comes back to the top the loop starts again, a little better than the last time. When what you built works the way you want, it is ready to share.</desc>
+
+  <!--
+    How this graphic works: it is one self-contained SVG, with no scripts and no outside files.
+    The wheel turns on SVG's own animation timeline. Each cabin sits inside the turning wheel
+    and turns backwards around its own center on the same timeline, so the two motions stay in
+    perfect step and the cabins ride around the wheel yet stay upright, the way real Ferris
+    wheel cabins do. Hovering or focusing a cabin explains that step. Readers who prefer
+    reduced motion get the still picture.
+  -->
+  <style>
+    @media (prefers-reduced-motion: reduce) {
+      animateTransform { display: none; }
+    }
+    .cabin .card { transition: filter 0.25s ease; }
+    .cabin:hover .card, .cabin:focus .card { filter: brightness(1.07) drop-shadow(0 0 6px rgba(3, 105, 161, 0.45)); }
+    .name { font-size: 14px; font-weight: 700; fill: #0f172a; }
+    .sub { font-size: 11px; fill: #334155; }
+  </style>
+
+  <!-- stand -->
+  <path d="M 400 185 L 322 386" stroke="#334155" stroke-width="7" stroke-linecap="round"/>
+  <path d="M 400 185 L 478 386" stroke="#334155" stroke-width="7" stroke-linecap="round"/>
+  <line x1="238" y1="390" x2="562" y2="390" stroke="#334155" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="400" cy="185" r="10" fill="#0369a1" stroke="#ffffff" stroke-width="2.5"/>
+  <circle cx="400" cy="185" r="3.5" fill="#ffffff"/>
+
+  <!-- turning wheel: rim, spokes, and the four cabins -->
+  <g class="wheel">
+    <animateTransform attributeName="transform" type="rotate" from="0 400 185" to="360 400 185" dur="40s" repeatCount="indefinite"/>
+    <circle cx="400" cy="185" r="110" fill="none" stroke="#0369a1" stroke-width="5"/>
+    <circle cx="400" cy="185" r="86" fill="none" stroke="#7dd3fc" stroke-width="2"/>
+    <line x1="400" y1="75" x2="400" y2="295" stroke="#0369a1" stroke-width="3"/>
+    <line x1="290" y1="185" x2="510" y2="185" stroke="#0369a1" stroke-width="3"/>
+    <line x1="322" y1="107" x2="478" y2="263" stroke="#7dd3fc" stroke-width="2"/>
+    <line x1="478" y1="107" x2="322" y2="263" stroke="#7dd3fc" stroke-width="2"/>
+
+    <!-- cabin 1: top, write the brief -->
+    <g class="cabin" tabindex="0">
+      <title>1. Write the brief. Say what you want built, who it is for, and what done means, before any building starts.</title>
+      <g class="cabin-spin">
+        <animateTransform attributeName="transform" type="rotate" from="0 400 118" to="-360 400 118" dur="40s" repeatCount="indefinite"/>
+        <rect class="card" x="327" y="86" width="146" height="64" rx="12" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+        <text class="name" x="400" y="116" text-anchor="middle">1. Write the brief</text>
+        <text class="sub" x="400" y="134" text-anchor="middle">Say what you want built</text>
+      </g>
+    </g>
+
+    <!-- cabin 2: right, build it with Muse -->
+    <g class="cabin" tabindex="0">
+      <title>2. Build it with Muse. Muse does the building in your Space while you steer, one step at a time.</title>
+      <g class="cabin-spin">
+        <animateTransform attributeName="transform" type="rotate" from="0 510 228" to="-360 510 228" dur="40s" repeatCount="indefinite"/>
+        <rect class="card" x="437" y="196" width="146" height="64" rx="12" fill="#dbeafe" stroke="#0369a1" stroke-width="2"/>
+        <text class="name" x="510" y="226" text-anchor="middle">2. Build with Muse</text>
+        <text class="sub" x="510" y="244" text-anchor="middle">Muse builds, you steer</text>
+      </g>
+    </g>
+
+    <!-- cabin 3: bottom, test it -->
+    <g class="cabin" tabindex="0">
+      <title>3. Test it. Try what you built against your brief, the way someone using it for the first time would.</title>
+      <g class="cabin-spin">
+        <animateTransform attributeName="transform" type="rotate" from="0 400 338" to="-360 400 338" dur="40s" repeatCount="indefinite"/>
+        <rect class="card" x="327" y="306" width="146" height="64" rx="12" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+        <text class="name" x="400" y="336" text-anchor="middle">3. Test it</text>
+        <text class="sub" x="400" y="354" text-anchor="middle">Try it against your brief</text>
+      </g>
+    </g>
+
+    <!-- cabin 4: left, fix it -->
+    <g class="cabin" tabindex="0">
+      <title>4. Fix it. Give specific feedback with real examples, one fix at a time, then ride around the loop again.</title>
+      <g class="cabin-spin">
+        <animateTransform attributeName="transform" type="rotate" from="0 290 228" to="-360 290 228" dur="40s" repeatCount="indefinite"/>
+        <rect class="card" x="217" y="196" width="146" height="64" rx="12" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+        <text class="name" x="290" y="226" text-anchor="middle">4. Fix it</text>
+        <text class="sub" x="290" y="244" text-anchor="middle">One fix at a time</text>
+      </g>
+    </g>
+  </g>
+</svg>
