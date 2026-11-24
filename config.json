@@ -45,5 +45,9 @@
       ]
     }
   },
-  "audioEnabled": true
+  "audioEnabled": true,
+  "narration": {
+    "headingVoice": "en-US-AriaNeural",
+    "bodyVoice": "en-US-AndrewMultilingualNeural"
+  }
 }

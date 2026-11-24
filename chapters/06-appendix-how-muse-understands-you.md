@@ -1,3 +1,5 @@
+[Jump down to the skills checklist](#skills-checklist)
+
 People often say their agent just gets them. It answers in their style, remembers what they like, and picks up a job where the last conversation left off. That can feel like mind reading. It is not. It is good notes.
 
 Muse keeps its notes the way a good secretary keeps a filing cabinet: in plain text files, in one place, that it reads before it starts work. At the start of every conversation, Muse reads the files that say who you are, who it is, and how it should work. When something comes up, it searches its memory for what it has learned about that topic. And as it works with you, it writes down what it learns, so the next conversation starts smarter than the last one.
@@ -217,3 +219,12 @@ A person who takes good notes seems to have a great memory, and an agent is no d
 ## You can look inside
 
 None of this is hidden from you. Any time, you can ask Muse to show you what it remembers about you, and it will read the files back to you. If something is wrong, tell it, and it will fix the note. If there is something you would rather it not keep, ask it to forget it. The filing cabinet belongs to you. Muse just keeps it tidy.
+
+
+## Skills checklist
+
+You have finished this appendix when you can do everything on this list:
+
+- [ ] Explored the map of Muse's files and read what each part holds
+- [ ] Asked your own Muse to show you what it remembers about you
+- [ ] Corrected one note that was wrong, or asked Muse to forget something it kept

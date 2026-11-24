@@ -16,6 +16,8 @@ Learning Objectives
 :::
 :::
 
+[Jump down to the skills checklist](#skills-checklist)
+
 Building software used to mean learning to code first. In Muse, it does not. Muse builds in a place called a Space, and it builds the way Muse works best: you describe what you want in plain words, Muse builds it, you look at it and say what to fix, and the two of you go around that loop until it matches what you pictured.
 
 You never write code, and you never touch code. Your job is to decide what to build and to judge whether it works. Muse's job is the building. That does not make it effortless: a vague idea gets you a vague result. The skill in this chapter is the same one from the rest of the book, applied to building: say clearly what you want and what done means, then check what comes back.
@@ -199,25 +201,122 @@ Keep control by asking your agent to show you a working version at each step and
 
 **Simulator: Keep It Small and Build It.** Give the agent instructions for a small build, watch the build steps, and test the result.
 
-::: {.simulator #simulator-scope-and-build setup="scope-and-build"}
+**Follow along in your own Muse.** Open the app and make the same taps on your phone as the lesson makes them on the practice phone, one step at a time.
+
+::: {.simulator #simulator-pantry-planner-build setup="pantry-planner-build"}
 *The interactive simulator appears here.*
+<script type="application/json" class="muse-setup">
+{
+  "id": "pantry-planner-build",
+  "title": "Keep It Small and Build It",
+  "checklist": [
+    "Send the brief for the Pantry Planner",
+    "Hear the brief said back and confirm it",
+    "Let Muse build the first version",
+    "Open the Pantry Planner and test it",
+    "Ask for one specific fix",
+    "See the fixed version in your Library"
+  ],
+  "intro": "This is a practice build. You will brief me on a small Space, the Pantry Planner, and I will build it while you watch. Nothing here is real, so feel free to tap around.",
+  "steps": [
+    {
+      "user": "Build me a Space called the Pantry Planner. It is a Space that stores information, because it has to remember my list between visits. I will use it on my phone, in the kitchen and at the store. Done means: I can add an item and how many I have, see at a glance what is running low, and check an item off when I buy it.",
+      "muse": [
+        "Here is the brief as I understand it, in my own words. You want a Space called the Pantry Planner that stores information, so your list is still there when you come back. You will use it on your phone, in the kitchen and at the store. It is done when you can add an item and how many you have, spot what is running low at a glance, and check an item off when you buy it. Did I get that right?"
+      ],
+      "check": 0
+    },
+    {
+      "user": "That is right. Build the first version.",
+      "muse": [
+        "Building it now. I will keep it to the one job in the brief: your list, your counts, and what is running low.",
+        {
+          "card": {
+            "type": "space",
+            "id": "pantry-planner",
+            "title": "Pantry Planner",
+            "body": "Your first version is ready. Open it and try it out."
+          }
+        }
+      ],
+      "apply": {
+        "addLibrary": {
+          "id": "pantry-planner",
+          "icon": "🧺",
+          "title": "Pantry Planner",
+          "kind": "stores",
+          "html": "<div style='font-family:system-ui;padding:14px;color:#0f172a'><h2 style='margin:0 0 4px;font-size:19px'>Pantry Planner</h2><p style='margin:0 0 6px;color:#475569;font-size:13px'>What is in the pantry, and what is running low.</p><div style='display:flex;justify-content:space-between;border-top:1px solid #e2e8f0;padding:8px 0'><span><span style='display:inline-block;width:14px;height:14px;border:2px solid #0369a1;border-radius:3px;margin-right:8px'></span>Eggs</span><span>12</span></div><div style='display:flex;justify-content:space-between;border-top:1px solid #e2e8f0;padding:8px 0'><span><span style='display:inline-block;width:14px;height:14px;border:2px solid #0369a1;border-radius:3px;margin-right:8px'></span>Milk</span><span>1, running low</span></div><div style='display:flex;justify-content:space-between;border-top:1px solid #e2e8f0;padding:8px 0'><span><span style='display:inline-block;width:14px;height:14px;border:2px solid #0369a1;border-radius:3px;margin-right:8px'></span>Bread</span><span>2</span></div><div style='display:flex;justify-content:space-between;border-top:1px solid #e2e8f0;border-bottom:1px solid #e2e8f0;padding:8px 0'><span><span style='display:inline-block;width:14px;height:14px;border:2px solid #0369a1;border-radius:3px;margin-right:8px'></span>Rice</span><span>4</span></div><p style='color:#b45309;font-size:13px;margin:10px 0 0'>Running low: Milk</p></div>"
+        }
+      },
+      "check": 1
+    },
+    {
+      "space": "pantry-planner",
+      "muse": [
+        "That is the first version. Try the three things done promised: picture adding an item, find what is running low, and imagine checking an item off at the store."
+      ],
+      "check": 2
+    },
+    {
+      "user": "It works, but the check-off boxes are too small to tap. Make the check-off boxes bigger.",
+      "muse": [
+        "Good catch, and nicely specific. Bigger check-off boxes, coming up. Nothing else changes, so you can tell exactly what this fix did."
+      ],
+      "apply": {
+        "updateSpace": {
+          "id": "pantry-planner",
+          "html": "<div style='font-family:system-ui;padding:14px;color:#0f172a'><h2 style='margin:0 0 4px;font-size:19px'>Pantry Planner</h2><p style='margin:0 0 6px;color:#475569;font-size:13px'>What is in the pantry, and what is running low.</p><div style='display:flex;justify-content:space-between;align-items:center;border-top:1px solid #e2e8f0;padding:10px 0'><span><span style='display:inline-block;width:30px;height:30px;border:3px solid #0369a1;border-radius:6px;margin-right:10px;vertical-align:-8px'></span>Eggs</span><span>12</span></div><div style='display:flex;justify-content:space-between;align-items:center;border-top:1px solid #e2e8f0;padding:10px 0'><span><span style='display:inline-block;width:30px;height:30px;border:3px solid #0369a1;border-radius:6px;margin-right:10px;vertical-align:-8px'></span>Milk</span><span>1, running low</span></div><div style='display:flex;justify-content:space-between;align-items:center;border-top:1px solid #e2e8f0;padding:10px 0'><span><span style='display:inline-block;width:30px;height:30px;border:3px solid #0369a1;border-radius:6px;margin-right:10px;vertical-align:-8px'></span>Bread</span><span>2</span></div><div style='display:flex;justify-content:space-between;align-items:center;border-top:1px solid #e2e8f0;border-bottom:1px solid #e2e8f0;padding:10px 0'><span><span style='display:inline-block;width:30px;height:30px;border:3px solid #0369a1;border-radius:6px;margin-right:10px;vertical-align:-8px'></span>Rice</span><span>4</span></div><p style='color:#b45309;font-size:13px;margin:10px 0 0'>Running low: Milk</p></div>"
+        }
+      },
+      "check": 3
+    },
+    {
+      "space": "pantry-planner",
+      "muse": [
+        "There it is, fixed. This is now version 2 of the same Space, updated in place. Your list and your counts are still there, because a Space that stores information keeps what it remembers between visits."
+      ],
+      "check": 4
+    },
+    {
+      "tab": "library",
+      "muse": [
+        "And here is where it lives: your Library, next to everything else Muse keeps for you. Open it any time, and ask in the chat whenever you want a change."
+      ],
+      "check": 5
+    }
+  ],
+  "outro": "You have run the whole build cycle once: brief, build, test, one specific fix. In your own Muse, the same cycle builds your real first Space.",
+  "world": {
+    "library": [
+      {
+        "icon": "📅",
+        "title": "Volunteer dates",
+        "meta": "A page from the club"
+      }
+    ]
+  },
+  "instructions": "This is a practice build of the Pantry Planner, a Space that stores information. It cannot be published to a public link. Keep replies short and in character as Muse."
+}
+</script>
 :::
 
-::: {.tutor target="#simulator-scope-and-build"}
-- script: scope-and-build
-  say: "A build starts with a brief: who it is for, the one job it must do, and how someone opens it. A good brief is what lets Muse build the right Space the first time, so we will shape one together here."
+::: {.tutor target="#simulator-pantry-planner-build"}
+- script: pantry-planner-build
+  say: "A build starts with a brief, so that is where we start too. You will send the Pantry Planner brief from this chapter, hear Muse say it back, watch the first version arrive as a Space, and steer it with one specific fix."
+- goals: {}
+  say: "Here is our path: send the brief, hear it said back, let Muse build, open the Space and test it, ask for one specific fix, then see the fixed version waiting in the Library."
 - do: {}
-  say: "Here is a first pitch, the Pantry Planner, and notice what the agent does: it asks you to make the idea smaller before it builds anything. That pushback is a favor, so take it seriously."
+  say: "That message is the brief itself: what to build, that it stores information and why, who uses it and where, and what done means. Notice Muse does not build yet. It says the brief back in its own words, so a wrong turn gets caught while it is still just words."
 - do: {}
-  say: "Now pick a specific audience: one person, yourself, in the kitchen and at the store. A build aimed at everyone usually lands with no one, so naming the real user sharpens every choice that follows."
+  say: "You confirmed the brief, and Muse built the first version. That card in the chat is the build arriving: the Pantry Planner now exists as a Space. In your own Muse the same thing happens, a card you can open the moment the build finishes."
 - do: {}
-  say: "Next, pick the one job it must do well. One job done well beats five jobs done halfway, and you can always build the next job later."
+  say: "Now open it and look with your own eyes, the way a first time user would. Test it against done from the brief: picture adding an item and its count, spot what is running low, and imagine checking something off at the store."
 - do: {}
-  say: "Now pick the fastest way to open it: a link. How people reach your Space shapes what kind of Space it should be, so this choice belongs in the brief."
+  say: "Here is the steering skill in one line: the boxes are too small to tap, so the fix names exactly that. Specific feedback, one fix at a time, means you can tell whether the fix worked without wondering what else changed underneath you."
 - do: {}
-  say: "Now have Muse say the brief back to you in the chat, in its own words. Read it closely, because that restatement is your chance to catch a wrong turn before any building starts, and correct anything that sounds off in plain words."
+  say: "Same Space, now version 2, and your list survived the edit, because a Space that stores information keeps what it remembers. That is the difference this chapter keeps coming back to: a page shows things, and this kind keeps them."
 - do: {}
-  say: "Open the Pantry Planner and look at what that brief produced. In your own Muse you will do exactly this: brief first, then build, then look with your own eyes."
+  say: "And there it sits in your Library, ready whenever you are, next to everything else Muse keeps for you. You have run the whole cycle once now: brief, build, test, fix. The next section tests a build harder, and the one after that shares it."
 :::
 
 Now build yours. If you are following the example, send the Pantry Planner brief in your side chat. If you are building your own idea, send your brief instead. Get a first version started before you read the next section if you can. It does not have to be perfect. It should work.
@@ -249,21 +348,127 @@ Share your work with a few real people, such as a friend, a customer, or someone
 
 **Simulator: Share It and Publish Again.** Share the link, read the feedback, and publish the one change it asked for.
 
-::: {.simulator #simulator-share-and-ship-again setup="share-and-ship-again"}
+**Follow along in your own Muse.** Open the app and make the same taps on your phone as the lesson makes them on the practice phone, one step at a time.
+
+::: {.simulator #simulator-club-page-share setup="club-page-share"}
 *The interactive simulator appears here.*
+<script type="application/json" class="muse-setup">
+{
+  "id": "club-page-share",
+  "title": "Share It and Publish Again",
+  "checklist": [
+    "Open the Volunteer Dates page and check it",
+    "Open its Share sheet",
+    "Approve publishing it to a public link",
+    "Ask for the one change a reader wanted",
+    "Open the page again and see the bigger lines",
+    "Open the Share sheet and see it is out of date",
+    "Publish again and approve the new version"
+  ],
+  "intro": [
+    "This practice Space is a page, the club's Volunteer Dates. You will publish it to a link, hear what a reader says, fix one thing, and publish again. Nothing here is real.",
+    {
+      "card": {
+        "type": "space",
+        "id": "volunteer-dates",
+        "title": "Volunteer Dates",
+        "body": "The club page from the last section. Open it to check it before sharing."
+      }
+    }
+  ],
+  "steps": [
+    {
+      "space": "volunteer-dates",
+      "muse": [
+        "Here is the page, just as your club members will see it. The Saturdays, who is leading, and what each crew is doing. Give it one careful read before anyone else gets it."
+      ],
+      "check": 0
+    },
+    {
+      "share": "volunteer-dates",
+      "muse": [
+        "This is the Share sheet. Because this Space is a page, it can be published to a public link that anyone can open. Publishing always asks for your approval first, every time."
+      ],
+      "check": 1
+    },
+    {
+      "publish": "volunteer-dates",
+      "muse": [
+        "Published. That link now shows this version of the page, exactly as it looks right now. A published page is a snapshot: it does not change when the Space does."
+      ],
+      "check": 2
+    },
+    {
+      "user": "A club member read it on her phone and said the day and time lines are hard to read. Make those lines bigger.",
+      "muse": [
+        "One change, as asked: bigger day and time lines. The Space is updated, but remember, the link still shows the older snapshot until you publish again."
+      ],
+      "apply": {
+        "updateSpace": {
+          "id": "volunteer-dates",
+          "html": "<div style='font-family:system-ui;padding:14px;color:#0f172a'><h2 style='margin:0 0 4px;font-size:19px'>Volunteer Dates</h2><p style='margin:0 0 10px;color:#475569;font-size:13px'>Garden Club clean-up crew. Just show up; tools are provided.</p><div style='border-top:1px solid #e2e8f0;padding:10px 0'><div style='font-size:21px;font-weight:700'>Saturday, 9 AM</div><div>Park beds, led by Ana</div></div><div style='border-top:1px solid #e2e8f0;padding:10px 0'><div style='font-size:21px;font-weight:700'>Saturday, 9 AM</div><div>Tool shed, led by Marcus</div></div><div style='border-top:1px solid #e2e8f0;border-bottom:1px solid #e2e8f0;padding:10px 0'><div style='font-size:21px;font-weight:700'>Saturday, 10 AM</div><div>Flower beds, led by Priya</div></div></div>"
+        }
+      },
+      "check": 3
+    },
+    {
+      "space": "volunteer-dates",
+      "muse": [
+        "There is the page again, with the bigger day and time lines your reader asked for. The Space itself is new, but the public link still shows the first version. Open the Share sheet and see what it says."
+      ],
+      "check": 4
+    },
+    {
+      "share": "volunteer-dates",
+      "muse": [
+        "See the note on the sheet: the published link is out of date, because the Space changed after it was published. That note is your reminder that sharing the new version takes one more publish."
+      ],
+      "check": 5
+    },
+    {
+      "publish": "volunteer-dates",
+      "muse": [
+        "Approved and published again. The link now shows the new version, with the bigger lines your reader asked for. Same link, fresh snapshot."
+      ],
+      "check": 6
+    }
+  ],
+  "outro": "You have shared the way the cycle intends: publish, listen, fix one thing, publish again. A Space that stores information, like the Pantry Planner, cannot take a public link; you show it in person instead.",
+  "world": {
+    "library": [
+      {
+        "id": "volunteer-dates",
+        "icon": "📅",
+        "title": "Volunteer Dates",
+        "kind": "page",
+        "html": "<div style='font-family:system-ui;padding:14px;color:#0f172a'><h2 style='margin:0 0 4px;font-size:19px'>Volunteer Dates</h2><p style='margin:0 0 10px;color:#475569;font-size:13px'>Garden Club clean-up crew. Just show up; tools are provided.</p><div style='border-top:1px solid #e2e8f0;padding:8px 0'><div style='font-size:15px;font-weight:700'>Saturday, 9 AM</div><div>Park beds, led by Ana</div></div><div style='border-top:1px solid #e2e8f0;padding:8px 0'><div style='font-size:15px;font-weight:700'>Saturday, 9 AM</div><div>Tool shed, led by Marcus</div></div><div style='border-top:1px solid #e2e8f0;border-bottom:1px solid #e2e8f0;padding:8px 0'><div style='font-size:15px;font-weight:700'>Saturday, 10 AM</div><div>Flower beds, led by Priya</div></div></div>"
+      }
+    ]
+  },
+  "instructions": "This is a practice page called Volunteer Dates. It is a page, so it can be published to a public link, with approval each time. Keep replies short and in character as Muse."
+}
+</script>
 :::
 
-::: {.tutor target="#simulator-share-and-ship-again"}
-- script: share-and-ship-again
-  say: "Sharing is part of the cycle, not the end of it. You will share a link, read what one person says about it, and publish the one change she asks for, which is how a Space gets better."
+::: {.tutor target="#simulator-club-page-share"}
+- script: club-page-share
+  say: "Sharing is part of the cycle, not the end of it. This time the practice Space is a page, the club's Volunteer Dates, and you will publish it to a link, take one reader's feedback, and publish the fix, approving every step yourself."
+- goals: {}
+  say: "Here is our path: open the page and check it, open the Share sheet, approve the publish, ask for the one change a reader wanted, open the page again, see the sheet say the link is out of date, and publish once more."
 - do: {}
-  say: "Get the share link from the Space's card. That link is what anyone can open, so it is the thing you hand to a real person."
+  say: "First, open the page and read it the way a club member would. This checking habit matters more here than anywhere: once a link is out, anyone can open what it shows, so the last careful read happens before you share, not after."
 - do: {}
-  say: "Text the link to your sister. Sending it is the step that needs you, and it is worth doing: feedback from a real person beats your own tenth look at the page."
+  say: "The Share sheet is where sharing starts. Because this Space is a page, it can be published to a public link. Read what the sheet offers before you approve anything, the same way you read an approval card in the last chapter."
 - do: {}
-  say: "She asked for one feature. Add that, and only that. One change at a time keeps the cycle honest, because you can tell exactly what the change did."
+  say: "You approved, and it is published. That link shows this exact version, frozen as a snapshot. If you change the Space tomorrow, the link does not follow along, and that gap is exactly what the next steps are about."
 - do: {}
-  say: "Open Activity. The whole story is there: the link, the feedback, and the second version. In your own Muse, your Space's story will read the same way."
+  say: "A real reader tried it on her phone and asked for one thing: bigger day and time lines. So that is the one change you ask for, nothing else. Feedback from a real person is the next brief, and one change at a time keeps the cycle honest."
+- do: {}
+  say: "Now open the page again from its card and look at the fix with your own eyes. The bigger lines are right there in the Space, but remember, the public link is still showing the first version. That gap between the Space and its link is the whole point of this section."
+- do: {}
+  say: "Back at the Share sheet, it tells you plainly that the published link is out of date. I like this moment: the tool does not quietly update the link behind your back. It waits for you, because publishing is yours to approve."
+- do: {}
+  say: "Approved again, and the same link now shows the new version. That is the sharing rhythm: publish, listen, fix one thing, publish again. Remember the contrast, too: the Pantry Planner stores information, so it never gets a link like this, and you share it in person instead."
 :::
 
 You have finished this chapter's project when you have shared what you built with at least one other person: a working link to your page, or your Space shown in person or through screenshots and your story. That is the shared Space you take away from this chapter.
@@ -288,3 +493,17 @@ In this chapter you learned to build the way Muse works:
 - You tested against the brief, fixed what the tests found, and shared the result: a page published to a link, or a Space shown in person.
 
 You did not need to learn to code. You needed to decide clearly and check carefully. In the last chapter, you use the same skills for the everyday business of life.
+
+
+## Skills checklist
+
+You have finished this chapter when you can do everything on this list:
+
+- [ ] Started this chapter's side chat in Muse
+- [ ] Chose something small to build, or decided to build the Pantry Planner along with the chapter
+- [ ] Wrote a brief that says what your Space does, who it is for, and what done means
+- [ ] Heard Muse say your brief back and corrected it in your own words
+- [ ] Built the first version and opened it
+- [ ] Tested your Space against your brief and found what did not work
+- [ ] Fixed problems one at a time, with specific feedback, until your tests passed
+- [ ] Shared what you built: a page published to a working link, or a Space that stores information shown to someone in person

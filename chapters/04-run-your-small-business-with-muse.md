@@ -16,6 +16,8 @@ Learning Objectives
 :::
 :::
 
+[Jump down to the skills checklist](#skills-checklist)
+
 You now have the skills. This chapter puts them together on the business of life: the steady stream of small jobs that keeps your work, your home and your commitments running. That might be a small business, a job, a household, a club, a side project or a volunteer group. The tasks are much the same everywhere: follow-ups, reminders, plans and messages.
 
 ## Start a side chat for this chapter
@@ -64,21 +66,23 @@ The simulator below shows a day at a small bakery. The same moves work for a hou
 
 **Simulator: Run the Business Day.** Approve a drafted customer follow-up, review the numbers, and accept one idea.
 
+**Follow along in your own Muse.** Open the app and make the same taps on your phone as the lesson makes them on the practice phone, one step at a time.
+
 ::: {.simulator #simulator-run-the-business-day setup="run-the-business-day"}
 *The interactive simulator appears here.*
 :::
 
 ::: {.tutor target="#simulator-run-the-business-day"}
 - script: run-the-business-day
-  say: "A business day is the same skills in a row: draft, approve, look at the numbers, and choose what the agent works on next."
+  say: "A business day with an agent is the skills you already have, run in a row: a draft to approve, numbers to glance at, and one improvement to choose. This practice day belongs to a small bakery. Overnight, your agent checked the inbox and the register, and most of it is handled."
 - do: {}
-  say: "Open the customer draft and read it before anything is sent."
+  say: "One thing needs your eyes: a follow-up to the wholesale customer, City Grocer, about Friday's order. Open the draft and read it before anything is sent. Forty loaves, delivered by seven, same price as last week. If a detail were wrong, this read is where you would catch it."
 - do: {}
-  say: "Approve and send. The customer gets a message you have seen."
+  say: "The draft is right, so approve and send. The customer gets a message you have actually seen, signed and labeled as coming from your agent, and the send lands in your Activity log. Approving takes seconds; it is reading first that makes those seconds worth anything."
 - do: {}
-  say: "Open the numbers. A short report is enough to see whether the day needs you."
+  say: "Now the numbers from yesterday, on one short page: four hundred eighty-six dollars in sales, sourdough sold out by noon, and muffins quietly eating the profit in the waste bin. A report this short is enough to see whether the day needs you, and today it mostly does not."
 - do: {}
-  say: "Accept the muffin happy hour idea. You are still the one deciding what the agent takes on."
+  say: "Which brings us to the one idea waiting on the Ideas tab: a muffin happy hour to turn waste into sales. Accept it, and notice who decided. Your agent noticed the problem and did the math, but the call was yours. That is a business day with an agent, start to finish."
 :::
 
 Now do it in your own Muse with your two chosen tasks. Keep your daily watch running, and check what it tells you. When a task works well, ask your agent to remember how you like it done, and save that as a standing preference.
@@ -138,3 +142,16 @@ Copy the final profile from the learner profile panel and paste it into your mai
 ## Summary
 
 You sorted the business of your life into tasks to hand off, do together and keep. You reviewed your standing preferences, then ran real tasks through Muse with clear instructions and approvals. You judged your goal, completed your learner profile, and told Muse you have finished the book. You started as someone who used AI like a search box. You are now someone who can hire an agent.
+
+
+## Skills checklist
+
+You have finished this chapter when you can do everything on this list:
+
+- [ ] Started this chapter's side chat in Muse
+- [ ] Sorted your everyday tasks into three piles: hand off, do together, and keep
+- [ ] Reviewed your standing preferences and updated what has changed
+- [ ] Ran a real everyday task through Muse with clear instructions and approvals
+- [ ] Added a second daily watch, or handed off one more task from your do together pile
+- [ ] Judged your goal against its definition of done
+- [ ] Pasted your final learner profile into your main chat and told Muse you have finished the book

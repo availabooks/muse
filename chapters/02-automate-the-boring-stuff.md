@@ -16,6 +16,8 @@ Learning Objectives
 :::
 :::
 
+[Jump down to the skills checklist](#skills-checklist)
+
 Every day has small jobs that eat your attention: checking email, comparing prices, filling out forms, tracking a ticket price. None of them is hard. They are just boring, and they add up.
 
 This chapter is about handing those jobs to your agent without losing control. The key idea is trust that you build in steps. At first your agent drafts and you decide. As you see it do good work, you let it do more.
@@ -86,7 +88,9 @@ Before you connect anything, read what the connection allows. Reading mail is di
 
 In your own Muse, the job goes like this. Open Settings and find your connectors. Choose your email, read the card that lists what the connection allows, and allow it only when you are satisfied with that list. That is the whole job, and it is the one that counts: the rest of this chapter works with your real email.
 
-**Simulator: Connect Email.** Or watch those same steps happen here first, on the practice phone, and tap through them yourself if you like. Nothing real is connected in the simulator.
+**Simulator: Connect Email.** Watch those same steps happen on the practice phone. Nothing real is connected in the simulator.
+
+**Follow along in your own Muse.** Open the app and make the same taps on your phone as the lesson makes them on the practice phone, one step at a time.
 
 ::: {.simulator #simulator-connect-email setup="connect-email"}
 *The interactive simulator appears here.*
@@ -94,13 +98,13 @@ In your own Muse, the job goes like this. Open Settings and find your connectors
 
 ::: {.tutor target="#simulator-connect-email"}
 - script: connect-email
-  say: "A connector is access you grant on purpose. Read the card before you allow it."
+  say: "Everything your agent can reach, it reaches through a connector, and a connector is access you grant on purpose. Watch the Gmail connection happen on the practice phone, and notice the order of things: you read exactly what it allows before you allow anything."
 - do: {}
-  say: "Open Connectors from the card in the chat. Nothing is linked yet."
+  say: "Connectors opens from the card right there in the chat. This screen is the front door to everything your agent can touch: email, calendar, files, and more as you add them. Right now nothing is linked, and that is the honest starting point for everyone."
 - do: {}
-  say: "Tap Connect on Gmail. The next card lists what it is allowed to do."
+  say: "Tap Connect on Gmail, and do not rush past what happens next. Instead of connecting on the spot, the phone shows you a card that lists what this connection allows. That card is the whole point: the permission is spelled out before it is granted, not after."
 - do: {}
-  say: "It can read mail. Sending still waits for you, and you can turn it off in Settings. Allow the connection."
+  say: "Read it once more before you allow it: it can read your mail, sending still waits for your approval, and you can turn the whole thing off in Settings whenever you like. That is a fair deal, stated plainly, so allow the connection and we will put it to work."
 :::
 
 Now do it in your own Muse. Connect your email, stopping to read what you are allowing. If you are not comfortable connecting your main inbox, connect a secondary one, or wait and do the rest of the chapter with the simulator and drafts.
@@ -122,6 +126,8 @@ Write your watch as a brief, with the result you want and what done looks like. 
 > Each morning at 7, check my email for anything from customers, bills, or deadlines this week. Send me a short summary in chat. Ignore newsletters and promotions. If nothing matters, tell me "nothing today."
 
 **Simulator: Set the Daily Watch.** Your email is already connected, so this lesson is only about the watch: set one focused daily watch and see the report it sends you without being asked.
+
+**Follow along in your own Muse.** Open the app and make the same taps on your phone as the lesson makes them on the practice phone, one step at a time.
 
 ::: {.simulator #simulator-daily-watch setup="daily-watch"}
 *The interactive simulator appears here.*
@@ -177,21 +183,23 @@ You can also set a rule about important steps: your agent should ask before a pu
 
 **Simulator: Draft, Approve, Send.** The agent drafts an email. Review it, edit it, and approve it.
 
+**Follow along in your own Muse.** Open the app and make the same taps on your phone as the lesson makes them on the practice phone, one step at a time.
+
 ::: {.simulator #simulator-draft-approve-send setup="draft-approve-send"}
 *The interactive simulator appears here.*
 :::
 
 ::: {.tutor target="#simulator-draft-approve-send"}
 - script: draft-approve-send
-  say: "Nothing goes out until you read it, change it if you want, and approve it."
+  say: "Here is the loop that makes handing work to an agent safe: it drafts, you read, you change what you want, and only then does anything go out. Mrs. Lopez asked when her order will be ready, and the draft is waiting. Nothing has been sent."
 - do: {}
-  say: "Open the draft. Read it the way Mrs. Lopez would."
+  say: "Open the draft and read it the way Mrs. Lopez will: as a customer who just wants a straight answer. It is friendly and complete, maybe a little long. Reading with the receiver's eyes is the whole review skill, and it takes less than a minute."
 - do: {}
-  say: "Make it shorter. Same facts, fewer words. That is the edit step."
+  say: "Now the edit step, and notice how small it is: same facts, fewer words. You do not rewrite the draft yourself; you say what to change and the agent revises it. Most drafts need exactly one pass like this: a trim, a tone fix, a fact corrected."
 - do: {}
-  say: "Approve and send. It goes out signed as your agent and labeled so you can check it later."
+  say: "This version says everything the long one did, in about half the words, so approve and send. On this practice phone it goes out signed as your agent and filed under your agent label, so every send your agent makes sits in one place where you can find it."
 - do: {}
-  say: "Open Activity from your agent's picture. The send is in the log."
+  say: "Last step, and it is the one that makes trust possible: open Activity from your agent's picture at the top. The send is written in the log, in order, with everything else your agent has done. If it happened, it is in the log. That is your audit trail."
 :::
 
 Do it for real with one email you actually need to send. Ask your agent to draft a reply, read it carefully, ask for one change, and then approve it. This is your approved draft routine, and it is one of the main skills you will take from this book.
@@ -227,6 +235,8 @@ Read the whole card before you tap. Check the item, the price, the quantity or s
 In the simulator, two purchase cards arrive. The first one is wrong, and the wrong details are right there on the card for you to catch. Deny it, and say what was wrong. The agent looks again and brings a second card that matches what you asked for, and that one you allow.
 
 **Simulator: Shopping with Approval.** Two purchase cards arrive. Deny the wrong one and say why, then allow the one that matches.
+
+**Follow along in your own Muse.** Open the app and make the same taps on your phone as the lesson makes them on the practice phone, one step at a time.
 
 ::: {.simulator #simulator-shopping-with-approval setup="shopping-with-approval"}
 *The interactive simulator appears here.*
@@ -280,21 +290,23 @@ Shopping is not the only website work. Your agent can also sign in to a site and
 
 **Simulator: A Job on a Website.** Send Muse onto a site, pick the seats, and approve before anything is booked.
 
+**Follow along in your own Muse.** Open the app and make the same taps on your phone as the lesson makes them on the practice phone, one step at a time.
+
 ::: {.simulator #simulator-job-on-a-website setup="job-on-a-website"}
 *The interactive simulator appears here.*
 :::
 
 ::: {.tutor target="#simulator-job-on-a-website"}
 - script: job-on-a-website
-  say: "The agent can work on a website and stop before it pays. You approve the booking."
+  say: "Your agent can also work out on the web, in its own browser, while you watch. The job is two seats for Friday's community theater show. Watch for the pattern: it does the legwork, shows you what it found, and stops before any money moves."
 - do: {}
-  say: "Send it to book two seats for Friday. A card shows the site it is looking at."
+  say: "The request is sent, and the agent is off to the theater's site. That card is a live view of the page it is looking at, seat map and all. You are not handing over your own browser or your sign-in details; it works in its own, and you can watch it work."
 - do: {}
-  say: "Pick an open seat. B3 and B4 are free. Picking a seat does not pay for it."
+  say: "Pick the seats: B3 and B4, two together in the middle, are free at eighteen dollars each. Notice what picking does not do: it does not pay. Seats in a cart are still just seats, and the next card will prove it by asking before a dollar moves."
 - do: {}
-  say: "The card says the show, the seats, and thirty-six dollars. Allow the booking."
+  say: "Here is the moment this chapter keeps coming back to. The card says the show, Almost, Maine, the seats, B3 and B4, and the total, thirty-six dollars. Every row matches the job you gave it, so allow the booking, and not one second before you have read it."
 - do: {}
-  say: "Open Activity from your agent's picture. The booking is in the log, with a confirmation."
+  say: "Booked, and the proof is in two places: the receipt sits in your Library, and the whole job is written up in Activity, which you open from your agent's picture. Work done out on a website is still work you can audit, line by line, whenever you like."
 :::
 
 Now give your own Muse one small task on a website. Pick something low-stakes, such as comparing two products, tracking a price, or finding a place to eat. Watch its progress card in the chat, and approve or deny the steps that matter.
@@ -312,3 +324,17 @@ Copy the updated profile from the learner profile panel on this page and paste i
 ## Summary
 
 You learned to check an agent's work instead of trusting it because it sounds sure, and to build trust in steps. You connected your email, set up a daily watch, learned to read approval cards, handed off shopping and website work, and practiced draft, review, edit, approve. Your agent is doing real work, and you are still the one who decides. In the next chapter, you build something with it.
+
+
+## Skills checklist
+
+You have finished this chapter when you can do everything on this list:
+
+- [ ] Started this chapter's side chat in Muse
+- [ ] Connected your email and read what you are allowing Muse to do
+- [ ] Set up a daily watch on your email, then adjusted it in your own words
+- [ ] Checked a piece of your agent's work with a critical eye before trusting it
+- [ ] Reviewed a draft, edited it, and approved it before anything was sent
+- [ ] Read an approval card closely: denied the wrong card, then allowed the right one
+- [ ] Handed Muse a small shopping or website job and watched its progress card
+- [ ] Pasted your updated learner profile into your side chat and had your agent restate its rules

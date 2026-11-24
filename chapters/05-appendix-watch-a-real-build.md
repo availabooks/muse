@@ -2,6 +2,8 @@
 _$_import: muse-simulator
 ---
 
+[Jump down to the skills checklist](#skills-checklist)
+
 The best way to learn how a build goes is to watch one. This one is real. The practice phones in this book were built with Muse, in one long chat, by Eli, the author. He wanted a simulator to use in place of videos, and he built it by talking to his agent the way you are about to talk to yours.
 
 The phone below replays that chat in a shortened form. Eli's lines and Muse's replies are trimmed from the real conversation, so it reads quickly. Press Play and watch it go. Pause at any point and tap around if you like, since the phone is yours to use.
@@ -11,6 +13,8 @@ The phone below replays that chat in a shortened form. Eli's lines and Muse's re
 :::
 
 **Simulator: How the simulator was built.** Watch a real build, from the first request to the finished code.
+
+**Follow along in your own Muse.** Open the app and make the same taps on your phone as the lesson makes them on the practice phone, one step at a time.
 
 ::: {.simulator #simulator-how-it-was-built setup="first-five-minutes"}
 *The interactive simulator appears here. If it does not load, read the lessons below, which cover the same chat.*
@@ -82,3 +86,12 @@ The phone below replays that chat in a shortened form. Eli's lines and Muse's re
 :::
 
 Look at what Eli did and did not do. He never wrote code, and he never started with a long, perfect description. He worked in a loop: plan first, build in small steps, and check the work. Those three habits are written out in [Build and Share Your App](build-and-ship-your-app){.book-link}, where you use them on your own build.
+
+
+## Skills checklist
+
+You have finished this appendix when you can do everything on this list:
+
+- [ ] Watched the whole replay of the real build, from the first request to the finished code
+- [ ] Noticed the loop the author worked in: plan first, build in small steps, check the work
+- [ ] Spotted a moment where the author said no or changed direction, and what his agent did next

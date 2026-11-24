@@ -15,6 +15,8 @@ Learning Objectives
 :::
 :::
 
+Every chapter ends with a [skills checklist](#skills-checklist) of what you should know how to do. If you would rather learn by doing, jump down and work from the list.
+
 ## Welcome
 
 Most people use AI like a search box. They type a question, read the answer, and start over the next time. That works for quick questions. It does not work for getting things done.
@@ -39,7 +41,9 @@ You will leave with five things to show for it:
 
 ### How to use this book
 
-Two things run through this book.
+Three things run through this book.
+
+**Skills checklists.** Every chapter ends with a skills checklist: the things you should know how to do by the time you finish that chapter. The checklist is the standard for the whole book. If you can do everything on a chapter's list, you have what that chapter teaches, whether or not you read every page. So if you would rather learn by doing, jump to the checklist at the end of the chapter, work through its items, and use the chapter itself as a reference when you get stuck. Reading every page is a fine way to learn. It is just not the only way.
 
 **Your learner profile.** This is a short note you give to Muse. It tells Muse what you have learned so far and how you want to work together, and it grows as you learn more. The end of this chapter shows you how to use it.
 
@@ -87,6 +91,8 @@ The phone below is a practice copy of Muse. Press Play and it walks the five tab
 
 **Simulator: Find Your Way Around.** Visit each tab, then open the status screen behind your agent's picture.
 
+**Follow along in your own Muse.** Open the app and make the same taps on your phone as the lesson makes them on the practice phone, one step at a time.
+
 ::: {.simulator #simulator-find-your-way-around setup="first-five-minutes"}
 *The interactive simulator appears here. If it does not load, use the steps in the lesson below.*
 :::
@@ -121,9 +127,9 @@ The phone below is a practice copy of Muse. Press Play and it walks the five tab
 - do: {}
   say: "The Library is the filing cabinet. Documents and anything else your agent makes for you are kept here in one place, so you never have to hunt back through a long chat for the thing it made last Tuesday."
 - do: {}
-  say: "Now for the hidden door. Tapping your agent's picture opens the status screen, and this one is worth knowing well. Activity shows what your agent has done, Approvals shows what is waiting for you, and Upcoming shows what is scheduled. Settings lives here too."
+  say: "One more screen, and it is the one most people never find: the status screen, hiding behind your agent's picture at the top of the chat. We will open it as we land back in Chat, and it is worth the small trip, so keep your eyes on that picture."
 - do: {}
-  say: "And we land back in Chat with the whole map in your head: five tabs, plus the status screen behind your agent's picture. Now open your own Muse and take the same tour there. It takes about a minute, and the place will feel like yours."
+  say: "And here we are, back in Chat, with the status screen open over it. Activity shows what your agent has done, Approvals shows what is waiting for you, and Upcoming shows what is scheduled. Settings lives here too. That is the whole map: five tabs, plus this screen. Now open your own Muse and take the same tour there."
 :::
 
 Now do it in your own Muse. Open it and tap through each tab, then tap your agent's picture and take a look at the status screen.
@@ -157,21 +163,23 @@ The phone below is a practice copy of Muse. Press Play and it opens Settings and
 
 **Simulator: Data controls.** Open Settings and turn off the switch that shares your chats.
 
+**Follow along in your own Muse.** Open the app and make the same taps on your phone as the lesson makes them on the practice phone, one step at a time.
+
 ::: {.simulator #simulator-data-controls setup="data-controls"}
 *The interactive simulator appears here. If it does not load, use the steps in the lesson below.*
 :::
 
 ::: {.tutor target="#simulator-data-controls"}
 - script: data-controls
-  say: "This is a practice Muse. Nothing here is your account. I will turn off the switch that shares your chats."
+  say: "This phone is a practice copy of Muse, so nothing here touches your real account. We are going to walk to one switch, the one that decides whether your chats help improve AI at Meta, and turn it off together."
 - do: {}
-  say: "Menu is the last button on the bottom bar. Settings is at the bottom of that menu."
+  say: "That last button on the bottom bar is Menu. One tap opens the drawer, and the drawer is where everything else lives. Settings is in there, and that is where we are headed next."
 - do: {}
-  say: "Settings holds Data controls, along with Connectors, Wallet, and the rest."
+  say: "There it is, at the bottom of the menu: Settings. One tap, and you are looking at the whole control room: Connectors, Wallet, Permissions, and the one we want, Data controls."
 - do: {}
-  say: "Data controls is the privacy screen. Help improve our AI models is the switch that shares your chats."
+  say: "This is Data controls, the privacy screen. The switch at the top, Help improve our AI models, is the one that shares your chats, and right now it is on. The next tap turns it off."
 - do: {}
-  say: "Off means your interactions are not used to develop and improve AI at Meta. Reset, in red, deletes your data. Leave that one alone."
+  say: "Done, and the phone just confirmed it in the chat. That is the whole trip: Menu, Settings, Data controls, switch off. In your own Muse the same four taps take under a minute, and it stays off until you change it."
 :::
 
 Now do it in your own Muse. Open Settings, open Data controls, and turn **Help improve our AI models** off.
@@ -206,6 +214,8 @@ Press Play under the phone. That lesson hands Muse a script, then does the moves
 
 **Simulator: First Five Minutes.** Send a first message, give your agent a name, and visit each tab.
 
+**Follow along in your own Muse.** Open the app and make the same taps on your phone as the lesson makes them on the practice phone, one step at a time.
+
 ::: {.simulator #simulator-first-five-minutes setup="first-five-minutes"}
 *The interactive simulator appears here. If it does not load, use the steps in the lesson below.*
 :::
@@ -228,7 +238,9 @@ Press Play under the phone. That lesson hands Muse a script, then does the moves
       muse: "And we are back in Chat, our home base. That is the whole map: five tabs, and a conversation with an agent who now has a name."
   say: "Welcome to your very first lesson, and do not worry, there is nothing here you can break. This phone is a practice copy of Muse, so take your time and tap anything that catches your eye. We will say hello, name your agent, and walk the five tabs."
 - do: {}
-  say: "See how the agent answered right in the chat, just like a text thread with a friend? Now comes my favorite moment in any first meeting: the agent gets a name. It sounds like a small thing, but a named agent feels like yours, and that feeling matters every time you come back."
+  say: "See how the agent answered right in the chat, just like a text thread with a friend? That easy back and forth is how every conversation with your agent will feel. Now comes my favorite moment in any first meeting, so watch what the next message does."
+- do: {}
+  say: "There it is: your agent has a name, Alex, and you gave it. It sounds like a small thing, but a named agent feels like yours instead of a generic one, and that feeling matters every time you come back. You can change the name any time in Settings."
 - do: {}
   say: "Now we leave home base for a bit and visit the Feed. This is where your agent posts short updates it writes for you, the kind of thing you might read with your morning coffee. You never have to live in this tab, but it is a pleasant way to see what your agent has been up to."
 - do: {}
@@ -269,21 +281,85 @@ Write your goal in one sentence for the outcome and one sentence for what done l
 
 **Simulator: Set Your Goal.** Create a goal in the Goals tab and watch your agent start tracking it.
 
-::: {.simulator #simulator-set-your-goal setup="set-your-goal"}
+**Follow along in your own Muse.** Open the app and make the same taps on your phone as the lesson makes them on the practice phone, one step at a time.
+
+::: {.simulator #simulator-set-your-goal setup="first-goal"}
 *The interactive simulator appears here.*
+<script type="application/json" class="muse-setup">
+{
+  "id": "first-goal",
+  "title": "Set Your Goal",
+  "checklist": [
+    "Open the Goals tab",
+    "Tap Create a goal",
+    "Say your goal and what done means",
+    "See your goal being tracked"
+  ],
+  "intro": "Goals turn a vague intention into something I can track and work on between our chats. Give me one real aim, in your own words, and I will keep it in view from here on.",
+  "steps": [
+    {
+      "tab": "goals",
+      "muse": [
+        "This list holds what you are working toward. It is empty right now, which is exactly right for a new account. Tap Create a goal to give me the first one."
+      ],
+      "check": 0
+    },
+    {
+      "button": "create-goal",
+      "goto": "chat",
+      "muse": [
+        "What is the goal? Say it as an outcome, and add what done looks like, so I know what to aim at."
+      ],
+      "check": 1
+    },
+    {
+      "user": "My goal is to spend less time on email and still miss nothing important. Done means I get one summary each morning, and any reply that needs to go out waits for my approval.",
+      "muse": [
+        "Done. Your goal is created, and I am tracking it: one summary each morning, and replies wait for your approval before anything goes out. I will keep the progress current as we work.",
+        "Tap the Goals tab to see it in the list."
+      ],
+      "apply": {
+        "addGoal": {
+          "title": "Spend less time on email and miss nothing important",
+          "sub": "Tracking: one summary each morning, replies wait for approval",
+          "done": false
+        }
+      },
+      "check": 2
+    },
+    {
+      "tab": "goals",
+      "muse": [
+        "There it is, with its tracking line under it. This list is where you check progress, and where I report what I did."
+      ],
+      "check": 3
+    }
+  ],
+  "outro": "Your goal exists and is being tracked. Notice what just happened: you stated an outcome once, and now it persists between chats. That is the difference between an agent and a search box.",
+  "world": {
+    "feed": [],
+    "ideas": [],
+    "goals": [],
+    "library": []
+  },
+  "instructions": "This is a practice goal about spending less time on email. Keep replies short and in character as Muse."
+}
+</script>
 :::
 
 ::: {.tutor target="#simulator-set-your-goal"}
-- script: set-your-goal
-  say: "A goal is not a note. Watch one get created, then you will write your own."
+- script: first-goal
+  say: "A goal is more than a note: it is an outcome your agent keeps working toward between chats. Watch one get created on the practice phone, start to finish. In a moment you will write your own, so notice how this one is worded."
+- goals: {}
+  say: "Here is our path: open the Goals tab, tap Create a goal, say the goal and what done means, then see it sitting in the list, tracked. Four steps, and the first one is next."
 - do: {}
-  say: "Open the Goals tab. A new account has none yet."
+  say: "Here is the Goals tab, and on a new account it is empty, just like this. That emptiness is the point: nothing is being tracked until you say what matters. Everything you hand your agent later in this book traces back to a goal that starts right here."
 - do: {}
-  say: "Tap Create a goal. The chat asks what you are aiming at."
+  say: "That button, Create a goal, is the whole ceremony. One tap, and the chat simply asks what you are aiming at. No forms, no settings to hunt through. Your answer is the brief, so it deserves the same care as any instructions you give your agent."
 - do: {}
-  say: "I will send the goal. It names the outcome and what done means."
+  say: "Read the goal I just sent, because its shape is the lesson. It names the outcome, less time on email with nothing important missed, and then it says what done means: a morning summary, and replies waiting for approval. A goal written this way can actually be tracked."
 - do: {}
-  say: "Back on Goals, the goal is being tracked. Your agent keeps an eye on it from here."
+  say: "And there it sits in the list, with its tracking line underneath, where you can check on it any time. That is a goal: stated once, in your words, and now your agent keeps an eye on it for you. Next, you will write yours in your own Muse."
 :::
 
 ::: {.q3c}
@@ -295,6 +371,8 @@ Now do it in your own Muse. Open the Goals tab, create your goal, and look at wh
 Start with the practice phone if you like. It shows the whole pattern in about a minute, and the reading after it explains what you saw. Or skip down and read first. Either order works.
 
 **Simulator: Ideas and the Feed.** Accept one idea, dismiss one, read the day's Feed posts, then find the result in the Library.
+
+**Follow along in your own Muse.** Open the app and make the same taps on your phone as the lesson makes them on the practice phone, one step at a time.
 
 ::: {.simulator #simulator-ideas-and-the-feed setup="ideas-and-the-feed"}
 *The interactive simulator appears here.*
@@ -389,3 +467,17 @@ You are set up with Muse. In this chapter you:
 - Copied your first learner profile, so Muse knows where you are in the book.
 
 You have not handed your agent any real work yet. That starts in the next chapter, where you put Muse to work on the boring stuff.
+
+
+## Skills checklist
+
+You have finished this chapter when you can do everything on this list:
+
+- [ ] Signed up for Muse and said hello in your main chat
+- [ ] Visited all five tabs: Chat, Feed, Ideas, Goals, and Library
+- [ ] Opened the status screen from your agent's picture and found Activity, Approvals, and Upcoming
+- [ ] Gave your agent a name
+- [ ] Turned off Help improve our AI models in Data controls
+- [ ] Set a goal written as an outcome, with what done means
+- [ ] Wrote your "About me and my goal" paragraph and saved it as a standing preference
+- [ ] Pasted your learner profile into a chat and asked for a first step toward your goal
