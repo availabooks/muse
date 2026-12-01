@@ -75,16 +75,16 @@ Install Muse on your phone and sign in. You can also use Muse on the web at [mus
 
 Take a moment to look at the five tabs along the bottom of the screen. You will use all of them in this book.
 
-| Tab | What it is for |
-|---|---|
-| Chat | Home base. Talk to your agent and see its work right in the conversation. |
-| Feed | Short posts your agent writes for you. |
-| Ideas | Things your agent offers to take on, waiting for your yes or no. |
-| Goals | What you are working toward, what your agent is tracking, and progress. |
-| Library | Documents and other things your agent made, collected in one place. |
+| Icon | Tab | What it is for |
+|---|---|---|
+| ![Chat icon](images/tab-chat.svg) | Chat | Home base. Talk to your agent and see its work right in the conversation. |
+| ![Feed icon](images/tab-feed.svg) | Feed | Short posts your agent writes for you. |
+| ![Ideas icon](images/tab-ideas.svg) | Ideas | Things your agent offers to take on, waiting for your yes or no. |
+| ![Goals icon](images/tab-goals.svg) | Goals | What you are working toward, what your agent is tracking, and progress. |
+| ![Library icon](images/tab-library.svg) | Library | Documents and other things your agent made, collected in one place. |
 
 ::: {.q3a}
-Tap your agent's picture to open the status screen, which shows what your agent has done (Activity), what is waiting for you (Approvals), and what is scheduled (Upcoming). Settings is where you manage Connectors (the apps you let Muse reach, such as email), Wallet (how Muse pays for things), the secure credentials store (a locked place for your passwords), Permissions (what Muse is allowed to do), Devices, and Data controls (your privacy choices).
+Tap your agent's picture to open the status screen, which shows what your agent has done (Activity), what is waiting for you (Approvals), and what is scheduled (Upcoming). Settings is there too, and it is Muse's own Settings, inside the app, not your phone's Settings app. Settings is where you manage Connectors (the apps you let Muse reach, such as email), Wallet (how Muse pays for things), the secure credentials store (a locked place for your passwords), Permissions (what Muse is allowed to do), Devices, and Data controls (your privacy choices).
 :::
 
 The phone below is a practice copy of Muse. Press Play and it walks the five tabs, then opens your agent's status screen. Nothing on it is your account, and you can pause and tap around yourself.
@@ -154,7 +154,7 @@ Meta's full details are in the [Muse privacy policy](https://muse.ai/privacy). I
 Muse can use your chats to improve AI at Meta. That is a choice, and you can say no before you tell it anything personal.
 
 ::: {.r6u}
-Open Settings, then tap **Data controls**. Find the switch labeled **Help improve our AI models**. The line under it says what it does: it allows your interactions with Muse to be used to develop and improve AI at Meta. Turn the switch off. Off means your chats are not used that way. If it is already off, leave it off.
+In Muse, tap **Menu**, the last button on the bottom bar, then tap **Settings**, then tap **Data controls**. Find the switch labeled **Help improve our AI models**. The line under it says what it does: it allows your interactions with Muse to be used to develop and improve AI at Meta. Turn the switch off. Off means your chats are not used that way. If it is already off, leave it off.
 
 The same screen lists archived side chats, a way to import memory, and a way to download your agent data. **Reset** is different. It is shown in red, and it permanently deletes your Muse data, including chat history, files, and active tasks. Leave it alone unless you mean to erase the account. The name on the button is your agent's name.
 :::
