@@ -1,0 +1,22 @@
+# Publishes this book with AvailaBooks' shared workflow:
+# https://github.com/availabooks/book-ci
+#   manuscript   -> availabooks.com/<slug>/
+#   other branch -> a preview (run this workflow on it from the Actions tab)
+name: Publish
+
+on:
+  push:
+    branches: [manuscript]
+  workflow_dispatch:
+
+concurrency:
+  group: publish-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  publish:
+    uses: availabooks/book-ci/.github/workflows/publish.yml@v1
