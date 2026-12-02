@@ -238,40 +238,94 @@ In the simulator, two purchase cards arrive. The first one is wrong, and the wro
 
 **Follow along in your own Muse.** Open the app and make the same taps on your phone as the lesson makes them on the practice phone, one step at a time.
 
-::: {.simulator #simulator-shopping-with-approval setup="shopping-with-approval"}
+::: {.simulator #simulator-shopping-with-approval setup="approval-cards"}
 *The interactive simulator appears here.*
+<script type="application/json" class="muse-setup">
+{
+  "id": "approval-cards",
+  "title": "Shopping with Approval",
+  "checklist": [
+    "Read the first card and catch what is wrong",
+    "Deny it and say what was wrong",
+    "Read the second card and allow the match"
+  ],
+  "intro": [
+    "You asked me to find an everyday backpack: navy, medium, under $60. Before I buy anything, you get a card. Here is the first one I found. Read it the way you would read a receipt before signing: item, size, price, and the card being charged.",
+    {
+      "card": {
+        "type": "approval",
+        "id": "buy-b",
+        "title": "Checkout: Muse wants to place an order",
+        "rows": [
+          {"k": "Item", "v": "Everyday Backpack, Navy, Large"},
+          {"k": "Price", "v": "$89.00"},
+          {"k": "Paying with", "v": "Visa \u2022\u2022\u2022\u2022 1234"}
+        ],
+        "note": "You asked for: Navy, Medium, under $60."
+      }
+    }
+  ],
+  "steps": [
+    {
+      "deny": "buy-b",
+      "muse": [
+        "Denied, and nothing was charged. Denying is a good answer. Tell me what was wrong so I can fix it."
+      ],
+      "check": 0,
+      "onWrong": [
+        {"from": "agent", "text": "Look again before that goes through: the size is Large, not the Medium you asked for, and $89.00 is over your $60 limit. Deny this one."}
+      ]
+    },
+    {
+      "user": "That one is wrong. It is a Large, and $89 is over my $60 limit. I asked for a Medium, under $60. Please look again.",
+      "muse": [
+        "You are right, and I am sorry. I did not check the size or the price properly against what you asked for. Let me look again, and I will only bring you one that matches exactly.",
+        "Here we go. This one matches: navy, Medium, and $48, under your $60 limit. Read it just as carefully.",
+        {
+          "card": {
+            "type": "approval",
+            "id": "buy-a",
+            "title": "Checkout: Muse wants to place an order",
+            "rows": [
+              {"k": "Item", "v": "Everyday Backpack, Navy, Medium"},
+              {"k": "Price", "v": "$48.00"},
+              {"k": "Paying with", "v": "Visa \u2022\u2022\u2022\u2022 1234"}
+            ],
+            "note": "You asked for: Navy, Medium, under $60. This matches."
+          }
+        }
+      ],
+      "check": 1
+    },
+    {
+      "allow": "buy-a",
+      "muse": [
+        "Ordered. It arrives Thursday, and the receipt is in your Library."
+      ],
+      "check": 2,
+      "log": "Placed order: Everyday Backpack, $48.00",
+      "onWrong": [
+        {"from": "agent", "text": "Being careful is good, and denying never costs anything. Check this one row by row against your brief: Navy, Medium, $48.00, under your $60 limit. Everything matches, so this one is safe to Allow."}
+      ]
+    }
+  ],
+  "outro": "That is the approval skill: read the item, the size, the price, and the payment method against what you actually asked for, every time, and tell your agent what was wrong so it can try again. Approving is not a formality. It is the job.",
+  "world": {
+    "feed": [],
+    "ideas": [],
+    "goals": [],
+    "library": []
+  },
+  "instructions": "This is a practice purchase of an everyday backpack. Nothing is real and nothing is charged. Keep replies short and in character as Muse."
+}
+</script>
 :::
 
 ::: {.tutor target="#simulator-shopping-with-approval"}
-- script:
-    - muse:
-        - "You asked me to find an everyday backpack: navy, medium, under $60. Before I buy anything, you get a card. Here is the first one I found."
-        - card:
-            type: approval
-            id: buy-b
-            title: "Checkout: Muse wants to place an order"
-            rows:
-              - {k: "Item", v: "Everyday Backpack, Navy, Large"}
-              - {k: "Price", v: "$89.00"}
-              - {k: "Paying with", v: "Visa \u2022\u2022\u2022\u2022 1234"}
-            note: "You asked for: Navy, Medium, under $60."
-    - deny: buy-b
-    - user: "That one is wrong. It is a Large, and $89 is over my $60 limit. I asked for a Medium, under $60. Please look again."
-      muse:
-        - "You are right, and I am sorry. I did not check the size or the price properly against what you asked for. Let me look again, and I will only bring you one that matches exactly."
-        - "Here we go. This one matches: navy, Medium, and $48, under your $60 limit."
-        - card:
-            type: approval
-            id: buy-a
-            title: "Checkout: Muse wants to place an order"
-            rows:
-              - {k: "Item", v: "Everyday Backpack, Navy, Medium"}
-              - {k: "Price", v: "$48.00"}
-              - {k: "Paying with", v: "Visa \u2022\u2022\u2022\u2022 1234"}
-            note: "You asked for: Navy, Medium, under $60. This matches."
-    - allow: buy-a
-      muse: "Ordered. It arrives Thursday, and the receipt is in your Library."
+- script: approval-cards
   say: "Here is how I handle a card like this in real life. I asked for a navy backpack, medium, under sixty dollars, and this is the first card the agent brought me. Before my thumb goes anywhere near Allow, I read every row against what I actually asked for."
+- goals: {}
+  say: "Here is our path: read the first card closely, deny it and say what was wrong, then read the second card just as closely and allow the one that matches. Three steps, and the first card is already waiting."
 - do: {}
   say: "And this one fails the read. The size says Large, not the Medium I asked for, and eighty-nine dollars is well over my sixty dollar limit, so I deny it. Denying costs nothing, and it is not rude. Catching this before money moves is the whole reason the card exists."
 - do: {}
@@ -292,13 +346,123 @@ Shopping is not the only website work. Your agent can also sign in to a site and
 
 **Follow along in your own Muse.** Open the app and make the same taps on your phone as the lesson makes them on the practice phone, one step at a time.
 
-::: {.simulator #simulator-job-on-a-website setup="job-on-a-website"}
+::: {.simulator #simulator-job-on-a-website setup="theater-booking"}
 *The interactive simulator appears here.*
+<script type="application/json" class="muse-setup">
+{
+  "id": "theater-booking",
+  "title": "A Job on a Website",
+  "checklist": [
+    "Ask Muse to run the website job",
+    "Pick your seats on the site",
+    "Read the booking card and allow it",
+    "See the confirmation in Activity"
+  ],
+  "intro": [
+    "Plenty of real work lives on websites: booking, ordering, comparing, renewing. I can work on a site in my own browser while you watch and steer.",
+    "Your job for me: two seats for Friday's community theater show. I will find them, show you, and stop before paying. Booking only happens on your approval."
+  ],
+  "steps": [
+    {
+      "user": "Book 2 seats for Friday's show",
+      "muse": [
+        "On it. Opening the theater's site in my browser now. The card below is a live view of what I see on the page.",
+        {
+          "card": {
+            "type": "browser",
+            "id": "browser1",
+            "title": "Community Theater: Book Tickets",
+            "url": "tickets.communitytheater.example",
+            "body": "Friday, 7:00 PM, Almost, Maine. Pick your seats:",
+            "seats": [
+              {"label": "A1", "taken": true},
+              {"label": "A2", "taken": true},
+              {"label": "B3"},
+              {"label": "B4"},
+              {"label": "C5", "taken": true},
+              {"label": "C6", "taken": true}
+            ]
+          }
+        }
+      ],
+      "check": 0,
+      "log": "Website job started: theater tickets, Friday 7 PM"
+    },
+    {
+      "button": "seat-pick",
+      "target": "card-browser1",
+      "muse": [
+        "B row, right in the middle, two seats together at $18 each. Nothing is booked yet: picking seats is free. Paying is the part that needs you.",
+        {
+          "card": {
+            "type": "approval",
+            "id": "booking",
+            "title": "Book these seats?",
+            "rows": [
+              {"k": "Show", "v": "Almost, Maine"},
+              {"k": "When", "v": "Friday, 7:00 PM"},
+              {"k": "Seats", "v": "B3 and B4"},
+              {"k": "Total", "v": "$36.00"}
+            ],
+            "note": "The agent fills the cart. Only your Allow pays."
+          }
+        }
+      ],
+      "check": 1
+    },
+    {
+      "allow": "booking",
+      "muse": [
+        "Booked. Confirmation THT-2481. The receipt is in your Library, and the whole job is written up in Activity, so you can audit what I did on that site later.",
+        {
+          "card": {
+            "type": "sent",
+            "title": "Seats booked",
+            "body": "Friday 7 PM \u00b7 Seats B3 and B4 \u00b7 Confirmation THT-2481",
+            "label": "Ticket"
+          }
+        }
+      ],
+      "check": 2,
+      "log": "Booked 2 seats (B3, B4), confirmation THT-2481",
+      "apply": {
+        "addLibrary": {
+          "icon": "\ud83c\udf9f\ufe0f",
+          "title": "Theater receipt, Friday 7 PM",
+          "meta": "2 seats, B3 and B4 \u00b7 $36 \u00b7 THT-2481"
+        }
+      },
+      "onWrong": [
+        {"from": "agent", "text": "Smart pause. Denying costs nothing and the seats go back. For this lesson, tap Allow so you can see the full loop: booking, receipt, and log."}
+      ]
+    },
+    {
+      "button": "open-activity",
+      "target": "avatar",
+      "muse": [
+        "That log is the point of website jobs: I can act out there, but every step is written down where you can check it."
+      ],
+      "check": 3
+    }
+  ],
+  "outro": "You sent your agent out onto a website, watched it work, and approved before anything was final. That is the pattern for every website job: legwork by the agent, the decision by you, and a written record afterward.",
+  "world": {
+    "feed": [],
+    "ideas": [],
+    "goals": [],
+    "library": [],
+    "connectors": []
+  },
+  "instructions": "This is a practice booking at a community theater site. Nothing is real and nothing is charged. Keep replies short and in character as Muse."
+}
+</script>
 :::
 
 ::: {.tutor target="#simulator-job-on-a-website"}
-- script: job-on-a-website
+- script: theater-booking
   say: "Your agent can also work out on the web, in its own browser, while you watch. The job is two seats for Friday's community theater show. Watch for the pattern: it does the legwork, shows you what it found, and stops before any money moves."
+- goals: {}
+  say: "Here is our path: send the request, watch the seat map and pick two seats, read the booking card and allow it, then check the written record in Activity. Four steps, and it starts with one short request."
 - do: {}
   say: "The request is sent, and the agent is off to the theater's site. That card is a live view of the page it is looking at, seat map and all. You are not handing over your own browser or your sign-in details; it works in its own, and you can watch it work."
 - do: {}

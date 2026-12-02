@@ -386,7 +386,7 @@ Start with the practice phone if you like. It shows the whole pattern in about a
 - do: {}
   say: "We will accept the Friday update email, and watch what accepting really means. Your agent starts a short job, drafts the email from your calendar and notes, and then stops and waits for your approval. Accepting an idea never sends anything. It just begins the work where you can see it."
 - do: {}
-  say: "Now the birthday idea, and this one we let go. Dismissing is not rejecting your agent; it is steering it, and a dismissed idea costs you nothing and makes no work at all. A good assistant would rather offer ten things and have you pick one than quietly do the wrong thing."
+  say: "And the birthday idea is the one we let go, dismissed with a single tap. Dismissing is not rejecting your agent; it is steering it, and a dismissed idea costs you nothing and makes no work at all. A good assistant would rather offer ten things and have you pick one than quietly do the wrong thing."
 - do: {}
   say: "A quick stop at the Feed before we finish. These are short posts your agent writes for you, briefings and things it noticed, yours to read whenever you like. Nothing here piles up as homework, and nobody is keeping score. It is simply there when you want it."
 - do: {}
