@@ -212,7 +212,7 @@ Here is a map of the files Muse keeps. Hover over each part of the picture, or t
 - **goals/.** One folder for each goal you are tracking, holding its notes and the documents and pages made for that goal.
 - **Your files.** The finished work, kept where you can open it, download it, or share it: documents, pages, and files made for you.
 
-## Why this works so well
+## Why it works so well
 
 A person who takes good notes seems to have a great memory, and an agent is no different. Because the notes are files, they last. They do not fade when a chat ends, and they can be searched, so a detail from weeks ago can come back the moment it matters. Your learner profile works the same way: it is a note you control, telling Muse where you are in this book, and Muse treats it as part of its standing instructions.
 
