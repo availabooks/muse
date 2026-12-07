@@ -56,9 +56,11 @@ skills:
   - id: w9a
     text: how to choose which everyday tasks to hand off, which to do with my agent, and which to keep
   - id: w9b
-    text: how to run the everyday business of life, such as follow-ups, reminders and plans, through my agent
+    text: how to run the everyday business of life through my agent by connecting the apps I already use, such as my calendar, my files, shopping, social and design apps
   - id: w9c
     text: how to review and update my standing preferences as my work and life change
+  - id: w9g
+    text: how to set a standing routine so my agent runs recurring jobs on schedule and reports back to me
   - id: w9d
     type: rule
     text: Draft messages to other people and plans for my approval, and set reminders for follow-ups so none slip.
