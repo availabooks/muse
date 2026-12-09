@@ -20,13 +20,13 @@ Learning Objectives
 
 You now have the skills. You can brief your agent and say what done means. You have connected your email, set a daily watch, and learned to read an approval card before anything is sent, bought or booked. You have built and shared a Space. This last chapter ends the book with a scenario, and the scenario plugs those skills into the rest of your life.
 
-Here it is. The hiking club's monthly meeting was almost over when the president said the words every club member dreads hearing next: "We need a new secretary. Ours is moving away." Every head turned toward you. Before you could think of a reason to say no, the job was yours, and so was the week that comes with it:
-
-- The spring cleanup is three weeks away, and the trail fund is eighty-eight dollars short of the tools it needs
-- The Saturday hikes live in the old secretary's notebook, so members keep asking when they are, and two people showed up on the wrong Saturday last month
-- Nobody has ordered the cleanup supplies
-- The photos from the last hike are still sitting on your phone, and nobody outside the trailhead has seen them
-- The big spring hike, the one that brings in new members, needs a flyer up by next week
+> Here it is. The hiking club's monthly meeting was almost over when the president said the words every club member dreads hearing next: "We need a new secretary. Ours is moving away." Every head turned toward you. Before you could think of a reason to say no, the job was yours, and so was the week that comes with it:
+>
+> - The spring cleanup is three weeks away, and the trail fund is eighty-eight dollars short of the tools it needs
+> - The Saturday hikes live in the old secretary's notebook, so members keep asking when they are, and two people showed up on the wrong Saturday last month
+> - Nobody has ordered the cleanup supplies
+> - The photos from the last hike are still sitting on your phone, and nobody outside the trailhead has seen them
+> - The big spring hike, the one that brings in new members, needs a flyer up by next week
 
 That is the business of life in miniature: a calendar to keep, members to write to, money to ask for and track, supplies to order, and news to share. Done the slow way, it eats your evenings for a month. You are not going to do it the slow way. This chapter is you running that week, one job at a time, with your agent doing the clerking. You make the calls and read what matters. You still get to go on the hikes.
 
@@ -36,27 +36,47 @@ Your club is a stand-in. The same jobs run a household, a team at work, a small 
 
 Open Muse and create a new side chat named "Chapter 4: Automate the Business of Life". Do the examples and exercises in this chapter there, so they stay in one place and apart from your main chat. Your real, everyday requests can keep going in your main chat.
 
+Then send this as your first message in the side chat. It tells Muse the game you are playing, so it can play along. This prompt goes into your Muse, not into a notebook: copy it with the button under it, and paste it into the side chat.
+
+"This side chat is my practice space for Chapter 4 of Hire Your First Agent, a book from AvailaBooks about working with Muse. In this chapter I am pretending to be the secretary of a hiking club. Play along with me, and treat the club, its members, its calendar and its trail fund as the job in front of us. But know that the tasks I give you here are for demonstration and learning only. This is not my real club, and I am not going to use any of this work in real life. It is just practice."
+
+<p><button type="button" style="display:inline-flex;align-items:center;gap:.4rem;min-height:2.5rem;cursor:pointer;font:inherit;font-size:.95rem;color:#ffffff;background:#6d28d9;border:1px solid #6d28d9;border-radius:4px;padding:.45rem .9rem" onclick="var t='This side chat is my practice space for Chapter 4 of Hire Your First Agent, a book from AvailaBooks about working with Muse. In this chapter I am pretending to be the secretary of a hiking club. Play along with me, and treat the club, its members, its calendar and its trail fund as the job in front of us. But know that the tasks I give you here are for demonstration and learning only. This is not my real club, and I am not going to use any of this work in real life. It is just practice.';var b=this;var l=b.querySelector('.copy-label');function done(){l.textContent='Copied';setTimeout(function(){l.textContent='Copy this prompt';},2000);}function fb(){var ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');done();}catch(e){l.textContent='Copy the text above by hand';}document.body.removeChild(ta);}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done,fb);}else{fb();}"><span class="material-symbols-outlined" style="font-size:1.15rem">content_copy</span><span class="copy-label">Copy this prompt</span></button></p>
+
 One rule for this chapter: do the jobs. Every section below is an activity, not a reading assignment. When a section calls for a calendar, a draft, a ledger, an order or a flyer, make it, in that side chat, as you reach it. Where your own life has the same job waiting, do that one instead, and let the club keep as your example. The one exception is the Instagram post, and that section says why.
 
 ## Meet your club
 
-The week that landed on you is not a one-off. It is the job, every month. The club is small: a few dozen members, a hike most Saturdays, a meeting once a month, and a trail fund that pays for tools, cleanup supplies and the odd map printing. It runs because somebody keeps the small jobs moving. That somebody is now you, and the secretary's jobs are these:
-
-- Keep the calendar of hikes and meetings, and remind people what is coming
-- Write to the members: news, reminders and the occasional ask
-- Ask for donations to the trail fund, and keep track of who gave
-- Order supplies for hikes and cleanup days
-- Post photos and news, so members show up and new people find the club
-- Make flyers for the big hikes and the cleanup day
+> The week that landed on you is not a one-off. It is the job, every month. The club is small: a few dozen members, a hike most Saturdays, a meeting once a month, and a trail fund that pays for tools, cleanup supplies and the odd map printing. It runs because somebody keeps the small jobs moving. That somebody is now you, and the secretary's jobs are these:
+>
+> - Keep the calendar of hikes and meetings, and remind people what is coming
+> - Write to the members: news, reminders and the occasional ask
+> - Ask for donations to the trail fund, and keep track of who gave
+> - Order supplies for hikes and cleanup days
+> - Post photos and news, so members show up and new people find the club
+> - Make flyers for the big hikes and the cleanup day
 
 None of these jobs is hard. Together they eat an evening a week, and they are exactly the kind of work this book has been training your agent for. Before you hand any of them over, sort them the way you would sort any work.
+
+You do not have to invent the club as you go. Its facts are written out for you, in the box below. Open it whenever a section asks you for a detail, and take the answer from there.
+
+<details style="background:#EDEFF3;border:1px solid #DCE0E7;border-radius:0.8rem;padding:0.9rem 1.1rem;margin:1.2rem 0">
+<summary style="cursor:pointer;font-weight:700;color:#16233D;font-size:1.05rem">The club at a glance</summary>
+
+- **The club.** The Canyon Hiking Club: 24 members, on the trail most Saturdays since long before you joined. Mara Jensen is the president, the one who handed you the secretary's job.
+- **The hikes.** Every Saturday, 9:00 in the morning, from the Canyon Trailhead. About three hours, four to six miles. A dozen members on a typical Saturday.
+- **The meeting.** The first Tuesday of every month, 6:30 in the evening, in the meeting room at the public library.
+- **The trail fund.** The club is saving for a set of cleanup tools that costs $300. The fund stands at $212, so it is $88 short. The ask is $10 a member.
+- **The spring cleanup.** Three Saturdays from now, 9:00 to noon, at the Canyon Trailhead. The supplies budget is $60: trash bags, work gloves, bottled water and granola bars.
+- **The big spring hike.** The Saturday after the cleanup, same trailhead, same 9:00 start. This is the hike the flyer is for, the one that brings in new members.
+
+</details>
 
 ::: {.w9a}
 Not every task belongs with an agent. Sort your tasks into three piles:
 
 - **Hand off.** Repetitive, clear, and low-risk if it goes slightly wrong. Examples: keeping the calendar, updating the donation ledger, drafting the weekly reminder.
 - **Do together.** Important, but your agent can do the heavy lifting while you decide. Examples: the donation ask, the flyer, a post about a hard decision the club made.
-- **Keep.** Sensitive, personal, or where your judgment and relationship are the whole point. Examples: settling a disagreement between members, deciding who leads the club next year, anything involving money moving without your approval.
+- **Keep.** Sensitive, personal, or where your judgment and relationship are the whole point. Examples: settling a disagreement between members, deciding who leads the club next year.
 :::
 
 List the jobs your club needs done in a month, or the jobs your household, team or group needs done, if you would rather work on your own life directly. Put each one in a pile. The rest of this chapter works through the club's list, and you will see your own list in it.
@@ -75,9 +95,35 @@ Each connection gives your agent a new reach. This chapter uses five:
 - **Instagram.** The club's public face. Your agent can draft a post from a hike and put it up once you have seen it and approved it.
 - **Canva.** Design. Your agent can make the club's flyers there, ready for you to check, print or post.
 
-There are more in Connectors: music, travel, money, health and others. Connect only what you will use. A connection is a permission, and you can take any of them back on the same screen, any time.
+There are more in Connectors: music, travel, money, health and others. Connect only what you will use. A connection is a permission, and you can take any of them back in Settings, any time.
 
-Connect the five above now, in your chapter side chat. For each one, sign in the way you did for email and read what the permission screen says before you allow it. Then ask Muse one small question that proves the bridge works, such as what is on your calendar this week, or what files are in your Drive.
+### Adding a connector
+
+Adding a connector is the same dance every time, so here it is once, with Canva. If Canva is new to you: it is a design app for making flyers, posters and social posts from ready made layouts, and the club's flyer later in this chapter is made with it. The app in the pictures does not matter. The steps are the pattern, and every connector in this chapter follows them.
+
+1. Open the menu and tap **Connectors**. If your menu does not show Connectors, open **Settings** instead. You can always reach the same screen from there.
+
+![The menu. Connectors sits under More.](images/connect-menu.png){width=300px}
+
+2. Find the app in the list and tap **Connect** beside its name. If the list is long, search for it at the top of the screen.
+
+![Canva in the list, with Connect beside its name.](images/connect-canva-row.png){width=300px}
+
+3. Before anything connects, Muse shows you a sheet about the app: what it is for, what Muse will be able to reach there, and a plain warning to keep an eye on things. Read it. Then tap **Connect**.
+
+![The Canva sheet. It says what Muse can reach, before you tap Connect.](images/connect-canva-sheet.png){width=300px}
+
+4. From here, sign in to Canva, or create a new account if you do not have one yet. Once you are logged in, allow the permissions it asks for, and you will be sent back to the Muse app.
+
+![Signing in to Canva, or making a new account.](images/connect-canva-sign-in.png){width=300px}
+
+5. Go back to the Connectors list and look at the word beside the app. It said Connect, and now it says **View**. The bridge is built.
+
+![Canva after connecting. The word beside it now says View.](images/connect-canva-done.png){width=300px}
+
+That is the whole pattern: menu, Connectors, Connect, read the sheet, sign in, and check for the word View. Google Calendar, Google Drive, Walmart and Instagram follow it step for step. Only two things change from app to app: the words on the sheet, and the sign in. Read the sheet fresh each time, and you can add any connector Muse offers.
+
+Connect the five above now, in your chapter side chat, following those steps for each one. Then ask Muse one small question that proves each bridge works, such as what is on your calendar this week, or what files are in your Drive.
 
 ::: {.w9b}
 With these bridges crossed, your agent stops being a chat you visit and becomes a clerk who can run the everyday business of life with you: follow-ups, reminders, records and plans, handled in the apps where they already live.
@@ -85,9 +131,25 @@ With these bridges crossed, your agent stops being a chat you visit and becomes 
 
 ## Put the club on the calendar
 
-First job first, because two members already showed up on the wrong Saturday. A club lives on its calendar. If the hike is not on it, nobody comes, or everybody comes on different days.
+> First job first, because two members already showed up on the wrong Saturday. A club lives on its calendar. If the hike is not on it, nobody comes, or everybody comes on different days.
 
-Do the first job now. In your side chat, ask Muse to set up the club's rhythm: a hike every Saturday morning and a members' meeting on the first Tuesday evening of the month. Say where the hikes start, how long they run, and who should be reminded. Then ask Muse to read the calendar back to you, and check it the way you check any work: right days, right times, right place.
+Do the first job now, in your side chat:
+
+1. Ask Muse to set up the club's rhythm: a hike every Saturday morning, and a members' meeting on the first Tuesday evening of the month.
+2. Say where the hikes start, how long they run, and who should be reminded.
+3. Ask Muse to read the calendar back to you.
+4. Check the read-back the way you check any work: right days, right times, right place.
+
+If you want the club's actual rhythm to work with, it is spelled out here:
+
+<details style="background:#EDEFF3;border:1px solid #DCE0E7;border-radius:0.8rem;padding:0.9rem 1.1rem;margin:1.2rem 0">
+<summary style="cursor:pointer;font-weight:700;color:#16233D;font-size:1.05rem">The club's rhythm, spelled out</summary>
+
+- **Hikes:** every Saturday, 9:00 in the morning, Canyon Trailhead, about three hours.
+- **Meeting:** the first Tuesday of the month, 6:30 in the evening, public library meeting room.
+- **Reminders:** the hike reminder goes to all 24 members, and so does the meeting reminder.
+
+</details>
 
 Two habits make a calendar connection worth having:
 
@@ -98,45 +160,71 @@ Done, for this section, means the next month of hikes and the next meeting are o
 
 ## Ask for donations, and keep the ledger
 
-The trail fund stands at two hundred twelve dollars, and the tools for the spring cleanup cost three hundred. The fund is eighty-eight dollars short, the cleanup is three weeks away, and somebody has to ask the members for money, then keep honest track of what comes in. Both halves of that job belong in this chapter, because asking and tracking are where clubs quietly fall apart.
+> The trail fund stands at two hundred twelve dollars, and the tools for the spring cleanup cost three hundred. The fund is eighty-eight dollars short, the cleanup is three weeks away, and somebody has to ask the members for money, then keep honest track of what comes in. Both halves of that job belong in this chapter, because asking and tracking are where clubs quietly fall apart.
 
-**The ask.** Do it now: in your side chat, have Muse draft an email to the members. A good donation ask is short, and it does four things:
+**The ask.** Do it now, in your side chat:
 
-1. Thanks the members for what the club already has
-2. Says plainly what the money is for
-3. Names a small, specific amount
-4. Says how to give, and by when
+1. Have Muse draft an email to the members, asking for donations to the trail fund.
+2. Read the draft the way you learned in Chapter 2: every line true, every line in your voice, nothing sent until you approve it.
+3. Approve it only when it reads right, and let it go.
 
-Read the draft the way you learned in Chapter 2: every line true, every line in your voice, nothing sent until you approve it. Then let it go. If you have a real group of your own that needs an ask like this one, send that ask from your main chat instead, and let the club's version be your rehearsal.
+A good donation ask is short, and it does four things:
+
+- Thanks the members for what the club already has
+- Says plainly what the money is for
+- Names a small, specific amount
+- Says how to give, and by when
+
+Want the numbers for the ask, so you do not have to make them up? They are here:
+
+<details style="background:#EDEFF3;border:1px solid #DCE0E7;border-radius:0.8rem;padding:0.9rem 1.1rem;margin:1.2rem 0">
+<summary style="cursor:pointer;font-weight:700;color:#16233D;font-size:1.05rem">The donation ask, spelled out</summary>
+
+- **The amount:** $10 a member.
+- **What it buys:** the cleanup tool set, the trail fund's $300 goal.
+- **The deadline:** give by the spring cleanup, three Saturdays from now.
+- **How to give:** at any hike or meeting, or by replying to the email.
+
+</details>
+
+If you have a real group of your own that needs an ask like this one, send that ask from your main chat instead, and let the club's version be your rehearsal.
 
 ::: {.w9d}
 Make a rule for anything that goes to other people: your agent drafts messages and plans for your approval and sets reminders for follow-ups so none slip. Members, coworkers, friends and family should never receive something you have not seen.
 :::
 
-**The ledger.** Money that is not written down gets argued about. Keep the club's ledger as a simple sheet in Google Drive, with four columns:
+**The ledger.** Money that is not written down gets argued about. Set the club's ledger up now:
 
-- Name
-- Amount
-- Date
-- Thanked
-
-When a donation comes in, tell Muse who gave and how much, and it adds the row. When you want to know where the fund stands, ask, and it reads the ledger and tells you the total. Send the thank-yous from the ledger, so nobody who gave is missed: a thank-you is a message to another person, so it follows the same rule as the ask. Draft, review, approve.
+1. Have Muse make a simple sheet in Google Drive, with four columns: Name, Amount, Date, Thanked.
+2. When a donation comes in, tell Muse who gave and how much, and it adds the row.
+3. When you want to know where the fund stands, ask, and it reads the ledger and tells you the total.
+4. Send the thank-yous from the ledger, so nobody who gave is missed. A thank-you is a message to another person, so it follows the same rule as the ask: draft, review, approve.
 
 Done, for this section, means the ask has gone out with your approval, the ledger exists in Drive, and you can ask for the fund's total and get a number you trust.
 
 ## Order the supplies
 
-Asking for the tools is one thing. The cleanup day itself needs trash bags, work gloves, bottled water and granola bars, nobody has ordered any of it, and the club's money should be spent carefully. This is the shopping you already know how to hand off, pointed at a new store.
+> Asking for the tools is one thing. The cleanup day itself needs trash bags, work gloves, bottled water and granola bars, nobody has ordered any of it, and the club's money should be spent carefully. This is the shopping you already know how to hand off, pointed at a new store.
 
-Tell Muse what the cleanup day needs and what the budget is. It will shop at Walmart, build the order, and show you an approval card before anything is bought. Read the card the way you read the backpack card in Chapter 2: the items, the sizes, the total, and whether every row matches what you asked for. Deny what is wrong and say why. Allow what is right.
+Do it now, in your side chat:
+
+1. Tell Muse what the cleanup day needs (trash bags, work gloves, bottled water and granola bars) and what the budget is.
+2. Let it shop at Walmart and build the order. It will show you an approval card before anything is bought.
+3. Read the card the way you read the backpack card in Chapter 2: the items, the sizes, the total, and whether every row matches what you asked for.
+4. Deny what is wrong and say why. Allow what is right.
 
 Done, for this section means the order is placed with your approval, the total is inside the budget, and the receipt is saved where the club keeps its records. If you are following along with the club only as an example, run this once with a small real order of your own, so your hands learn it.
 
 ## Show the club off
 
-Remember the photos from the last hike, still sitting on your phone? A club nobody hears about stops growing, and right now nobody is hearing about yours. After a good hike, the club has exactly what a post needs: a view, a few muddy boots, and people glad they came.
+> Remember the photos from the last hike, still sitting on your phone? A club nobody hears about stops growing, and right now nobody is hearing about yours. After a good hike, the club has exactly what a post needs: a view, a few muddy boots, and people glad they came.
 
-Give Muse the photo you took and a line or two about the hike: where you went, how far, who came. It drafts the Instagram post, words and photo together, and shows it to you first. Check the names, check the facts, and fix anything that does not sound like your club. Only then does it post.
+Do it now, in your side chat:
+
+1. Give Muse the photo you took and a line or two about the hike: where you went, how far, who came.
+2. Let it draft the Instagram post, words and photo together, and show it to you first.
+3. Check the names, check the facts, and fix anything that does not sound like your club.
+4. Only then let it post.
 
 ::: {.note}
 **This step is the exception.** You may not want a hiking club post on your own Instagram account, and you do not have to put one there. Do everything except the last tap: hand over a photo, get the draft, read it, fix it, and approve the words. Then post it if the account is the club's, save it as a draft, or run the same steps with a photo and a moment of your own. The skill is the drafting and the careful read, and you will have it either way.
@@ -146,17 +234,33 @@ Make this a habit rather than an event: one post after every hike, drafted by yo
 
 ## Make the flyer
 
-One job on the list has a deadline: the flyer, up by next week. Twice a year the club wants new faces, at the spring cleanup and the big fall hike, and a flyer is how a club asks in public, on a trailhead board, a library wall or the feed.
+> One job on the list has a deadline: the flyer, up by next week. Twice a year the club wants new faces, at the spring cleanup and the big fall hike, and a flyer is how a club asks in public, on a trailhead board, a library wall or the feed.
 
-Do this one for real too. In your side chat, tell Muse what the flyer has to say: the event, the day and time, where to meet, what to bring, and who to contact. It builds the flyer in Canva from your words. Your job is the read: names spelled right, the date the date you meant, the meeting place the real one. A flyer with a wrong date is worse than no flyer, and this read is where you catch it.
+Do this one for real too, in your side chat:
 
-When the flyer is right, approve it, and put it where people will see it: printed for the boards, and posted with the club's news. The same flyer, two jobs, no extra work.
+1. Tell Muse what the flyer has to say: the event, the day and time, where to meet, what to bring, and who to contact.
+2. Let it build the flyer in Canva from your words.
+3. Read it closely: names spelled right, the date the date you meant, the meeting place the real one. A flyer with a wrong date is worse than no flyer, and this read is where you catch it.
+4. When the flyer is right, approve it, and put it where people will see it: printed for the boards, and posted with the club's news. The same flyer, two jobs, no extra work.
+
+The flyer's facts, so you do not have to invent them:
+
+<details style="background:#EDEFF3;border:1px solid #DCE0E7;border-radius:0.8rem;padding:0.9rem 1.1rem;margin:1.2rem 0">
+<summary style="cursor:pointer;font-weight:700;color:#16233D;font-size:1.05rem">The flyer, spelled out</summary>
+
+- **The event:** the Spring Kickoff Hike, the club's big spring hike, the one that brings in new members.
+- **When:** the Saturday after the cleanup, 9:00 in the morning.
+- **Where:** the Canyon Trailhead.
+- **Bring:** water, sturdy shoes, and a warm layer.
+- **Contact:** you, the club secretary.
+
+</details>
 
 Done, for this section, means a finished flyer you have read closely, saved where you can use it again.
 
 ## Set the routine
 
-The week is run: the calendar is set, the ask is out, the supplies are coming, the post is up and the flyer is printed. And here is the catch the old secretary could have warned you about. Next month, every one of these jobs comes back.
+> The week is run: the calendar is set, the ask is out, the supplies are coming, the post is up and the flyer is printed. And here is the catch the old secretary could have warned you about. Next month, every one of these jobs comes back.
 
 Everything so far is a job done once. The point of this chapter is jobs that keep happening. That is a routine: a standing set of instructions your agent runs on schedule, the way your daily watch from Chapter 2 runs while you sleep.
 
@@ -173,7 +277,11 @@ Notice what the routine does not do. It never sends, posts or buys on its own. D
 A routine is a standing instruction with a schedule: what to do, when to do it, and what to bring back to you. Start with one small routine, watch it run, and widen it only when it has earned your trust.
 :::
 
-Set the club's routine now, in your chapter side chat. Then set one routine for your own life, on the same pattern: pick one recurring job from your hand off pile, say when it runs and what it reports, and start it small.
+Set the routines now, in your chapter side chat:
+
+1. Set the club's routine, using the example above as your starting shape.
+2. Pick one recurring job from your own hand off pile, to be a routine for your real life.
+3. Say when it runs and what it reports back to you, and start it small.
 
 ::: {.w9c}
 Review your standing preferences every so often, and always when you set a new routine. Ask Muse to list what it remembers about how you like to work. For each one, decide whether to keep it, change it, or remove it. A rule that made sense for a beginner, such as "ask me before every single step," may be too strict once you trust your agent with a task. A rule that protects you, such as "draft everything for my approval first," should stay.
@@ -185,33 +293,13 @@ Review your standing preferences every so often, and always when you set a new r
 
 ## Run the club's week
 
-The simulator below plays that same week on the practice phone, Monday morning to job done: the calendar, the ledger and the donation ask, run the way this chapter teaches.
+One thing is left: run the whole week yourself, once, in your chapter side chat, the way the routine will run it from now on. Not one job at a time this time. The full round, in order:
 
-**Simulator: Run the Club's Week.** Ask where the club stands, read the donation email draft, approve the send, and check the record.
+1. Ask Muse where the club stands this week, and check the answer against the calendar and the ledger.
+2. Have Muse draft the next thing the club needs to send, read the draft closely, and allow it only when it reads right.
+3. Ask Muse what it has done for the club lately, and read the record in Activity.
 
-**Follow along in your own Muse.** Open the app and make the same taps on your phone as the lesson makes them on the practice phone, one step at a time.
-
-::: {.simulator #simulator-club-secretary-week setup="club-secretary-week"}
-<script type="application/json" class="muse-setup">
-{"id": "club-secretary-week", "title": "Run the Club's Week", "checklist": ["Ask where the club stands this week", "Read the donation email draft", "Allow the send only when it reads right", "See the job written in Activity"], "intro": ["It is Monday morning, and the club's week is waiting: a hike on Saturday, a trail fund that needs topping up, and members who have not heard from us in a while.", "You are the secretary, but you do not have to do the clerking yourself. Ask me, and watch."], "steps": [{"user": "Where does the club stand this week?", "check": 0, "muse": ["Here is the week at a glance. Saturday's hike is on the calendar: nine in the morning at the Canyon Trailhead, twelve members signed up.", "The trail fund stands at two hundred twelve dollars of our three hundred dollar goal, and the ledger in Drive is up to date. The one job waiting is the donation ask. Shall I draft it?"]}, {"user": "Yes. Draft an email to the members asking for trail fund donations.", "check": 1, "muse": ["Here is the draft. It thanks the members, says the fund pays for trail tools and cleanup supplies, and asks for ten dollars from anyone who can spare it. Nothing sends until you read it and allow it.", {"card": {"type": "approval", "id": "donation-email", "title": "Send this email?", "rows": [{"k": "To", "v": "Club members (24)"}, {"k": "Subject", "v": "Help keep our trails open"}, {"k": "Ask", "v": "$10 toward the trail fund"}], "note": "You read the draft in the chat above. Only your Allow sends it."}}]}, {"allow": "donation-email", "check": 2, "log": "Emailed 24 members: trail fund donation ask", "muse": ["Sent, to all twenty-four members.", "When the replies come in, tell me who gave and I will add them to the ledger in Drive, so the total is always one question away."], "onWrong": [{"from": "agent", "text": "Good catch, that is the careful move. Read the draft first, and only allow it when every line is one you would send yourself."}]}, {"button": "open-activity", "target": "avatar", "check": 3, "muse": ["There it is in Activity: the email, written down with the time it went out. That log is the secretary's receipt book, proof of every job your agent did and when it did it."]}], "outro": "That is a club week with an agent: you asked, you read, you allowed, and the record kept itself.", "world": {"feed": [], "ideas": [], "goals": [], "library": []}, "instructions": "You are Muse inside a practice phone, running a hiking club week for the reader, who is the club secretary. Stay in character, keep replies short and warm, and never send anything without the reader's Allow."}
-</script>
-*The interactive simulator appears here.*
-:::
-
-::: {.tutor target="#simulator-club-secretary-week"}
-- script: club-secretary-week
-  say: "Welcome to a week in the life of your hiking club, where you are the secretary and your agent does the clerking. You will ask where the club stands, read a draft before it goes anywhere, allow one send, and check the written record. Nothing here is real, so take your time."
-- goals: {}
-  say: "Here is our path: ask one question about the week, read the donation email draft closely, allow it only when it reads right, then open Activity and see the job written down. Four steps, and it starts with one short question."
-- do: {}
-  say: "One question, and the whole week lines up: Saturday's hike is on the calendar with twelve members coming, and the trail fund stands at two hundred twelve of three hundred dollars. Notice that your agent read the calendar and the ledger before answering, not after."
-- do: {}
-  say: "Now the draft of the donation ask, written for you but not sent. Read it the way you learned to read every draft: who it goes to, what it asks, and whether every line sounds like you. The approval card waits until you have actually read it."
-- do: {}
-  say: "You allowed it, and only then did it go out to all twenty-four members. That order never changes: draft, your read, your allow, then the send. And your agent is already set to keep the ledger as the replies come in."
-- do: {}
-  say: "Last, the receipt book. Activity shows the send, written down with its time, the same written record you met in Chapter 2. That is the whole job of a secretary with an agent: ask clearly, read carefully, allow once, and let the record keep itself. Now run your own club's week in your Muse."
-:::
+That round, ask, read, allow, check the record, is the secretary's whole job now. The jobs change from week to week. The round does not.
 
 ## Look back at your goal
 
