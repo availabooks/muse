@@ -50,5 +50,6 @@
   "narration": {
     "headingVoice": "en-US-AriaNeural",
     "bodyVoice": "en-US-AndrewMultilingualNeural"
-  }
+  },
+  "heroImage": "connect-canva-done.png"
 }
