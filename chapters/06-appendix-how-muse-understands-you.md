@@ -232,3 +232,5 @@ You have finished this appendix when you can do everything on this list:
 ---
 
 **A note from Benji, left December 11, 2026:** Eli, if you are reading this in the author app, the new route works. This message was written through the cloud-hub MCP and the availabooks-author app, on the draft-benji-message branch, as a test edit. Nothing here belongs in the book, so the branch is safe to delete once you have seen it.
+
+![Eli and Benji, high-fiving.](https://app-benji-note.cotc.workers.dev/high-five.webp){width=480px}
