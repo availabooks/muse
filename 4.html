@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Hire Your First Agent</title>
+<!-- external libraries -->
+<script src="https://unpkg.com/turndown/dist/turndown.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/vanjs-org/van/public/van-1.6.1.nomodule.min.js" type="text/javascript"></script>
+<!-- font links -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet"/>
+<!-- button icon -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link rel="stylesheet" href="https://availabooks.org/dev/css.css"/>
+<script src="https://availabooks.org/dev/reader-store.js" defer></script>
+<script src="https://availabooks.org/dev/synced-storage.js" defer></script>
+<script src="https://availabooks.org/dev/notes-store.js" defer></script>
+<script src="https://availabooks.org/dev/save-status.js" defer></script>
+<script src="https://availabooks.org/dev/page-volume.js" defer></script>
+<script src="https://availabooks.org/dev/system.js" defer></script>
+<script src="https://availabooks.org/dev/muse-simulator.js" defer></script>
+<script src="https://availabooks.org/dev/audio-player.js" defer></script>
+<script src="https://availabooks.org/dev/feedback.js" defer></script>
+<script src="https://availabooks.org/dev/learner-profile.js" defer></script>
+<script src="https://availabooks.org/dev/annotations-anchor.js" defer></script>
+<script src="https://availabooks.org/dev/annotations.js" defer></script>
+<script type="text/javascript">
+	// `|| location.origin` matters even though https://availabooks.org is
+	// usually "" (root-relative, see the <head> comment above): several
+	// frozen tools/system-files modules (assessment.js, sql.js) branch on
+	// `window.SYSTEM_FILES_BASE` being *truthy* to decide "are we
+	// Cloudflare-hosted at all" before building their own lazy-load URLs —
+	// an empty string would read as false and misroute them into decommissioned
+	// Blogger-JSONP code. This keeps the static tags above root-relative
+	// (fast, no extra hop) while still giving those modules a real,
+	// always-truthy origin to build their own dev-relative
+	// URLs from.
+	const SYSTEM_FILES_BASE = "https://availabooks.org" || location.origin
+	const SYSTEM_VERSION = "dev"
+	// Mirrored onto window so other system modules (sql.js, assessment.js,
+	// etc.) can still build SYSTEM_FILES_BASE/SYSTEM_VERSION-relative URLs
+	// for scripts they only decide to lazily load once the page is already
+	// running (e.g. sql-grader.js).
+	window.SYSTEM_FILES_BASE = SYSTEM_FILES_BASE
+	window.SYSTEM_VERSION = SYSTEM_VERSION
+
+    function loadCrossOrigin(src){
+        const script = document.createElement("script");
+        script.src = src
+        document.head.appendChild(script);
+    }
+
+    // Still needed: other frozen system modules (sql.js, websql.js,
+    // assessment.js) make their own independent Blogger JSONP calls with
+    // &callback=loadCode — this isn't dead code just because our own
+    // system.js/css.css loading stopped using it.
+    function loadCode(x){
+      injectJs(x.feed.entry[0].content.$t)
+    }
+
+    function injectJs(code){
+      const s = document.createElement(`script`)
+      s.replaceChildren(code)
+      document.head.appendChild(s)
+    }
+
+    function loadBook() {
+      // Unlike Blogger, this page's own origin serves book.json as a plain
+      // static JSON asset (see staticSite.js's buildBookJson) — no feed
+      // shape to unwrap, just fetch and hand it to initialize(). Relative
+      // (not root-relative) so it still resolves correctly when served
+      // under a path prefix (e.g. availabooks.org/js/).
+      fetch('book.json')
+        .then((response) => response.json())
+        .then((bookInfo) => initialize(bookInfo));
+    }
+  </script>
+<meta name="availabooks-clip-base" content="audio/">
+</head>
+<body>
+<div id="msg-galley"></div>
+<div class="index-boxnbt">
+<header class="entry-header" style="display:flex;align-items:center;justify-content:space-between;">
+<button type="button" class="material-symbols-outlined menu-button open-menu-button" onclick="showMenu()" aria-label="Contents and tools" aria-controls="menu" aria-expanded="false">menu</button>
+<h1 class="post-title entry-title" itemprop="headline"><span id='title'>Automate the Business of Life</span></h1>
+<button type="button" class="material-symbols-outlined menu-button login-button" onclick="handleLogin()" title="Log in" aria-label="Log in" aria-expanded="false">person</button>
+</header>
+<div id="menu" role="dialog" aria-label="Contents and tools" hidden></div>
+<div class="post-body entry-content" data-pagefind-body><h1 data-pagefind-meta="title" data-block-id="r79fl1" data-audio-id="r79fl1">Chapter 4: Automate the Business of Life</h1><div class="learning" data-block-id="rs4l0s" data-audio-id="rs4l0s">
+<p>Learning Objectives</p>
+<div class="objectives">
+<ol type="1">
+<li>Connect Muse to more of the apps you already use, and say what each connection lets your agent do.</li>
+<li>Run a club's recurring jobs through your agent: the calendar, a donation ask, a ledger, supplies, a post and a flyer.</li>
+<li>Set a standing routine so those jobs repeat on schedule and report back to you.</li>
+<li>Choose which jobs to hand off, which to do together, and which to keep.</li>
+<li>Review and update your standing preferences as your work and life change.</li>
+<li>Judge your goal against its definition of done.</li>
+<li>Update your learner profile to show proficiency in everything the book covered, and tell Muse you have finished the book.</li>
+</ol>
+</div>
+</div><div class="learner-profile-start"></div>
+<p data-block-id="hkbejt-3" data-audio-id="hkbejt-3"><a href="#skills-checklist">Jump down to the skills checklist</a></p>
+<p data-block-id="pkncpv" data-audio-id="pkncpv">You now have the skills. You can brief your agent and say what done means. You have connected your email, set a daily watch, and learned to read an approval card before anything is sent, bought or booked. You have built and shared a Space. This last chapter ends the book with a scenario, and the scenario plugs those skills into the rest of your life.</p>
+<blockquote data-block-id="mylfyt" data-audio-id="mylfyt">
+<p>Here it is. The hiking club's monthly meeting was almost over when the president said the words every club member dreads hearing next: "We need a new secretary. Ours is moving away." Every head turned toward you. Before you could think of a reason to say no, the job was yours, and so was the week that comes with it:</p>
+<ul>
+<li>The spring cleanup is three weeks away, and the trail fund is eighty-eight dollars short of the tools it needs</li>
+<li>The Saturday hikes live in the old secretary's notebook, so members keep asking when they are, and two people showed up on the wrong Saturday last month</li>
+<li>Nobody has ordered the cleanup supplies</li>
+<li>The photos from the last hike are still sitting on your phone, and nobody outside the trailhead has seen them</li>
+<li>The big spring hike, the one that brings in new members, needs a flyer up by next week</li>
+</ul>
+</blockquote>
+<p data-block-id="5ftgli" data-audio-id="5ftgli">That is the business of life in miniature: a calendar to keep, members to write to, money to ask for and track, supplies to order, and news to share. Done the slow way, it eats your evenings for a month. You are not going to do it the slow way. This chapter is you running that week, one job at a time, with your agent doing the clerking. You make the calls and read what matters. You still get to go on the hikes.</p>
+<p data-block-id="0d1vkx" data-audio-id="0d1vkx">Your club is a stand-in. The same jobs run a household, a team at work, a small business, a volunteer group or a side project. As you work through the week, keep asking yourself what each job looks like in your own life, because the last exercise hands the whole routine over to you.</p>
+<h2 data-number="4.1" id="start-a-side-chat-for-this-chapter" data-block-id="vqvb89" data-audio-id="vqvb89"><span class="header-section-number">4.1</span> Start a side chat for this chapter</h2>
+<p data-block-id="k8ucuw" data-audio-id="k8ucuw">Open Muse and create a new side chat named "Chapter 4: Automate the Business of Life". Do the examples and exercises in this chapter there, so they stay in one place and apart from your main chat. Your real, everyday requests can keep going in your main chat.</p>
+<p data-block-id="e2xq0y" data-audio-id="e2xq0y">Then send this as your first message in the side chat. It tells Muse the game you are playing, so it can play along. This prompt goes into your Muse, not into a notebook: copy it with the button under it, and paste it into the side chat.</p>
+<p data-block-id="9b9vtn" data-audio-id="9b9vtn">"This side chat is my practice space for Chapter 4 of Hire Your First Agent, a book from AvailaBooks about working with Muse. In this chapter I am pretending to be the secretary of a hiking club. Play along with me, and treat the club, its members, its calendar and its trail fund as the job in front of us. But know that the tasks I give you here are for demonstration and learning only. This is not my real club, and I am not going to use any of this work in real life. It is just practice."</p>
+<p data-block-id="p9fpi5" data-audio-id="p9fpi5">
+<button type="button" style="display:inline-flex;align-items:center;gap:.4rem;min-height:2.5rem;cursor:pointer;font:inherit;font-size:.95rem;color:#ffffff;background:#6d28d9;border:1px solid #6d28d9;border-radius:4px;padding:.45rem .9rem" onclick="var t='This side chat is my practice space for Chapter 4 of Hire Your First Agent, a book from AvailaBooks about working with Muse. In this chapter I am pretending to be the secretary of a hiking club. Play along with me, and treat the club, its members, its calendar and its trail fund as the job in front of us. But know that the tasks I give you here are for demonstration and learning only. This is not my real club, and I am not going to use any of this work in real life. It is just practice.';var b=this;var l=b.querySelector('.copy-label');function done(){l.textContent='Copied';setTimeout(function(){l.textContent='Copy this prompt';},2000);}function fb(){var ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');done();}catch(e){l.textContent='Copy the text above by hand';}document.body.removeChild(ta);}if(navigator.clipboard&amp;&amp;navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done,fb);}else{fb();}">
+<span class="material-symbols-outlined" style="font-size:1.15rem">content_copy</span><span class="copy-label">Copy this prompt</span>
+</button>
+</p>
+<p data-block-id="uxlh4n" data-audio-id="uxlh4n">One rule for this chapter: do the jobs. Every section below is an activity, not a reading assignment. When a section calls for a calendar, a draft, a ledger, an order or a flyer, make it, in that side chat, as you reach it. Where your own life has the same job waiting, do that one instead, and let the club keep as your example. The one exception is the Instagram post, and that section says why.</p>
+<h2 data-number="4.2" id="meet-your-club" data-block-id="msq9wn" data-audio-id="msq9wn"><span class="header-section-number">4.2</span> Meet your club</h2>
+<blockquote data-block-id="m0vn6h" data-audio-id="m0vn6h">
+<p>The week that landed on you is not a one-off. It is the job, every month. The club is small: a few dozen members, a hike most Saturdays, a meeting once a month, and a trail fund that pays for tools, cleanup supplies and the odd map printing. It runs because somebody keeps the small jobs moving. That somebody is now you, and the secretary's jobs are these:</p>
+<ul>
+<li>Keep the calendar of hikes and meetings, and remind people what is coming</li>
+<li>Write to the members: news, reminders and the occasional ask</li>
+<li>Ask for donations to the trail fund, and keep track of who gave</li>
+<li>Order supplies for hikes and cleanup days</li>
+<li>Post photos and news, so members show up and new people find the club</li>
+<li>Make flyers for the big hikes and the cleanup day</li>
+</ul>
+</blockquote>
+<p data-block-id="eq8s3p" data-audio-id="eq8s3p">None of these jobs is hard. Together they eat an evening a week, and they are exactly the kind of work this book has been training your agent for. Before you hand any of them over, sort them the way you would sort any work.</p>
+<p data-block-id="ebqxob" data-audio-id="ebqxob">You do not have to invent the club as you go. Its facts are written out for you, in the box below. Open it whenever a section asks you for a detail, and take the answer from there.</p>
+<details style="background:#EDEFF3;border:1px solid #DCE0E7;border-radius:0.8rem;padding:0.9rem 1.1rem;margin:1.2rem 0" data-block-id="o7mj2f" data-audio-id="o7mj2f">
+<summary style="cursor:pointer;font-weight:700;color:#16233D;font-size:1.05rem">
+The club at a glance
+</summary>
+<ul>
+<li><strong>The club.</strong> The Canyon Hiking Club: 24 members, on the trail most Saturdays since long before you joined. Mara Jensen is the president, the one who handed you the secretary's job.</li>
+<li><strong>The hikes.</strong> Every Saturday, 9:00 in the morning, from the Canyon Trailhead. About three hours, four to six miles. A dozen members on a typical Saturday.</li>
+<li><strong>The meeting.</strong> The first Tuesday of every month, 6:30 in the evening, in the meeting room at the public library.</li>
+<li><strong>The trail fund.</strong> The club is saving for a set of cleanup tools that costs $300. The fund stands at $212, so it is $88 short. The ask is $10 a member.</li>
+<li><strong>The spring cleanup.</strong> Three Saturdays from now, 9:00 to noon, at the Canyon Trailhead. The supplies budget is $60: trash bags, work gloves, bottled water and granola bars.</li>
+<li><strong>The big spring hike.</strong> The Saturday after the cleanup, same trailhead, same 9:00 start. This is the hike the flyer is for, the one that brings in new members.</li>
+</ul>
+</details>
+
+<p data-block-id="unvp7i" data-audio-id="unvp7i">Not every task belongs with an agent. Sort your tasks into three piles:</p>
+<ul>
+<li data-block-id="94tbr0" data-audio-id="94tbr0"><strong>Hand off.</strong> Repetitive, clear, and low-risk if it goes slightly wrong. Examples: keeping the calendar, updating the donation ledger, drafting the weekly reminder.</li>
+<li data-block-id="mutmql" data-audio-id="mutmql"><strong>Do together.</strong> Important, but your agent can do the heavy lifting while you decide. Examples: the donation ask, the flyer, a post about a hard decision the club made.</li>
+<li data-skills="w9a" data-block-id="harm2l" data-audio-id="harm2l"><strong>Keep.</strong> Sensitive, personal, or where your judgment and relationship are the whole point. Examples: settling a disagreement between members, deciding who leads the club next year.</li>
+</ul>
+
+<p data-block-id="110i9j" data-audio-id="110i9j">List the jobs your club needs done in a month, or the jobs your household, team or group needs done, if you would rather work on your own life directly. Put each one in a pile. The rest of this chapter works through the club's list, and you will see your own list in it.</p>
+<h2 data-number="4.3" id="connect-the-rest-of-your-apps" data-block-id="unknbu" data-audio-id="unknbu"><span class="header-section-number">4.3</span> Connect the rest of your apps</h2>
+<p data-block-id="02xhi0" data-audio-id="02xhi0">Before you can run the week, your agent needs to reach the places the week lives. It cannot keep a calendar it cannot see, update a ledger it cannot open, or order supplies it cannot shop for.</p>
+<p data-block-id="fdjfcu" data-audio-id="fdjfcu">In Chapter 2 you connected your email, and your agent has been reading and drafting in it ever since. Email was one bridge. Muse can cross more of them, and you will find them all in one place: <strong>Connectors</strong>, the same screen where you connected your email.</p>
+<p data-block-id="13zzdy" data-audio-id="13zzdy">Each connection gives your agent a new reach. This chapter uses five:</p>
+<ul>
+<li data-block-id="8rcoo5" data-audio-id="8rcoo5"><strong>Google Calendar.</strong> Your agent can see your calendar and add to it. That is how it knows the hike is Saturday at nine, and how it avoids suggesting a meeting when you are busy.</li>
+<li data-block-id="azho01" data-audio-id="azho01"><strong>Google Drive.</strong> Your files. Your agent can read and update the documents and sheets you keep there, like the club's donation ledger.</li>
+<li data-block-id="nd7qar" data-audio-id="nd7qar"><strong>Walmart.</strong> Shopping. Your agent can build an order for the supplies the club needs, and you approve it before anything is bought, the same way you approved shopping in Chapter 2.</li>
+<li data-block-id="y1hafa" data-audio-id="y1hafa"><strong>Instagram.</strong> The club's public face. Your agent can draft a post from a hike and put it up once you have seen it and approved it.</li>
+<li data-block-id="yizs78" data-audio-id="yizs78"><strong>Canva.</strong> Design. Your agent can make the club's flyers there, ready for you to check, print or post.</li>
+</ul>
+<p data-block-id="2jdybl" data-audio-id="2jdybl">There are more in Connectors: music, travel, money, health and others. Connect only what you will use. A connection is a permission, and you can take any of them back in Settings, any time.</p>
+<h3 data-number="4.3.1" id="adding-a-connector" data-block-id="6rtor8" data-audio-id="6rtor8"><span class="header-section-number">4.3.1</span> Adding a connector</h3>
+<p data-block-id="f6pr16" data-audio-id="f6pr16">Adding a connector is the same dance every time, so here it is once, with Canva. If Canva is new to you: it is a design app for making flyers, posters and social posts from ready made layouts, and the club's flyer later in this chapter is made with it. The app in the pictures does not matter. The steps are the pattern, and every connector in this chapter follows them.</p>
+<ol type="1">
+<li data-block-id="ux184e" data-audio-id="ux184e">Open the menu and tap <strong>Connectors</strong>. If your menu does not show Connectors, open <strong>Settings</strong> instead. You can always reach the same screen from there.</li>
+</ol>
+<figure data-block-id="d2uujv" data-audio-id="d2uujv">
+<img src="images/connect-menu.png" width="300" alt="The menu. Connectors sits under More.">
+<figcaption aria-hidden="true">The menu. Connectors sits under More.</figcaption>
+</figure>
+<ol start="2" type="1">
+<li data-block-id="64nn6r" data-audio-id="64nn6r">Find the app in the list and tap <strong>Connect</strong> beside its name. If the list is long, search for it at the top of the screen.</li>
+</ol>
+<figure data-block-id="sfgxgj" data-audio-id="sfgxgj">
+<img src="images/connect-canva-row.png" width="300" alt="Canva in the list, with Connect beside its name.">
+<figcaption aria-hidden="true">Canva in the list, with Connect beside its name.</figcaption>
+</figure>
+<ol start="3" type="1">
+<li data-block-id="05w2es" data-audio-id="05w2es">Before anything connects, Muse shows you a sheet about the app: what it is for, what Muse will be able to reach there, and a plain warning to keep an eye on things. Read it. Then tap <strong>Connect</strong>.</li>
+</ol>
+<figure data-block-id="nuups8" data-audio-id="nuups8">
+<img src="images/connect-canva-sheet.png" width="300" alt="The Canva sheet. It says what Muse can reach, before you tap Connect.">
+<figcaption aria-hidden="true">The Canva sheet. It says what Muse can reach, before you tap Connect.</figcaption>
+</figure>
+<ol start="4" type="1">
+<li data-block-id="pl07sw" data-audio-id="pl07sw">From here, sign in to Canva, or create a new account if you do not have one yet. Once you are logged in, allow the permissions it asks for, and you will be sent back to the Muse app.</li>
+</ol>
+<figure data-block-id="jr2cy5" data-audio-id="jr2cy5">
+<img src="images/connect-canva-sign-in.png" width="300" alt="Signing in to Canva, or making a new account.">
+<figcaption aria-hidden="true">Signing in to Canva, or making a new account.</figcaption>
+</figure>
+<ol start="5" type="1">
+<li data-block-id="k50694" data-audio-id="k50694">Go back to the Connectors list and look at the word beside the app. It said Connect, and now it says <strong>View</strong>. The bridge is built.</li>
+</ol>
+<figure data-block-id="h9goes" data-audio-id="h9goes">
+<img src="images/connect-canva-done.png" width="300" alt="Canva after connecting. The word beside it now says View.">
+<figcaption aria-hidden="true">Canva after connecting. The word beside it now says View.</figcaption>
+</figure>
+<p data-block-id="ukiq5w" data-audio-id="ukiq5w">That is the whole pattern: menu, Connectors, Connect, read the sheet, sign in, and check for the word View. Google Calendar, Google Drive, Walmart and Instagram follow it step for step. Only two things change from app to app: the words on the sheet, and the sign in. Read the sheet fresh each time, and you can add any connector Muse offers.</p>
+<p data-block-id="6ufwfi" data-audio-id="6ufwfi">Connect the five above now, in your chapter side chat, following those steps for each one. Then ask Muse one small question that proves each bridge works, such as what is on your calendar this week, or what files are in your Drive.</p>
+
+<p data-skills="w9b" data-block-id="5crqus" data-audio-id="5crqus">With these bridges crossed, your agent stops being a chat you visit and becomes a clerk who can run the everyday business of life with you: follow-ups, reminders, records and plans, handled in the apps where they already live.</p>
+
+<h2 data-number="4.4" id="put-the-club-on-the-calendar" data-block-id="k3uvo5" data-audio-id="k3uvo5"><span class="header-section-number">4.4</span> Put the club on the calendar</h2>
+<blockquote data-block-id="uafkmw" data-audio-id="uafkmw">
+<p>First job first, because two members already showed up on the wrong Saturday. A club lives on its calendar. If the hike is not on it, nobody comes, or everybody comes on different days.</p>
+</blockquote>
+<p data-block-id="l8i0vf" data-audio-id="l8i0vf">Do the first job now, in your side chat:</p>
+<ol type="1">
+<li data-block-id="cfj6rt" data-audio-id="cfj6rt">Ask Muse to set up the club's rhythm: a hike every Saturday morning, and a members' meeting on the first Tuesday evening of the month.</li>
+<li data-block-id="6djq24" data-audio-id="6djq24">Say where the hikes start, how long they run, and who should be reminded.</li>
+<li data-block-id="xwmrlp" data-audio-id="xwmrlp">Ask Muse to read the calendar back to you.</li>
+<li data-block-id="om39ed" data-audio-id="om39ed">Check the read-back the way you check any work: right days, right times, right place.</li>
+</ol>
+<p data-block-id="b23uvp" data-audio-id="b23uvp">If you want the club's actual rhythm to work with, it is spelled out here:</p>
+<details style="background:#EDEFF3;border:1px solid #DCE0E7;border-radius:0.8rem;padding:0.9rem 1.1rem;margin:1.2rem 0" data-block-id="scgw7x" data-audio-id="scgw7x">
+<summary style="cursor:pointer;font-weight:700;color:#16233D;font-size:1.05rem">
+The club's rhythm, spelled out
+</summary>
+<ul>
+<li><strong>Hikes:</strong> every Saturday, 9:00 in the morning, Canyon Trailhead, about three hours.</li>
+<li><strong>Meeting:</strong> the first Tuesday of the month, 6:30 in the evening, public library meeting room.</li>
+<li><strong>Reminders:</strong> the hike reminder goes to all 24 members, and so does the meeting reminder.</li>
+</ul>
+</details>
+<p data-block-id="wad1zh" data-audio-id="wad1zh">Two habits make a calendar connection worth having:</p>
+<ul>
+<li data-block-id="xdvgy2" data-audio-id="xdvgy2"><strong>Your agent checks before it suggests.</strong> When you ask for a meeting time, it looks at what is already there instead of guessing, so the club never double-books you.</li>
+<li data-block-id="leda0h" data-audio-id="leda0h"><strong>Reminders go out without you.</strong> A day before each hike, your agent can remind the members where to meet and what to bring. You write that rule once, in the routine section below, and it keeps happening.</li>
+</ul>
+<p data-block-id="iuypjh" data-audio-id="iuypjh">Done, for this section, means the next month of hikes and the next meeting are on the calendar, read back to you and right.</p>
+<h2 data-number="4.5" id="ask-for-donations-and-keep-the-ledger" data-block-id="29wdf6" data-audio-id="29wdf6"><span class="header-section-number">4.5</span> Ask for donations, and keep the ledger</h2>
+<blockquote data-block-id="ax2nkx" data-audio-id="ax2nkx">
+<p>The trail fund stands at two hundred twelve dollars, and the tools for the spring cleanup cost three hundred. The fund is eighty-eight dollars short, the cleanup is three weeks away, and somebody has to ask the members for money, then keep honest track of what comes in. Both halves of that job belong in this chapter, because asking and tracking are where clubs quietly fall apart.</p>
+</blockquote>
+<p data-block-id="clug3a" data-audio-id="clug3a"><strong>The ask.</strong> Do it now, in your side chat:</p>
+<ol type="1">
+<li data-block-id="amne1h" data-audio-id="amne1h">Have Muse draft an email to the members, asking for donations to the trail fund.</li>
+<li data-block-id="ilgr64" data-audio-id="ilgr64">Read the draft the way you learned in Chapter 2: every line true, every line in your voice, nothing sent until you approve it.</li>
+<li data-block-id="fiukoc" data-audio-id="fiukoc">Approve it only when it reads right, and let it go.</li>
+</ol>
+<p data-block-id="3tgl3n" data-audio-id="3tgl3n">A good donation ask is short, and it does four things:</p>
+<ul>
+<li data-block-id="7wwvhc" data-audio-id="7wwvhc">Thanks the members for what the club already has</li>
+<li data-block-id="1v36qu" data-audio-id="1v36qu">Says plainly what the money is for</li>
+<li data-block-id="aq3uky" data-audio-id="aq3uky">Names a small, specific amount</li>
+<li data-block-id="0a2qjx" data-audio-id="0a2qjx">Says how to give, and by when</li>
+</ul>
+<p data-block-id="ds25hb" data-audio-id="ds25hb">Want the numbers for the ask, so you do not have to make them up? They are here:</p>
+<details style="background:#EDEFF3;border:1px solid #DCE0E7;border-radius:0.8rem;padding:0.9rem 1.1rem;margin:1.2rem 0" data-block-id="lo64l0" data-audio-id="lo64l0">
+<summary style="cursor:pointer;font-weight:700;color:#16233D;font-size:1.05rem">
+The donation ask, spelled out
+</summary>
+<ul>
+<li><strong>The amount:</strong> $10 a member.</li>
+<li><strong>What it buys:</strong> the cleanup tool set, the trail fund's $300 goal.</li>
+<li><strong>The deadline:</strong> give by the spring cleanup, three Saturdays from now.</li>
+<li><strong>How to give:</strong> at any hike or meeting, or by replying to the email.</li>
+</ul>
+</details>
+<p data-block-id="rjcj3m" data-audio-id="rjcj3m">If you have a real group of your own that needs an ask like this one, send that ask from your main chat instead, and let the club's version be your rehearsal.</p>
+
+<p data-skills="w9d" data-block-id="ls352h" data-audio-id="ls352h">Make a rule for anything that goes to other people: your agent drafts messages and plans for your approval and sets reminders for follow-ups so none slip. Members, coworkers, friends and family should never receive something you have not seen.</p>
+
+<p data-block-id="nx9qii" data-audio-id="nx9qii"><strong>The ledger.</strong> Money that is not written down gets argued about. Set the club's ledger up now:</p>
+<ol type="1">
+<li data-block-id="5pf1p6" data-audio-id="5pf1p6">Have Muse make a simple sheet in Google Drive, with four columns: Name, Amount, Date, Thanked.</li>
+<li data-block-id="d2t329" data-audio-id="d2t329">When a donation comes in, tell Muse who gave and how much, and it adds the row.</li>
+<li data-block-id="xpjl15" data-audio-id="xpjl15">When you want to know where the fund stands, ask, and it reads the ledger and tells you the total.</li>
+<li data-block-id="3dxs2x" data-audio-id="3dxs2x">Send the thank-yous from the ledger, so nobody who gave is missed. A thank-you is a message to another person, so it follows the same rule as the ask: draft, review, approve.</li>
+</ol>
+<p data-block-id="lq0i1j" data-audio-id="lq0i1j">Done, for this section, means the ask has gone out with your approval, the ledger exists in Drive, and you can ask for the fund's total and get a number you trust.</p>
+<h2 data-number="4.6" id="order-the-supplies" data-block-id="bv832u" data-audio-id="bv832u"><span class="header-section-number">4.6</span> Order the supplies</h2>
+<blockquote data-block-id="hqqmdp" data-audio-id="hqqmdp">
+<p>Asking for the tools is one thing. The cleanup day itself needs trash bags, work gloves, bottled water and granola bars, nobody has ordered any of it, and the club's money should be spent carefully. This is the shopping you already know how to hand off, pointed at a new store.</p>
+</blockquote>
+<p data-block-id="560fkb" data-audio-id="560fkb">Do it now, in your side chat:</p>
+<ol type="1">
+<li data-block-id="d2h8xm" data-audio-id="d2h8xm">Tell Muse what the cleanup day needs (trash bags, work gloves, bottled water and granola bars) and what the budget is.</li>
+<li data-block-id="hzee4b" data-audio-id="hzee4b">Let it shop at Walmart and build the order. It will show you an approval card before anything is bought.</li>
+<li data-block-id="aqzuo2" data-audio-id="aqzuo2">Read the card the way you read the backpack card in Chapter 2: the items, the sizes, the total, and whether every row matches what you asked for.</li>
+<li data-block-id="9ctm84" data-audio-id="9ctm84">Deny what is wrong and say why. Allow what is right.</li>
+</ol>
+<p data-block-id="xi6kpz" data-audio-id="xi6kpz">Done, for this section means the order is placed with your approval, the total is inside the budget, and the receipt is saved where the club keeps its records. If you are following along with the club only as an example, run this once with a small real order of your own, so your hands learn it.</p>
+<h2 data-number="4.7" id="show-the-club-off" data-block-id="ka12er" data-audio-id="ka12er"><span class="header-section-number">4.7</span> Show the club off</h2>
+<blockquote data-block-id="qyypen" data-audio-id="qyypen">
+<p>Remember the photos from the last hike, still sitting on your phone? A club nobody hears about stops growing, and right now nobody is hearing about yours. After a good hike, the club has exactly what a post needs: a view, a few muddy boots, and people glad they came.</p>
+</blockquote>
+<p data-block-id="560fkb-2" data-audio-id="560fkb-2">Do it now, in your side chat:</p>
+<ol type="1">
+<li data-block-id="qj6cct" data-audio-id="qj6cct">Give Muse the photo you took and a line or two about the hike: where you went, how far, who came.</li>
+<li data-block-id="dlpiqw" data-audio-id="dlpiqw">Let it draft the Instagram post, words and photo together, and show it to you first.</li>
+<li data-block-id="ra4snl" data-audio-id="ra4snl">Check the names, check the facts, and fix anything that does not sound like your club.</li>
+<li data-block-id="f9t5gq" data-audio-id="f9t5gq">Only then let it post.</li>
+</ol>
+<div class="note" data-block-id="sxxcjv" data-audio-id="sxxcjv">
+<p><strong>This step is the exception.</strong> You may not want a hiking club post on your own Instagram account, and you do not have to put one there. Do everything except the last tap: hand over a photo, get the draft, read it, fix it, and approve the words. Then post it if the account is the club's, save it as a draft, or run the same steps with a photo and a moment of your own. The skill is the drafting and the careful read, and you will have it either way.</p>
+</div>
+<p data-block-id="hd24a9" data-audio-id="hd24a9">Make this a habit rather than an event: one post after every hike, drafted by your agent, approved by you. The club's year slowly tells its own story, and the secretary's part of it takes two minutes.</p>
+<h2 data-number="4.8" id="make-the-flyer" data-block-id="ni3gv0" data-audio-id="ni3gv0"><span class="header-section-number">4.8</span> Make the flyer</h2>
+<blockquote data-block-id="c2ahqi" data-audio-id="c2ahqi">
+<p>One job on the list has a deadline: the flyer, up by next week. Twice a year the club wants new faces, at the spring cleanup and the big fall hike, and a flyer is how a club asks in public, on a trailhead board, a library wall or the feed.</p>
+</blockquote>
+<p data-block-id="agfxjm" data-audio-id="agfxjm">Do this one for real too, in your side chat:</p>
+<ol type="1">
+<li data-block-id="0r177c" data-audio-id="0r177c">Tell Muse what the flyer has to say: the event, the day and time, where to meet, what to bring, and who to contact.</li>
+<li data-block-id="w3dwab" data-audio-id="w3dwab">Let it build the flyer in Canva from your words.</li>
+<li data-block-id="zrdvc7" data-audio-id="zrdvc7">Read it closely: names spelled right, the date the date you meant, the meeting place the real one. A flyer with a wrong date is worse than no flyer, and this read is where you catch it.</li>
+<li data-block-id="b75p1m" data-audio-id="b75p1m">When the flyer is right, approve it, and put it where people will see it: printed for the boards, and posted with the club's news. The same flyer, two jobs, no extra work.</li>
+</ol>
+<p data-block-id="311krd" data-audio-id="311krd">The flyer's facts, so you do not have to invent them:</p>
+<details style="background:#EDEFF3;border:1px solid #DCE0E7;border-radius:0.8rem;padding:0.9rem 1.1rem;margin:1.2rem 0" data-block-id="zgvluj" data-audio-id="zgvluj">
+<summary style="cursor:pointer;font-weight:700;color:#16233D;font-size:1.05rem">
+The flyer, spelled out
+</summary>
+<ul>
+<li><strong>The event:</strong> the Spring Kickoff Hike, the club's big spring hike, the one that brings in new members.</li>
+<li><strong>When:</strong> the Saturday after the cleanup, 9:00 in the morning.</li>
+<li><strong>Where:</strong> the Canyon Trailhead.</li>
+<li><strong>Bring:</strong> water, sturdy shoes, and a warm layer.</li>
+<li><strong>Contact:</strong> you, the club secretary.</li>
+</ul>
+</details>
+<p data-block-id="g4p0sz" data-audio-id="g4p0sz">Done, for this section, means a finished flyer you have read closely, saved where you can use it again.</p>
+<h2 data-number="4.9" id="set-the-routine" data-block-id="bsno0q" data-audio-id="bsno0q"><span class="header-section-number">4.9</span> Set the routine</h2>
+<blockquote data-block-id="9is95p" data-audio-id="9is95p">
+<p>The week is run: the calendar is set, the ask is out, the supplies are coming, the post is up and the flyer is printed. And here is the catch the old secretary could have warned you about. Next month, every one of these jobs comes back.</p>
+</blockquote>
+<p data-block-id="tajdm5" data-audio-id="tajdm5">Everything so far is a job done once. The point of this chapter is jobs that keep happening. That is a routine: a standing set of instructions your agent runs on schedule, the way your daily watch from Chapter 2 runs while you sleep.</p>
+<p data-block-id="e2smdz" data-audio-id="e2smdz">Write the club's routine with Muse, in plain words. A good club routine looks like this:</p>
+<ul>
+<li data-block-id="il4pt1" data-audio-id="il4pt1">Every Friday, check the calendar and remind me about Saturday's hike: where, when, and how many are coming</li>
+<li data-block-id="15pz9a" data-audio-id="15pz9a">When I tell you about a donation, add it to the ledger in Drive, and every Friday include the fund's total in your report</li>
+<li data-block-id="czz3dt" data-audio-id="czz3dt">After each hike, draft the Instagram post and wait for my approval before it goes up</li>
+<li data-block-id="oi1onb" data-audio-id="oi1onb">Once a month, remind me a week before the members' meeting, and draft the agenda from the calendar and the ledger</li>
+</ul>
+<p data-block-id="3aml5z" data-audio-id="3aml5z">Notice what the routine does not do. It never sends, posts or buys on its own. Drafts wait for you. Money waits for you. What the routine removes is not your judgment; it is your remembering. The club's small jobs surface on their own, at the right time, with the work half done.</p>
+
+<p data-skills="w9g" data-block-id="p8u9ey" data-audio-id="p8u9ey">A routine is a standing instruction with a schedule: what to do, when to do it, and what to bring back to you. Start with one small routine, watch it run, and widen it only when it has earned your trust.</p>
+
+<p data-block-id="169790" data-audio-id="169790">Set the routines now, in your chapter side chat:</p>
+<ol type="1">
+<li data-block-id="gaekv8" data-audio-id="gaekv8">Set the club's routine, using the example above as your starting shape.</li>
+<li data-block-id="giay04" data-audio-id="giay04">Pick one recurring job from your own hand off pile, to be a routine for your real life.</li>
+<li data-block-id="n3q2sj" data-audio-id="n3q2sj">Say when it runs and what it reports back to you, and start it small.</li>
+</ol>
+
+<p data-skills="w9c" data-block-id="g1qmtw" data-audio-id="g1qmtw">Review your standing preferences every so often, and always when you set a new routine. Ask Muse to list what it remembers about how you like to work. For each one, decide whether to keep it, change it, or remove it. A rule that made sense for a beginner, such as "ask me before every single step," may be too strict once you trust your agent with a task. A rule that protects you, such as "draft everything for my approval first," should stay.</p>
+
+<div class="tip" data-block-id="9j4yqf" data-audio-id="9j4yqf">
+<blockquote>
+<p><strong>Beyond the exercises.</strong> A routine you set for the club works word for word for a household, a team or a small business. When the club's routine runs well for a few weeks, copy its shape onto the next part of your life that eats your evenings.</p>
+</blockquote>
+</div>
+<h2 data-number="4.10" id="run-the-clubs-week" data-block-id="er531o" data-audio-id="er531o"><span class="header-section-number">4.10</span> Run the club's week</h2>
+<p data-block-id="qja686" data-audio-id="qja686">One thing is left: run the whole week yourself, once, in your chapter side chat, the way the routine will run it from now on. Not one job at a time this time. The full round, in order:</p>
+<ol type="1">
+<li data-block-id="dvibuv" data-audio-id="dvibuv">Ask Muse where the club stands this week, and check the answer against the calendar and the ledger.</li>
+<li data-block-id="f584j4" data-audio-id="f584j4">Have Muse draft the next thing the club needs to send, read the draft closely, and allow it only when it reads right.</li>
+<li data-block-id="iyzffk" data-audio-id="iyzffk">Ask Muse what it has done for the club lately, and read the record in Activity.</li>
+</ol>
+<p data-block-id="d2rpcw" data-audio-id="d2rpcw">That round, ask, read, allow, check the record, is the secretary's whole job now. The jobs change from week to week. The round does not.</p>
+<h2 data-number="4.11" id="look-back-at-your-goal" data-block-id="qiks7y" data-audio-id="qiks7y"><span class="header-section-number">4.11</span> Look back at your goal</h2>
+<p data-block-id="jnwuz2" data-audio-id="jnwuz2">Return to the goal you set in Chapter 1. Open the Goals tab and look at what your agent has tracked. Then compare it with your definition of done.</p>
+<ul>
+<li data-block-id="225695" data-audio-id="225695">Did you reach it? If yes, mark it complete and say what worked.</li>
+<li data-block-id="kd5itq" data-audio-id="kd5itq">Partly? Say what is left and whether to keep going.</li>
+<li data-block-id="u24li6" data-audio-id="u24li6">Not at all? Say what changed, and decide whether the goal or the plan needs to change.</li>
+</ul>
+<p data-block-id="6zlsiu" data-audio-id="6zlsiu">Any of these is a good result if you can say why. Knowing what you would do differently next time is part of the skill.</p>
+<h2 data-number="4.12" id="tell-muse-youve-finished-the-book" data-block-id="937vfa" data-audio-id="937vfa"><span class="header-section-number">4.12</span> Tell Muse you've finished the book</h2>
+<p data-block-id="veahan" data-audio-id="veahan">As you worked through this book, you may have asked Muse to explain things step by step or to check in more often. Now that you have reached the end, update Muse so it treats you like any other experienced user.</p>
+<ol type="1">
+<li data-block-id="hyvq23" data-audio-id="hyvq23"><strong>Paste the final learner profile</strong> into your main chat (copy it from the learner profile panel; the Your Learner Profile section below says what is in it), not a side chat, and tell Muse: "I have finished the Hire Your First Agent book. This is my final learner profile."</li>
+<li data-block-id="krv646" data-audio-id="krv646"><strong>Save a standing preference</strong> that says you have finished the book and are an experienced user. Ask Muse to confirm what it saved.</li>
+<li data-block-id="z8r9ey" data-audio-id="z8r9ey"><strong>Review what is left over.</strong> Ask Muse to list any standing preferences or instructions that were only for learning, such as extra explanations or reminders about learning tasks. Remove them, and keep your rules about drafting and approvals.</li>
+<li data-block-id="46y9cy" data-audio-id="46y9cy"><strong>Check the result.</strong> Give Muse a small task and see whether it skips the beginner steps and still asks you before important actions.</li>
+</ol>
+<p data-block-id="7j3tfd" data-audio-id="7j3tfd">If Muse still explains too much or asks too often, tell it exactly what to stop doing, and save the correction.</p>
+<h2 data-number="4.13" id="keep-working-with-your-agent" data-block-id="wcxjvd" data-audio-id="wcxjvd"><span class="header-section-number">4.13</span> Keep working with your agent</h2>
+<p data-block-id="79oqq9" data-audio-id="79oqq9">The book ends, but your practice should not. The people who get the most from an agent are the ones who keep handing it real work, a little every day, in the main chat. Each task you hand off, check and approve makes you a better manager of your agent, and it makes your agent better at working for you.</p>
+<p data-block-id="b0hf9p" data-audio-id="b0hf9p">Look at what you have now: Muse set up and working for you, a goal you worked on, a daily watch, an approved draft routine, an app you shared, and a club whose small jobs now surface on their own. You also have a way of working that you can use with any agent: give clear instructions, check carefully, approve what matters, and keep teaching your agent how you like things done.</p>
+<p data-block-id="qt7jak" data-audio-id="qt7jak">Some next steps:</p>
+<ul>
+<li data-block-id="af4tll" data-audio-id="af4tll">Add a second routine once the first one is reliable.</li>
+<li data-block-id="lihl5s" data-audio-id="lihl5s">Connect one more app from Connectors and give it a job.</li>
+<li data-block-id="rneqd7" data-audio-id="rneqd7">Pick a new goal and give your agent instructions the same way.</li>
+<li data-block-id="3auvny" data-audio-id="3auvny">Improve the app from the feedback you received.</li>
+</ul>
+<h2 data-number="4.14" id="your-learner-profile" data-block-id="3g7bwi" data-audio-id="3g7bwi"><span class="header-section-number">4.14</span> Your Learner Profile</h2>
+<p data-block-id="125etf" data-audio-id="125etf">Your learner profile is now complete. It describes you as an experienced Muse user, replacing the beginner description from the first chapter, and it lists everything the book covered as skills you can do, not skills you are learning: finding your way around Muse, checking an agent's work with a critical eye, turning off sharing your chats to improve AI, giving clear instructions with an outcome, setting goals, saving standing preferences, connecting apps, running daily watches, reading approval cards, handing off website work, the draft, review, edit, approve routine, choosing, building and sharing an app as a Space, connecting Muse to your calendar, files, shopping, social and design apps, setting standing routines, and running everyday tasks. It also carries all the rules you set for your agent, from drafting first to showing working versions to drafting messages to other people for approval.</p>
+
+<p data-skills="w9e" data-block-id="m07p1c" data-audio-id="m07p1c">The profile now says that you are proficient, so an agent reading it will not re-explain the basics or stop to ask about things you have already mastered.</p>
+
+
+<p data-skills="w9f" data-block-id="95dp07" data-audio-id="95dp07">It also lists the full set of skills from the book in one line, so the whole book travels with you.</p>
+
+<p data-block-id="eh4ykt" data-audio-id="eh4ykt">Copy the final profile from the learner profile panel and paste it into your main chat. From then on, Muse knows how you work and what you can do, and you can update the profile there any time your skills or rules change.</p>
+<h2 data-number="4.15" id="summary" data-block-id="4hv4gn" data-audio-id="4hv4gn"><span class="header-section-number">4.15</span> Summary</h2>
+<p data-block-id="djlyck" data-audio-id="djlyck">You connected Muse to the apps where your life already happens, then ran a hiking club on them:</p>
+<ul>
+<li data-block-id="nz3e38" data-audio-id="nz3e38">You kept the club's calendar, with hikes and meetings your agent checks before it suggests anything.</li>
+<li data-block-id="8y8yi7" data-audio-id="8y8yi7">You sent a donation ask you had read and approved, and kept the ledger in Drive, one question away from a total you can trust.</li>
+<li data-block-id="b1atsl" data-audio-id="b1atsl">You ordered the cleanup supplies with an approval card, posted the hike with a draft you approved, and made the flyer and read it before it went out.</li>
+<li data-block-id="bobuu0" data-audio-id="bobuu0">You set a standing routine, so the club's jobs repeat on schedule and report back, while the sends, posts and purchases still wait for your word.</li>
+<li data-block-id="n1li9t" data-audio-id="n1li9t">You judged your goal, completed your learner profile, and told Muse you have finished the book.</li>
+</ul>
+<p data-block-id="l0bwpy" data-audio-id="l0bwpy">You started as someone who used AI like a search box. You are now someone who can hire an agent.</p>
+<h2 data-number="4.16" id="skills-checklist" data-block-id="xv84ye" data-audio-id="xv84ye"><span class="header-section-number">4.16</span> Skills checklist</h2>
+<p data-block-id="hoet7e-4" data-audio-id="hoet7e-4">You have finished this chapter when you can do everything on this list:</p>
+<ul class="task-list">
+<li data-block-id="q7b8e4-3" data-audio-id="q7b8e4-3"><label><input type="checkbox">Started this chapter's side chat in Muse</label></li>
+<li data-block-id="kx9ub4" data-audio-id="kx9ub4"><label><input type="checkbox">Connected at least two new apps in Connectors and said what each one lets your agent do</label></li>
+<li data-block-id="lytljs" data-audio-id="lytljs"><label><input type="checkbox">Put the club's hikes and meeting on the calendar through Muse and checked the read-back</label></li>
+<li data-block-id="p2ztju" data-audio-id="p2ztju"><label><input type="checkbox">Sent a donation ask you reviewed and approved, and started the ledger in Drive</label></li>
+<li data-block-id="ujzjjt" data-audio-id="ujzjjt"><label><input type="checkbox">Ordered supplies with an approval card you read before allowing</label></li>
+<li data-block-id="ta1knj" data-audio-id="ta1knj"><label><input type="checkbox">Drafted an Instagram post and approved the draft, whether or not you posted it</label></li>
+<li data-block-id="ku023x" data-audio-id="ku023x"><label><input type="checkbox">Made a flyer in Canva and read it for names, dates and places</label></li>
+<li data-block-id="seb4nn" data-audio-id="seb4nn"><label><input type="checkbox">Set a standing routine, and reviewed your standing preferences</label></li>
+<li data-block-id="yxe6xh" data-audio-id="yxe6xh"><label><input type="checkbox">Judged your goal against its definition of done</label></li>
+<li data-block-id="alzxqb" data-audio-id="alzxqb"><label><input type="checkbox">Pasted your final learner profile into your main chat and told Muse you have finished the book</label></li>
+</ul>
+<div class="learner-profile-end"></div><script type="application/json" id="audio-manifest">[{"id":"r79fl1","src":"/audio/muse/r79fl1.mp3"},{"id":"rs4l0s","src":"/audio/muse/rs4l0s.mp3"},{"id":"hkbejt-3","src":"/audio/muse/hkbejt-3.mp3"},{"id":"pkncpv","src":"/audio/muse/pkncpv.mp3"},{"id":"mylfyt","src":"/audio/muse/mylfyt.mp3"},{"id":"5ftgli","src":"/audio/muse/5ftgli.mp3"},{"id":"0d1vkx","src":"/audio/muse/0d1vkx.mp3"},{"id":"vqvb89","src":"/audio/muse/vqvb89.mp3"},{"id":"k8ucuw","src":"/audio/muse/k8ucuw.mp3"},{"id":"e2xq0y","src":"/audio/muse/e2xq0y.mp3"},{"id":"9b9vtn","src":"/audio/muse/9b9vtn.mp3"},{"id":"p9fpi5","src":"/audio/muse/p9fpi5.mp3"},{"id":"uxlh4n","src":"/audio/muse/uxlh4n.mp3"},{"id":"msq9wn","src":"/audio/muse/msq9wn.mp3"},{"id":"m0vn6h","src":"/audio/muse/m0vn6h.mp3"},{"id":"eq8s3p","src":"/audio/muse/eq8s3p.mp3"},{"id":"ebqxob","src":"/audio/muse/ebqxob.mp3"},{"id":"o7mj2f","src":"/audio/muse/o7mj2f.mp3"},{"id":"unvp7i","src":"/audio/muse/unvp7i.mp3"},{"id":"94tbr0","src":"/audio/muse/94tbr0.mp3"},{"id":"mutmql","src":"/audio/muse/mutmql.mp3"},{"id":"harm2l","src":"/audio/muse/harm2l.mp3"},{"id":"110i9j","src":"/audio/muse/110i9j.mp3"},{"id":"unknbu","src":"/audio/muse/unknbu.mp3"},{"id":"02xhi0","src":"/audio/muse/02xhi0.mp3"},{"id":"fdjfcu","src":"/audio/muse/fdjfcu.mp3"},{"id":"13zzdy","src":"/audio/muse/13zzdy.mp3"},{"id":"8rcoo5","src":"/audio/muse/8rcoo5.mp3"},{"id":"azho01","src":"/audio/muse/azho01.mp3"},{"id":"nd7qar","src":"/audio/muse/nd7qar.mp3"},{"id":"y1hafa","src":"/audio/muse/y1hafa.mp3"},{"id":"yizs78","src":"/audio/muse/yizs78.mp3"},{"id":"2jdybl","src":"/audio/muse/2jdybl.mp3"},{"id":"6rtor8","src":"/audio/muse/6rtor8.mp3"},{"id":"f6pr16","src":"/audio/muse/f6pr16.mp3"},{"id":"ux184e","src":"/audio/muse/ux184e.mp3"},{"id":"d2uujv","src":"/audio/muse/d2uujv.mp3"},{"id":"64nn6r","src":"/audio/muse/64nn6r.mp3"},{"id":"sfgxgj","src":"/audio/muse/sfgxgj.mp3"},{"id":"05w2es","src":"/audio/muse/05w2es.mp3"},{"id":"nuups8","src":"/audio/muse/nuups8.mp3"},{"id":"pl07sw","src":"/audio/muse/pl07sw.mp3"},{"id":"jr2cy5","src":"/audio/muse/jr2cy5.mp3"},{"id":"k50694","src":"/audio/muse/k50694.mp3"},{"id":"h9goes","src":"/audio/muse/h9goes.mp3"},{"id":"ukiq5w","src":"/audio/muse/ukiq5w.mp3"},{"id":"6ufwfi","src":"/audio/muse/6ufwfi.mp3"},{"id":"5crqus","src":"/audio/muse/5crqus.mp3"},{"id":"k3uvo5","src":"/audio/muse/k3uvo5.mp3"},{"id":"uafkmw","src":"/audio/muse/uafkmw.mp3"},{"id":"l8i0vf","src":"/audio/muse/l8i0vf.mp3"},{"id":"cfj6rt","src":"/audio/muse/cfj6rt.mp3"},{"id":"6djq24","src":"/audio/muse/6djq24.mp3"},{"id":"xwmrlp","src":"/audio/muse/xwmrlp.mp3"},{"id":"om39ed","src":"/audio/muse/om39ed.mp3"},{"id":"b23uvp","src":"/audio/muse/b23uvp.mp3"},{"id":"scgw7x","src":"/audio/muse/scgw7x.mp3"},{"id":"wad1zh","src":"/audio/muse/wad1zh.mp3"},{"id":"xdvgy2","src":"/audio/muse/xdvgy2.mp3"},{"id":"leda0h","src":"/audio/muse/leda0h.mp3"},{"id":"iuypjh","src":"/audio/muse/iuypjh.mp3"},{"id":"29wdf6","src":"/audio/muse/29wdf6.mp3"},{"id":"ax2nkx","src":"/audio/muse/ax2nkx.mp3"},{"id":"clug3a","src":"/audio/muse/clug3a.mp3"},{"id":"amne1h","src":"/audio/muse/amne1h.mp3"},{"id":"ilgr64","src":"/audio/muse/ilgr64.mp3"},{"id":"fiukoc","src":"/audio/muse/fiukoc.mp3"},{"id":"3tgl3n","src":"/audio/muse/3tgl3n.mp3"},{"id":"7wwvhc","src":"/audio/muse/7wwvhc.mp3"},{"id":"1v36qu","src":"/audio/muse/1v36qu.mp3"},{"id":"aq3uky","src":"/audio/muse/aq3uky.mp3"},{"id":"0a2qjx","src":"/audio/muse/0a2qjx.mp3"},{"id":"ds25hb","src":"/audio/muse/ds25hb.mp3"},{"id":"lo64l0","src":"/audio/muse/lo64l0.mp3"},{"id":"rjcj3m","src":"/audio/muse/rjcj3m.mp3"},{"id":"ls352h","src":"/audio/muse/ls352h.mp3"},{"id":"nx9qii","src":"/audio/muse/nx9qii.mp3"},{"id":"5pf1p6","src":"/audio/muse/5pf1p6.mp3"},{"id":"d2t329","src":"/audio/muse/d2t329.mp3"},{"id":"xpjl15","src":"/audio/muse/xpjl15.mp3"},{"id":"3dxs2x","src":"/audio/muse/3dxs2x.mp3"},{"id":"lq0i1j","src":"/audio/muse/lq0i1j.mp3"},{"id":"bv832u","src":"/audio/muse/bv832u.mp3"},{"id":"hqqmdp","src":"/audio/muse/hqqmdp.mp3"},{"id":"560fkb","src":"/audio/muse/560fkb.mp3"},{"id":"d2h8xm","src":"/audio/muse/d2h8xm.mp3"},{"id":"hzee4b","src":"/audio/muse/hzee4b.mp3"},{"id":"aqzuo2","src":"/audio/muse/aqzuo2.mp3"},{"id":"9ctm84","src":"/audio/muse/9ctm84.mp3"},{"id":"xi6kpz","src":"/audio/muse/xi6kpz.mp3"},{"id":"ka12er","src":"/audio/muse/ka12er.mp3"},{"id":"qyypen","src":"/audio/muse/qyypen.mp3"},{"id":"560fkb-2","src":"/audio/muse/560fkb-2.mp3"},{"id":"qj6cct","src":"/audio/muse/qj6cct.mp3"},{"id":"dlpiqw","src":"/audio/muse/dlpiqw.mp3"},{"id":"ra4snl","src":"/audio/muse/ra4snl.mp3"},{"id":"f9t5gq","src":"/audio/muse/f9t5gq.mp3"},{"id":"sxxcjv","src":"/audio/muse/sxxcjv.mp3"},{"id":"hd24a9","src":"/audio/muse/hd24a9.mp3"},{"id":"ni3gv0","src":"/audio/muse/ni3gv0.mp3"},{"id":"c2ahqi","src":"/audio/muse/c2ahqi.mp3"},{"id":"agfxjm","src":"/audio/muse/agfxjm.mp3"},{"id":"0r177c","src":"/audio/muse/0r177c.mp3"},{"id":"w3dwab","src":"/audio/muse/w3dwab.mp3"},{"id":"zrdvc7","src":"/audio/muse/zrdvc7.mp3"},{"id":"b75p1m","src":"/audio/muse/b75p1m.mp3"},{"id":"311krd","src":"/audio/muse/311krd.mp3"},{"id":"zgvluj","src":"/audio/muse/zgvluj.mp3"},{"id":"g4p0sz","src":"/audio/muse/g4p0sz.mp3"},{"id":"bsno0q","src":"/audio/muse/bsno0q.mp3"},{"id":"9is95p","src":"/audio/muse/9is95p.mp3"},{"id":"tajdm5","src":"/audio/muse/tajdm5.mp3"},{"id":"e2smdz","src":"/audio/muse/e2smdz.mp3"},{"id":"il4pt1","src":"/audio/muse/il4pt1.mp3"},{"id":"15pz9a","src":"/audio/muse/15pz9a.mp3"},{"id":"czz3dt","src":"/audio/muse/czz3dt.mp3"},{"id":"oi1onb","src":"/audio/muse/oi1onb.mp3"},{"id":"3aml5z","src":"/audio/muse/3aml5z.mp3"},{"id":"p8u9ey","src":"/audio/muse/p8u9ey.mp3"},{"id":"169790","src":"/audio/muse/169790.mp3"},{"id":"gaekv8","src":"/audio/muse/gaekv8.mp3"},{"id":"giay04","src":"/audio/muse/giay04.mp3"},{"id":"n3q2sj","src":"/audio/muse/n3q2sj.mp3"},{"id":"g1qmtw","src":"/audio/muse/g1qmtw.mp3"},{"id":"9j4yqf","src":"/audio/muse/9j4yqf.mp3"},{"id":"er531o","src":"/audio/muse/er531o.mp3"},{"id":"qja686","src":"/audio/muse/qja686.mp3"},{"id":"dvibuv","src":"/audio/muse/dvibuv.mp3"},{"id":"f584j4","src":"/audio/muse/f584j4.mp3"},{"id":"iyzffk","src":"/audio/muse/iyzffk.mp3"},{"id":"d2rpcw","src":"/audio/muse/d2rpcw.mp3"},{"id":"qiks7y","src":"/audio/muse/qiks7y.mp3"},{"id":"jnwuz2","src":"/audio/muse/jnwuz2.mp3"},{"id":"225695","src":"/audio/muse/225695.mp3"},{"id":"kd5itq","src":"/audio/muse/kd5itq.mp3"},{"id":"u24li6","src":"/audio/muse/u24li6.mp3"},{"id":"6zlsiu","src":"/audio/muse/6zlsiu.mp3"},{"id":"937vfa","src":"/audio/muse/937vfa.mp3"},{"id":"veahan","src":"/audio/muse/veahan.mp3"},{"id":"hyvq23","src":"/audio/muse/hyvq23.mp3"},{"id":"krv646","src":"/audio/muse/krv646.mp3"},{"id":"z8r9ey","src":"/audio/muse/z8r9ey.mp3"},{"id":"46y9cy","src":"/audio/muse/46y9cy.mp3"},{"id":"7j3tfd","src":"/audio/muse/7j3tfd.mp3"},{"id":"wcxjvd","src":"/audio/muse/wcxjvd.mp3"},{"id":"79oqq9","src":"/audio/muse/79oqq9.mp3"},{"id":"b0hf9p","src":"/audio/muse/b0hf9p.mp3"},{"id":"qt7jak","src":"/audio/muse/qt7jak.mp3"},{"id":"af4tll","src":"/audio/muse/af4tll.mp3"},{"id":"lihl5s","src":"/audio/muse/lihl5s.mp3"},{"id":"rneqd7","src":"/audio/muse/rneqd7.mp3"},{"id":"3auvny","src":"/audio/muse/3auvny.mp3"},{"id":"3g7bwi","src":"/audio/muse/3g7bwi.mp3"},{"id":"125etf","src":"/audio/muse/125etf.mp3"},{"id":"m07p1c","src":"/audio/muse/m07p1c.mp3"},{"id":"95dp07","src":"/audio/muse/95dp07.mp3"},{"id":"eh4ykt","src":"/audio/muse/eh4ykt.mp3"},{"id":"4hv4gn","src":"/audio/muse/4hv4gn.mp3"},{"id":"djlyck","src":"/audio/muse/djlyck.mp3"},{"id":"nz3e38","src":"/audio/muse/nz3e38.mp3"},{"id":"8y8yi7","src":"/audio/muse/8y8yi7.mp3"},{"id":"b1atsl","src":"/audio/muse/b1atsl.mp3"},{"id":"bobuu0","src":"/audio/muse/bobuu0.mp3"},{"id":"n1li9t","src":"/audio/muse/n1li9t.mp3"},{"id":"l0bwpy","src":"/audio/muse/l0bwpy.mp3"},{"id":"xv84ye","src":"/audio/muse/xv84ye.mp3"},{"id":"hoet7e-4","src":"/audio/muse/hoet7e-4.mp3"},{"id":"q7b8e4-3","src":"/audio/muse/q7b8e4-3.mp3"},{"id":"kx9ub4","src":"/audio/muse/kx9ub4.mp3"},{"id":"lytljs","src":"/audio/muse/lytljs.mp3"},{"id":"p2ztju","src":"/audio/muse/p2ztju.mp3"},{"id":"ujzjjt","src":"/audio/muse/ujzjjt.mp3"},{"id":"ta1knj","src":"/audio/muse/ta1knj.mp3"},{"id":"ku023x","src":"/audio/muse/ku023x.mp3"},{"id":"seb4nn","src":"/audio/muse/seb4nn.mp3"},{"id":"yxe6xh","src":"/audio/muse/yxe6xh.mp3"},{"id":"alzxqb","src":"/audio/muse/alzxqb.mp3"}]</script></div>
+</div>
+</body>
+</html>

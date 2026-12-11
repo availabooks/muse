@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Hire Your First Agent</title>
+<!-- external libraries -->
+<script src="https://unpkg.com/turndown/dist/turndown.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/vanjs-org/van/public/van-1.6.1.nomodule.min.js" type="text/javascript"></script>
+<!-- font links -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet"/>
+<!-- button icon -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link rel="stylesheet" href="https://availabooks.org/dev/css.css"/>
+<script src="https://availabooks.org/dev/reader-store.js" defer></script>
+<script src="https://availabooks.org/dev/synced-storage.js" defer></script>
+<script src="https://availabooks.org/dev/notes-store.js" defer></script>
+<script src="https://availabooks.org/dev/save-status.js" defer></script>
+<script src="https://availabooks.org/dev/page-volume.js" defer></script>
+<script src="https://availabooks.org/dev/system.js" defer></script>
+<script src="https://availabooks.org/dev/audio-player.js" defer></script>
+<script src="https://availabooks.org/dev/feedback.js" defer></script>
+<script src="https://availabooks.org/dev/learner-profile.js" defer></script>
+<script src="https://availabooks.org/dev/annotations-anchor.js" defer></script>
+<script src="https://availabooks.org/dev/annotations.js" defer></script>
+<script type="text/javascript">
+	// `|| location.origin` matters even though https://availabooks.org is
+	// usually "" (root-relative, see the <head> comment above): several
+	// frozen tools/system-files modules (assessment.js, sql.js) branch on
+	// `window.SYSTEM_FILES_BASE` being *truthy* to decide "are we
+	// Cloudflare-hosted at all" before building their own lazy-load URLs —
+	// an empty string would read as false and misroute them into decommissioned
+	// Blogger-JSONP code. This keeps the static tags above root-relative
+	// (fast, no extra hop) while still giving those modules a real,
+	// always-truthy origin to build their own dev-relative
+	// URLs from.
+	const SYSTEM_FILES_BASE = "https://availabooks.org" || location.origin
+	const SYSTEM_VERSION = "dev"
+	// Mirrored onto window so other system modules (sql.js, assessment.js,
+	// etc.) can still build SYSTEM_FILES_BASE/SYSTEM_VERSION-relative URLs
+	// for scripts they only decide to lazily load once the page is already
+	// running (e.g. sql-grader.js).
+	window.SYSTEM_FILES_BASE = SYSTEM_FILES_BASE
+	window.SYSTEM_VERSION = SYSTEM_VERSION
+
+    function loadCrossOrigin(src){
+        const script = document.createElement("script");
+        script.src = src
+        document.head.appendChild(script);
+    }
+
+    // Still needed: other frozen system modules (sql.js, websql.js,
+    // assessment.js) make their own independent Blogger JSONP calls with
+    // &callback=loadCode — this isn't dead code just because our own
+    // system.js/css.css loading stopped using it.
+    function loadCode(x){
+      injectJs(x.feed.entry[0].content.$t)
+    }
+
+    function injectJs(code){
+      const s = document.createElement(`script`)
+      s.replaceChildren(code)
+      document.head.appendChild(s)
+    }
+
+    function loadBook() {
+      // Unlike Blogger, this page's own origin serves book.json as a plain
+      // static JSON asset (see staticSite.js's buildBookJson) — no feed
+      // shape to unwrap, just fetch and hand it to initialize(). Relative
+      // (not root-relative) so it still resolves correctly when served
+      // under a path prefix (e.g. availabooks.org/js/).
+      fetch('book.json')
+        .then((response) => response.json())
+        .then((bookInfo) => initialize(bookInfo));
+    }
+  </script>
+<meta name="availabooks-clip-base" content="audio/">
+</head>
+<body>
+<div id="msg-galley"></div>
+<div class="index-boxnbt">
+<header class="entry-header" style="display:flex;align-items:center;justify-content:space-between;">
+<button type="button" class="material-symbols-outlined menu-button open-menu-button" onclick="showMenu()" aria-label="Contents and tools" aria-controls="menu" aria-expanded="false">menu</button>
+<h1 class="post-title entry-title" itemprop="headline"><span id='title'>How Muse Understands You</span></h1>
+<button type="button" class="material-symbols-outlined menu-button login-button" onclick="handleLogin()" title="Log in" aria-label="Log in" aria-expanded="false">person</button>
+</header>
+<div id="menu" role="dialog" aria-label="Contents and tools" hidden></div>
+<div class="post-body entry-content" data-pagefind-body><h1 data-pagefind-meta="title" data-block-id="0a502f" data-audio-id="0a502f">Appendix B: How Muse Understands You</h1><div class="learner-profile-start"></div><p data-block-id="hkbejt-5" data-audio-id="hkbejt-5"><a href="#skills-checklist">Jump down to the skills checklist</a></p>
+<p data-block-id="eurb1z" data-audio-id="eurb1z">People often say their agent just gets them. It answers in their style, remembers what they like, and picks up a job where the last conversation left off. That can feel like mind reading. It is not. It is good notes.</p>
+<p data-block-id="ewfc06" data-audio-id="ewfc06">Muse keeps its notes the way a good secretary keeps a filing cabinet: in plain text files, in one place, that it reads before it starts work. At the start of every conversation, Muse reads the files that say who you are, who it is, and how it should work. When something comes up, it searches its memory for what it has learned about that topic. And as it works with you, it writes down what it learns, so the next conversation starts smarter than the last one.</p>
+<h2 id="the-filing-cabinet-muses-brain" data-block-id="sclnzv" data-audio-id="sclnzv">The filing cabinet: Muse's Brain</h2>
+<p data-block-id="2j6qnl" data-audio-id="2j6qnl">Here is a map of the files Muse keeps. Hover over each part of the picture, or tap it, and it will tell you what that part is for.</p>
+<svg id="fs-map" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 659" role="img" aria-label="A file explorer view of the files Muse keeps. Hover or tap a file or folder to see what it is for." style="width:100%;height:auto;display:block;" data-block-id="23w235" data-audio-id="23w235">
+<style>
+#fs-map .fs-win{fill:#FFFFFF;stroke:#1B2A4A;stroke-width:2}
+#fs-map .fs-bar{fill:#1B2A4A}
+#fs-map .fs-bartitle{font-family:Verdana,sans-serif;font-size:13px;fill:#FFFFFF}
+#fs-map .fs-name{font-family:Verdana,sans-serif;font-size:14.5px;fill:#1B2A4A}
+#fs-map .fs-foldername{font-weight:bold}
+#fs-map .fs-rowbg{fill:#FFFFFF}
+#fs-map .fs-foldericon{fill:#F3C98B;stroke:#C2662D;stroke-width:1.2}
+#fs-map .fs-fileicon{fill:#FBF8F2;stroke:#44506B;stroke-width:1.2}
+#fs-map .fs-homeicon{fill:none;stroke:#C2662D;stroke-width:1.8}
+#fs-map .fs-panel{fill:#FBF8F2;stroke:#C2662D;stroke-width:1.5}
+#fs-map .fs-pname{font-family:Georgia,serif;font-size:16px;font-weight:bold;fill:#1B2A4A}
+#fs-map .fs-ptext{font-family:Verdana,sans-serif;font-size:13px;fill:#333E57}
+#fs-map .fs-desc{opacity:0}
+#fs-map .fs-row{cursor:pointer;outline:none}
+#fs-map .fs-row:hover .fs-rowbg,#fs-map .fs-row:focus .fs-rowbg{fill:#FDF1E7}
+#fs-map .fs-row:hover .fs-desc,#fs-map .fs-row:focus .fs-desc{opacity:1}
+#fs-map .fs-row:hover .fs-name,#fs-map .fs-row:focus .fs-name{fill:#8A4B1D}
+</style>
+<rect class="fs-win" x="4" y="4" width="772" height="651" rx="12"></rect> <path class="fs-bar" d="M4 16 a12 12 0 0 1 12 -12 h756 a12 12 0 0 1 12 12 v30 h-772 z"></path> <circle cx="28" cy="19" r="6" fill="#C2662D"></circle><circle cx="50" cy="19" r="6" fill="#D8DEE9"></circle><circle cx="72" cy="19" r="6" fill="#8A94AC"></circle> <text class="fs-bartitle" x="96" y="24">Muse’s home — files</text> <g> <rect class="fs-panel" x="14" y="563" width="752" height="82" rx="8"></rect> <text class="fs-pname" x="34" y="593">The filing cabinet, as a file system</text> <text class="fs-ptext" x="34" y="617">Hover over a file or folder, or tap it, and this panel tells you what it is for.</text> <text class="fs-ptext" x="34" y="636">Nothing here is hidden: you can ask your agent to show you any of it.</text> </g> <g class="fs-row" tabindex="0">
+<title>
+Muse's home ~: Every Muse agent has its own computer, and this is the top folder on it. Everything below is how your agent remembers you and knows how to work.
+</title>
+<rect class="fs-rowbg" x="10" y="58" width="760" height="37"></rect> <path class="fs-homeicon" d="M30 78 l11 -10 l11 10 M34 76 v9 h14 v-9"></path> <text class="fs-name fs-foldername" x="68" y="81">Muse's home ~</text> <g class="fs-desc"> <rect class="fs-panel" x="14" y="563" width="752" height="82" rx="8"></rect> <text class="fs-pname" x="34" y="593">Muse's home ~</text> <text class="fs-ptext" x="34" y="617">Every Muse agent has its own computer, and this is the top folder on it.</text> <text class="fs-ptext" x="34" y="636">Everything below is how your agent remembers you and knows how to work.</text> </g> </g> <g class="fs-row" tabindex="0">
+<title>
+USER.md: About you: your name, where you live, and what you care about. The About me paragraph you wrote in chapter 1 lives in this file.
+</title>
+<rect class="fs-rowbg" x="10" y="95" width="760" height="37"></rect> <path class="fs-fileicon" d="M62 102 h13 l6 6 v16 a1 1 0 0 1 -1 1 h-17 a1 1 0 0 1 -1 -1 z M75 102 v6 h6"></path> <text class="fs-name" x="98" y="118">USER.md</text> <g class="fs-desc"> <rect class="fs-panel" x="14" y="563" width="752" height="82" rx="8"></rect> <text class="fs-pname" x="34" y="593">USER.md</text> <text class="fs-ptext" x="34" y="617">About you: your name, where you live, and what you care about.</text> <text class="fs-ptext" x="34" y="636">The About me paragraph you wrote in chapter 1 lives in this file.</text> </g> </g> <g class="fs-row" tabindex="0">
+<title>
+MEMORY.md: Long-term memory: the facts, preferences, and decisions your agent has learned from working with you, kept in one place so no chat starts from zero.
+</title>
+<rect class="fs-rowbg" x="10" y="132" width="760" height="37"></rect> <path class="fs-fileicon" d="M62 139 h13 l6 6 v16 a1 1 0 0 1 -1 1 h-17 a1 1 0 0 1 -1 -1 z M75 139 v6 h6"></path> <text class="fs-name" x="98" y="155">MEMORY.md</text> <g class="fs-desc"> <rect class="fs-panel" x="14" y="563" width="752" height="82" rx="8"></rect> <text class="fs-pname" x="34" y="593">MEMORY.md</text> <text class="fs-ptext" x="34" y="617">Long-term memory: the facts, preferences, and decisions your agent has</text> <text class="fs-ptext" x="34" y="636">learned from working with you, kept in one place so no chat starts from zero.</text> </g> </g> <g class="fs-row" tabindex="0">
+<title>
+IDENTITY.md: Who your agent is: the name you gave it and the character it presents. This is the file that changed when you named your agent in chapter 1.
+</title>
+<rect class="fs-rowbg" x="10" y="169" width="760" height="37"></rect> <path class="fs-fileicon" d="M62 176 h13 l6 6 v16 a1 1 0 0 1 -1 1 h-17 a1 1 0 0 1 -1 -1 z M75 176 v6 h6"></path> <text class="fs-name" x="98" y="192">IDENTITY.md</text> <g class="fs-desc"> <rect class="fs-panel" x="14" y="563" width="752" height="82" rx="8"></rect> <text class="fs-pname" x="34" y="593">IDENTITY.md</text> <text class="fs-ptext" x="34" y="617">Who your agent is: the name you gave it and the character it presents.</text> <text class="fs-ptext" x="34" y="636">This is the file that changed when you named your agent in chapter 1.</text> </g> </g> <g class="fs-row" tabindex="0">
+<title>
+SOUL.md: Its voice and character: how your agent talks with you, its tone, its style, and its personality. It is why your agent sounds like itself.
+</title>
+<rect class="fs-rowbg" x="10" y="206" width="760" height="37"></rect> <path class="fs-fileicon" d="M62 213 h13 l6 6 v16 a1 1 0 0 1 -1 1 h-17 a1 1 0 0 1 -1 -1 z M75 213 v6 h6"></path> <text class="fs-name" x="98" y="229">SOUL.md</text> <g class="fs-desc"> <rect class="fs-panel" x="14" y="563" width="752" height="82" rx="8"></rect> <text class="fs-pname" x="34" y="593">SOUL.md</text> <text class="fs-ptext" x="34" y="617">Its voice and character: how your agent talks with you, its tone,</text> <text class="fs-ptext" x="34" y="636">its style, and its personality. It is why your agent sounds like itself.</text> </g> </g> <g class="fs-row" tabindex="0">
+<title>
+AGENTS.md: How it works: the rulebook your agent builds up as it works for you, your conventions, and the lessons it has learned about doing jobs your way.
+</title>
+<rect class="fs-rowbg" x="10" y="243" width="760" height="37"></rect> <path class="fs-fileicon" d="M62 250 h13 l6 6 v16 a1 1 0 0 1 -1 1 h-17 a1 1 0 0 1 -1 -1 z M75 250 v6 h6"></path> <text class="fs-name" x="98" y="266">AGENTS.md</text> <g class="fs-desc"> <rect class="fs-panel" x="14" y="563" width="752" height="82" rx="8"></rect> <text class="fs-pname" x="34" y="593">AGENTS.md</text> <text class="fs-ptext" x="34" y="617">How it works: the rulebook your agent builds up as it works for you,</text> <text class="fs-ptext" x="34" y="636">your conventions, and the lessons it has learned about doing jobs your way.</text> </g> </g> <g class="fs-row" tabindex="0">
+<title>
+memory/: A folder of notes about people and days, so your agent can search what it has learned instead of relying on the current chat alone.
+</title>
+<rect class="fs-rowbg" x="10" y="280" width="760" height="37"></rect> <path class="fs-foldericon" d="M58 290 h10 l3 4 h17 a2 2 0 0 1 2 2 v10 a2 2 0 0 1 -2 2 h-28 a2 2 0 0 1 -2 -2 v-14 a2 2 0 0 1 2 -2 z"></path> <text class="fs-name fs-foldername" x="98" y="303">memory/</text> <g class="fs-desc"> <rect class="fs-panel" x="14" y="563" width="752" height="82" rx="8"></rect> <text class="fs-pname" x="34" y="593">memory/</text> <text class="fs-ptext" x="34" y="617">A folder of notes about people and days, so your agent can search</text> <text class="fs-ptext" x="34" y="636">what it has learned instead of relying on the current chat alone.</text> </g> </g> <g class="fs-row" tabindex="0">
+<title>
+people/ and groups/: One page for each person and group in your life, so your agent keeps people straight and remembers what has happened with each of them.
+</title>
+<rect class="fs-rowbg" x="10" y="317" width="760" height="37"></rect> <path class="fs-foldericon" d="M88 327 h10 l3 4 h17 a2 2 0 0 1 2 2 v10 a2 2 0 0 1 -2 2 h-28 a2 2 0 0 1 -2 -2 v-14 a2 2 0 0 1 2 -2 z"></path> <text class="fs-name fs-foldername" x="128" y="340">people/ and groups/</text> <g class="fs-desc"> <rect class="fs-panel" x="14" y="563" width="752" height="82" rx="8"></rect> <text class="fs-pname" x="34" y="593">people/ and groups/</text> <text class="fs-ptext" x="34" y="617">One page for each person and group in your life, so your agent keeps</text> <text class="fs-ptext" x="34" y="636">people straight and remembers what has happened with each of them.</text> </g> </g> <g class="fs-row" tabindex="0">
+<title>
+daily notes (one file per day): Day by day notes: what happened, what was decided, and what is still open, one plain file for each day your agent works with you.
+</title>
+<rect class="fs-rowbg" x="10" y="354" width="760" height="37"></rect> <path class="fs-fileicon" d="M92 361 h13 l6 6 v16 a1 1 0 0 1 -1 1 h-17 a1 1 0 0 1 -1 -1 z M105 361 v6 h6"></path> <text class="fs-name" x="128" y="377">daily notes (one file per day)</text> <g class="fs-desc"> <rect class="fs-panel" x="14" y="563" width="752" height="82" rx="8"></rect> <text class="fs-pname" x="34" y="593">daily notes (one file per day)</text> <text class="fs-ptext" x="34" y="617">Day by day notes: what happened, what was decided, and what is</text> <text class="fs-ptext" x="34" y="636">still open, one plain file for each day your agent works with you.</text> </g> </g> <g class="fs-row" tabindex="0">
+<title>
+docs/: Your agent's reference shelf: notes on how its own features and tools work, so it can look a thing up instead of guessing at it.
+</title>
+<rect class="fs-rowbg" x="10" y="391" width="760" height="37"></rect> <path class="fs-foldericon" d="M58 401 h10 l3 4 h17 a2 2 0 0 1 2 2 v10 a2 2 0 0 1 -2 2 h-28 a2 2 0 0 1 -2 -2 v-14 a2 2 0 0 1 2 -2 z"></path> <text class="fs-name fs-foldername" x="98" y="414">docs/</text> <g class="fs-desc"> <rect class="fs-panel" x="14" y="563" width="752" height="82" rx="8"></rect> <text class="fs-pname" x="34" y="593">docs/</text> <text class="fs-ptext" x="34" y="617">Your agent's reference shelf: notes on how its own features and tools</text> <text class="fs-ptext" x="34" y="636">work, so it can look a thing up instead of guessing at it.</text> </g> </g> <g class="fs-row" tabindex="0">
+<title>
+workspace/: Where the work lives: files you upload, the goals you are tracking, and everything your agent makes for you while it works.
+</title>
+<rect class="fs-rowbg" x="10" y="428" width="760" height="37"></rect> <path class="fs-foldericon" d="M58 438 h10 l3 4 h17 a2 2 0 0 1 2 2 v10 a2 2 0 0 1 -2 2 h-28 a2 2 0 0 1 -2 -2 v-14 a2 2 0 0 1 2 -2 z"></path> <text class="fs-name fs-foldername" x="98" y="451">workspace/</text> <g class="fs-desc"> <rect class="fs-panel" x="14" y="563" width="752" height="82" rx="8"></rect> <text class="fs-pname" x="34" y="593">workspace/</text> <text class="fs-ptext" x="34" y="617">Where the work lives: files you upload, the goals you are tracking,</text> <text class="fs-ptext" x="34" y="636">and everything your agent makes for you while it works.</text> </g> </g> <g class="fs-row" tabindex="0">
+<title>
+goals/: One folder for each goal you are tracking, holding its notes and the documents and pages made for that goal.
+</title>
+<rect class="fs-rowbg" x="10" y="465" width="760" height="37"></rect> <path class="fs-foldericon" d="M88 475 h10 l3 4 h17 a2 2 0 0 1 2 2 v10 a2 2 0 0 1 -2 2 h-28 a2 2 0 0 1 -2 -2 v-14 a2 2 0 0 1 2 -2 z"></path> <text class="fs-name fs-foldername" x="128" y="488">goals/</text> <g class="fs-desc"> <rect class="fs-panel" x="14" y="563" width="752" height="82" rx="8"></rect> <text class="fs-pname" x="34" y="593">goals/</text> <text class="fs-ptext" x="34" y="617">One folder for each goal you are tracking, holding its notes and</text> <text class="fs-ptext" x="34" y="636">the documents and pages made for that goal.</text> </g> </g> <g class="fs-row" tabindex="0">
+<title>
+your files/: The finished work, kept where you can open it, download it, or share it: documents, pages, and files made for you.
+</title>
+<rect class="fs-rowbg" x="10" y="502" width="760" height="37"></rect> <path class="fs-foldericon" d="M88 512 h10 l3 4 h17 a2 2 0 0 1 2 2 v10 a2 2 0 0 1 -2 2 h-28 a2 2 0 0 1 -2 -2 v-14 a2 2 0 0 1 2 -2 z"></path> <text class="fs-name fs-foldername" x="128" y="525">your files/</text> <g class="fs-desc"> <rect class="fs-panel" x="14" y="563" width="752" height="82" rx="8"></rect> <text class="fs-pname" x="34" y="593">your files/</text> <text class="fs-ptext" x="34" y="617">The finished work, kept where you can open it, download it,</text> <text class="fs-ptext" x="34" y="636">or share it: documents, pages, and files made for you.</text> </g> </g>
+</svg>
+<h2 id="what-each-part-holds" data-block-id="7ptjm3" data-audio-id="7ptjm3">What each part holds</h2>
+<ul>
+<li data-block-id="4gyxml" data-audio-id="4gyxml"><strong>Muse's home.</strong> Every Muse agent has its own computer, and this is the top folder on it. Everything below is how your agent remembers you and knows how to work.</li>
+<li data-block-id="xun3by" data-audio-id="xun3by"><strong>USER.md, about you.</strong> Your name, where you live, and what you care about. The About me paragraph you wrote in chapter 1 lives here, which is why Muse can tune itself to your goals.</li>
+<li data-block-id="zijwmo" data-audio-id="zijwmo"><strong>MEMORY.md, long-term memory.</strong> The facts, preferences, and decisions Muse has learned from working with you, kept in one place so a new conversation does not start from zero.</li>
+<li data-block-id="yrpe80" data-audio-id="yrpe80"><strong>IDENTITY.md, who your agent is.</strong> The name you gave your agent and the character it presents. When you named your agent in your first five minutes, this is the file that changed.</li>
+<li data-block-id="04a818" data-audio-id="04a818"><strong>SOUL.md, its voice and character.</strong> How your agent talks with you: its tone, its style, and its personality. It is why your agent sounds like itself.</li>
+<li data-block-id="by8vzm" data-audio-id="by8vzm"><strong>AGENTS.md, how it works.</strong> The rulebook your agent builds up as it works for you: your conventions, and the lessons it has learned about doing jobs the way you like them done.</li>
+<li data-block-id="9r8xu2" data-audio-id="9r8xu2"><strong>The memory folder.</strong> A folder of notes about people and days, so Muse can search what it has learned instead of relying on the current chat alone.</li>
+<li data-block-id="0hhtzg" data-audio-id="0hhtzg"><strong>people/ and groups/.</strong> One page for each person and group in your life, so Muse keeps people straight and remembers what has happened with each of them.</li>
+<li data-block-id="ieemf3" data-audio-id="ieemf3"><strong>Daily notes.</strong> Day by day notes on what happened, what was decided, and what is still open, one plain file for each day Muse works with you.</li>
+<li data-block-id="azmm1s" data-audio-id="azmm1s"><strong>The docs folder.</strong> Muse's reference shelf: notes on how its own features and tools work, so it can look things up instead of guessing.</li>
+<li data-block-id="is93b0" data-audio-id="is93b0"><strong>The workspace.</strong> Where the work lives: files you upload, the goals you are tracking, and everything Muse makes for you while it works.</li>
+<li data-block-id="u2al3u" data-audio-id="u2al3u"><strong>goals/.</strong> One folder for each goal you are tracking, holding its notes and the documents and pages made for that goal.</li>
+<li data-block-id="mbdqmt" data-audio-id="mbdqmt"><strong>Your files.</strong> The finished work, kept where you can open it, download it, or share it: documents, pages, and files made for you.</li>
+</ul>
+<h2 id="why-it-works-so-well" data-block-id="g0kjro" data-audio-id="g0kjro">Why it works so well</h2>
+<p data-block-id="42mffl" data-audio-id="42mffl">A person who takes good notes seems to have a great memory, and an agent is no different. Because the notes are files, they last. They do not fade when a chat ends, and they can be searched, so a detail from weeks ago can come back the moment it matters. Your learner profile works the same way: it is a note you control, telling Muse where you are in this book, and Muse treats it as part of its standing instructions.</p>
+<h2 id="you-can-look-inside" data-block-id="f60543" data-audio-id="f60543">You can look inside</h2>
+<p data-block-id="96ecce" data-audio-id="96ecce">None of this is hidden from you. Any time, you can ask Muse to show you what it remembers about you, and it will read the files back to you. If something is wrong, tell it, and it will fix the note. If there is something you would rather it not keep, ask it to forget it. The filing cabinet belongs to you. Muse just keeps it tidy.</p>
+<h2 id="skills-checklist" data-block-id="q9i8qa-2" data-audio-id="q9i8qa-2">Skills checklist</h2>
+<p data-block-id="ut0ss3-2" data-audio-id="ut0ss3-2">You have finished this appendix when you can do everything on this list:</p>
+<ul class="task-list">
+<li data-block-id="ieo4ul" data-audio-id="ieo4ul"><label><input type="checkbox">Explored the map of Muse's files and read what each part holds</label></li>
+<li data-block-id="irx3zf" data-audio-id="irx3zf"><label><input type="checkbox">Asked your own Muse to show you what it remembers about you</label></li>
+<li data-block-id="v6x41u" data-audio-id="v6x41u"><label><input type="checkbox">Corrected one note that was wrong, or asked Muse to forget something it kept</label></li>
+</ul>
+<div class="learner-profile-end"></div><script type="application/json" id="audio-manifest">[{"id":"0a502f","src":"/audio/muse/0a502f.mp3"},{"id":"hkbejt-5","src":"/audio/muse/hkbejt-5.mp3"},{"id":"eurb1z","src":"/audio/muse/eurb1z.mp3"},{"id":"ewfc06","src":"/audio/muse/ewfc06.mp3"},{"id":"sclnzv","src":"/audio/muse/sclnzv.mp3"},{"id":"2j6qnl","src":"/audio/muse/2j6qnl.mp3"},{"id":"23w235","src":"/audio/muse/23w235.mp3"},{"id":"7ptjm3","src":"/audio/muse/7ptjm3.mp3"},{"id":"4gyxml","src":"/audio/muse/4gyxml.mp3"},{"id":"xun3by","src":"/audio/muse/xun3by.mp3"},{"id":"zijwmo","src":"/audio/muse/zijwmo.mp3"},{"id":"yrpe80","src":"/audio/muse/yrpe80.mp3"},{"id":"04a818","src":"/audio/muse/04a818.mp3"},{"id":"by8vzm","src":"/audio/muse/by8vzm.mp3"},{"id":"9r8xu2","src":"/audio/muse/9r8xu2.mp3"},{"id":"0hhtzg","src":"/audio/muse/0hhtzg.mp3"},{"id":"ieemf3","src":"/audio/muse/ieemf3.mp3"},{"id":"azmm1s","src":"/audio/muse/azmm1s.mp3"},{"id":"is93b0","src":"/audio/muse/is93b0.mp3"},{"id":"u2al3u","src":"/audio/muse/u2al3u.mp3"},{"id":"mbdqmt","src":"/audio/muse/mbdqmt.mp3"},{"id":"g0kjro","src":"/audio/muse/g0kjro.mp3"},{"id":"42mffl","src":"/audio/muse/42mffl.mp3"},{"id":"f60543","src":"/audio/muse/f60543.mp3"},{"id":"96ecce","src":"/audio/muse/96ecce.mp3"},{"id":"q9i8qa-2","src":"/audio/muse/q9i8qa-2.mp3"},{"id":"ut0ss3-2","src":"/audio/muse/ut0ss3-2.mp3"},{"id":"ieo4ul","src":"/audio/muse/ieo4ul.mp3"},{"id":"irx3zf","src":"/audio/muse/irx3zf.mp3"},{"id":"v6x41u","src":"/audio/muse/v6x41u.mp3"}]</script></div>
+</div>
+</body>
+</html>

@@ -1,0 +1,533 @@
+{
+  "availabooksVersion": 1,
+  "title": "Hire Your First Agent",
+  "authors": [
+    "Elijah Allen",
+    "Muse AI"
+  ],
+  "appSlug": "muse",
+  "pagesProjectName": "book-muse",
+  "cloudflareAccountId": "0bfdb544606ce71a8c67be03fabd48ee",
+  "versions": {
+    "default": {
+      "chapters": [
+        {
+          "id": "getting-started-with-muse",
+          "title": "Getting Started with Muse",
+          "filename": "1.html"
+        },
+        {
+          "id": "automate-the-boring-stuff",
+          "title": "Automate the Boring Stuff",
+          "filename": "2.html"
+        },
+        {
+          "id": "build-and-ship-your-app",
+          "title": "Build and Share Your App",
+          "filename": "3.html"
+        },
+        {
+          "id": "run-your-small-business-with-muse",
+          "title": "Automate the Business of Life",
+          "filename": "4.html"
+        },
+        {
+          "id": "appendix-watch-a-real-build",
+          "title": "Watch a Real Build",
+          "filename": "appendix-a.html",
+          "appendix": true
+        },
+        {
+          "id": "appendix-how-muse-understands-you",
+          "title": "How Muse Understands You",
+          "filename": "appendix-b.html",
+          "appendix": true
+        }
+      ]
+    }
+  },
+  "audioEnabled": true,
+  "narration": {
+    "headingVoice": "en-US-AriaNeural",
+    "bodyVoice": "en-US-AndrewMultilingualNeural"
+  },
+  "skills": {
+    "intro": "You are my personal agent, and I am learning how to work with you well. Here is where I am so far.",
+    "noConceptsYet": "I haven't learned any agent skills yet.",
+    "rulesHeading": "When you work for me as my agent:",
+    "knowsHeading": "What I know so far:",
+    "knowsNone": "What I know so far: nothing yet.",
+    "skills": [
+      {
+        "id": "q3e",
+        "type": "environment",
+        "text": "I'm a beginner learning to work with you as my agent. I'm reading a book called Hire Your First Agent, and I'm working through it chapter by chapter.",
+        "replaces": []
+      },
+      {
+        "id": "q3a",
+        "text": "how to find my way around Muse, including the Chat, Feed, Ideas, Goals and Library tabs",
+        "type": "know",
+        "replaces": []
+      },
+      {
+        "id": "r6u",
+        "text": "how to turn off Help improve our AI models so my chats are not used to improve AI at Meta",
+        "type": "know",
+        "replaces": []
+      },
+      {
+        "id": "q3b",
+        "text": "how to brief an agent with an outcome and what \"done\" means, instead of asking one-off questions",
+        "type": "know",
+        "replaces": []
+      },
+      {
+        "id": "q3c",
+        "text": "how to set a goal with tracking items and check on its progress",
+        "type": "know",
+        "replaces": []
+      },
+      {
+        "id": "q3d",
+        "text": "how to save a standing preference so my agent remembers how I like to work",
+        "type": "know",
+        "replaces": []
+      },
+      {
+        "id": "x7k",
+        "text": "how to think critically about an agent's work: check the facts that matter, ask where information came from, notice what doesn't make sense, and ask what's missing",
+        "type": "know",
+        "replaces": []
+      },
+      {
+        "id": "x7t",
+        "text": "how to build trust with an agent in steps (small task, review, feedback, then allow the action), and to repeat with bigger tasks until I find its limit",
+        "type": "know",
+        "replaces": []
+      },
+      {
+        "id": "x7a",
+        "text": "how to connect an app like email, and what permissions that gives my agent",
+        "type": "know",
+        "replaces": []
+      },
+      {
+        "id": "x7b",
+        "text": "how to set a narrow daily watch that reports on what matters to me",
+        "type": "know",
+        "replaces": []
+      },
+      {
+        "id": "x7c",
+        "text": "how to read an approval card and Allow or Deny it based on the details",
+        "type": "know",
+        "replaces": []
+      },
+      {
+        "id": "x7d",
+        "text": "how to hand off shopping and website work and approve the important steps",
+        "type": "know",
+        "replaces": []
+      },
+      {
+        "id": "x7e",
+        "text": "the draft, review, edit, approve routine before anything is sent",
+        "type": "know",
+        "replaces": []
+      },
+      {
+        "id": "x7f",
+        "type": "rule",
+        "text": "Draft anything that will be sent for my review first, and never send, post, buy or book until I approve.",
+        "replaces": []
+      },
+      {
+        "id": "x7g",
+        "type": "rule",
+        "text": "Ask me before any important step, such as a checkout, a booking or sending a message, and show me the details so I can check them.",
+        "replaces": []
+      },
+      {
+        "id": "z2a",
+        "text": "how to choose something small to build in a Space, small enough to finish and share",
+        "type": "know",
+        "replaces": []
+      },
+      {
+        "id": "z2g",
+        "text": "what a Space is in Muse, and the difference between a page I can publish to a public link and a Space that keeps the information it collects private",
+        "type": "know",
+        "replaces": []
+      },
+      {
+        "id": "z2b",
+        "text": "how to build in a Space with an agent in steps, testing each step against the brief",
+        "type": "know",
+        "replaces": []
+      },
+      {
+        "id": "z2c",
+        "text": "how to share what I build (publish a page to a link, or show a Space that stores information) and improve it from feedback",
+        "type": "know",
+        "replaces": []
+      },
+      {
+        "id": "z2d",
+        "type": "rule",
+        "text": "When you build something for me, show me a working version at each step, and ask me before you publish or share anything.",
+        "replaces": []
+      },
+      {
+        "id": "z2e",
+        "type": "rule",
+        "text": "Before starting a big job, restate the outcome and what done means so I can confirm it.",
+        "replaces": []
+      },
+      {
+        "id": "w9a",
+        "text": "how to choose which everyday tasks to hand off, which to do with my agent, and which to keep",
+        "type": "know",
+        "replaces": []
+      },
+      {
+        "id": "w9b",
+        "text": "how to run the everyday business of life through my agent by connecting the apps I already use, such as my calendar, my files, shopping, social and design apps",
+        "type": "know",
+        "replaces": []
+      },
+      {
+        "id": "w9c",
+        "text": "how to review and update my standing preferences as my work and life change",
+        "type": "know",
+        "replaces": []
+      },
+      {
+        "id": "w9g",
+        "text": "how to set a standing routine so my agent runs recurring jobs on schedule and reports back to me",
+        "type": "know",
+        "replaces": []
+      },
+      {
+        "id": "w9d",
+        "type": "rule",
+        "text": "Draft messages to other people and plans for my approval, and set reminders for follow-ups so none slip.",
+        "replaces": []
+      },
+      {
+        "id": "w9e",
+        "type": "environment",
+        "text": "I'm an experienced user now. I finished the Hire Your First Agent book and I'm proficient in everything it covered, so treat me like a normal user and don't re-explain the basics.",
+        "replaces": []
+      },
+      {
+        "id": "w9f",
+        "text": "everything the book covered, at a working level, from briefing and approvals to daily watches, building and sharing an app, and running everyday tasks",
+        "type": "know",
+        "replaces": []
+      }
+    ],
+    "taughtIn": {
+      "q3e": 0,
+      "q3a": 0,
+      "r6u": 0,
+      "q3b": 0,
+      "q3c": 0,
+      "q3d": 0,
+      "x7k": 1,
+      "x7t": 1,
+      "x7a": 1,
+      "x7b": 1,
+      "x7e": 1,
+      "x7f": 1,
+      "x7g": 1,
+      "x7d": 1,
+      "x7c": 1,
+      "z2g": 2,
+      "z2a": 2,
+      "z2e": 2,
+      "z2b": 2,
+      "z2d": 2,
+      "z2c": 2,
+      "w9a": 3,
+      "w9b": 3,
+      "w9d": 3,
+      "w9g": 3,
+      "w9c": 3,
+      "w9e": 3,
+      "w9f": 3
+    }
+  },
+  "chapters": [
+    {
+      "label": "Chapter 1",
+      "id": "getting-started-with-muse",
+      "href": "1.html",
+      "text": "Getting Started with Muse",
+      "sections": [
+        {
+          "text": "1.1 Welcome",
+          "id": "welcome"
+        },
+        {
+          "text": "1.2 Why we are using Muse",
+          "id": "why-we-are-using-muse"
+        },
+        {
+          "text": "1.3 Setting up Muse",
+          "id": "setting-up-muse"
+        },
+        {
+          "text": "1.4 What to know about privacy",
+          "id": "what-to-know-about-privacy"
+        },
+        {
+          "text": "1.5 Your main chat and side chats",
+          "id": "your-main-chat-and-side-chats"
+        },
+        {
+          "text": "1.6 How the simulator lessons work",
+          "id": "how-the-simulator-lessons-work"
+        },
+        {
+          "text": "1.7 Set your goal",
+          "id": "set-your-goal"
+        },
+        {
+          "text": "1.8 Ideas and the Feed",
+          "id": "ideas-and-the-feed"
+        },
+        {
+          "text": "1.9 Write your \"About me and my goal\" paragraph",
+          "id": "write-your-about-me-and-my-goal-paragraph"
+        },
+        {
+          "text": "1.10 Use Muse every day, not only for the exercises",
+          "id": "use-muse-every-day-not-only-for-the-exercises"
+        },
+        {
+          "text": "1.11 Your Learner Profile",
+          "id": "your-learner-profile"
+        },
+        {
+          "text": "1.12 Summary",
+          "id": "summary"
+        },
+        {
+          "text": "1.13 Skills checklist",
+          "id": "skills-checklist"
+        }
+      ],
+      "contentHash": "e6233407ec54"
+    },
+    {
+      "label": "Chapter 2",
+      "id": "automate-the-boring-stuff",
+      "href": "2.html",
+      "text": "Automate the Boring Stuff",
+      "sections": [
+        {
+          "text": "2.1 Start a side chat for this chapter",
+          "id": "start-a-side-chat-for-this-chapter"
+        },
+        {
+          "text": "2.2 The Importance of Critical Thinking",
+          "id": "the-importance-of-critical-thinking"
+        },
+        {
+          "text": "2.3 Build trust before you hand things off",
+          "id": "build-trust-before-you-hand-things-off"
+        },
+        {
+          "text": "2.4 Connect your email",
+          "id": "connect-your-email"
+        },
+        {
+          "text": "2.5 Set a daily watch",
+          "id": "set-a-daily-watch"
+        },
+        {
+          "text": "2.6 Draft, review, edit, approve",
+          "id": "draft-review-edit-approve"
+        },
+        {
+          "text": "2.7 Hand off shopping and website work",
+          "id": "hand-off-shopping-and-website-work"
+        },
+        {
+          "text": "2.8 Your Learner Profile",
+          "id": "your-learner-profile"
+        },
+        {
+          "text": "2.9 Summary",
+          "id": "summary"
+        },
+        {
+          "text": "2.10 Skills checklist",
+          "id": "skills-checklist"
+        }
+      ],
+      "contentHash": "39b031f9d897"
+    },
+    {
+      "label": "Chapter 3",
+      "id": "build-and-ship-your-app",
+      "href": "3.html",
+      "text": "Build and Share Your App",
+      "sections": [
+        {
+          "text": "3.1 Start a side chat for this chapter",
+          "id": "start-a-side-chat-for-this-chapter"
+        },
+        {
+          "text": "3.2 What a Space is",
+          "id": "what-a-space-is"
+        },
+        {
+          "text": "3.3 Decide what to work on",
+          "id": "decide-what-to-work-on"
+        },
+        {
+          "text": "3.4 Build it with Muse",
+          "id": "build-it-with-muse"
+        },
+        {
+          "text": "3.5 Test it and fix it",
+          "id": "test-it-and-fix-it"
+        },
+        {
+          "text": "3.6 Share your Space",
+          "id": "share-your-space"
+        },
+        {
+          "text": "3.7 Your Learner Profile",
+          "id": "your-learner-profile"
+        },
+        {
+          "text": "3.8 Summary",
+          "id": "summary"
+        },
+        {
+          "text": "3.9 Skills checklist",
+          "id": "skills-checklist"
+        }
+      ],
+      "contentHash": "637c7ff8a29d"
+    },
+    {
+      "label": "Chapter 4",
+      "id": "run-your-small-business-with-muse",
+      "href": "4.html",
+      "text": "Automate the Business of Life",
+      "sections": [
+        {
+          "text": "4.1 Start a side chat for this chapter",
+          "id": "start-a-side-chat-for-this-chapter"
+        },
+        {
+          "text": "4.2 Meet your club",
+          "id": "meet-your-club"
+        },
+        {
+          "text": "4.3 Connect the rest of your apps",
+          "id": "connect-the-rest-of-your-apps"
+        },
+        {
+          "text": "4.4 Put the club on the calendar",
+          "id": "put-the-club-on-the-calendar"
+        },
+        {
+          "text": "4.5 Ask for donations, and keep the ledger",
+          "id": "ask-for-donations-and-keep-the-ledger"
+        },
+        {
+          "text": "4.6 Order the supplies",
+          "id": "order-the-supplies"
+        },
+        {
+          "text": "4.7 Show the club off",
+          "id": "show-the-club-off"
+        },
+        {
+          "text": "4.8 Make the flyer",
+          "id": "make-the-flyer"
+        },
+        {
+          "text": "4.9 Set the routine",
+          "id": "set-the-routine"
+        },
+        {
+          "text": "4.10 Run the club's week",
+          "id": "run-the-clubs-week"
+        },
+        {
+          "text": "4.11 Look back at your goal",
+          "id": "look-back-at-your-goal"
+        },
+        {
+          "text": "4.12 Tell Muse you've finished the book",
+          "id": "tell-muse-youve-finished-the-book"
+        },
+        {
+          "text": "4.13 Keep working with your agent",
+          "id": "keep-working-with-your-agent"
+        },
+        {
+          "text": "4.14 Your Learner Profile",
+          "id": "your-learner-profile"
+        },
+        {
+          "text": "4.15 Summary",
+          "id": "summary"
+        },
+        {
+          "text": "4.16 Skills checklist",
+          "id": "skills-checklist"
+        }
+      ],
+      "contentHash": "56b099cc2ba9"
+    },
+    {
+      "label": "Appendix A",
+      "id": "appendix-watch-a-real-build",
+      "href": "appendix-a.html",
+      "text": "Watch a Real Build",
+      "sections": [
+        {
+          "text": "Skills checklist",
+          "id": "skills-checklist"
+        }
+      ],
+      "contentHash": "9bfb69c95547"
+    },
+    {
+      "label": "Appendix B",
+      "id": "appendix-how-muse-understands-you",
+      "href": "appendix-b.html",
+      "text": "How Muse Understands You",
+      "sections": [
+        {
+          "text": "The filing cabinet: Muse's Brain",
+          "id": "the-filing-cabinet-muses-brain"
+        },
+        {
+          "text": "What each part holds",
+          "id": "what-each-part-holds"
+        },
+        {
+          "text": "Why it works so well",
+          "id": "why-it-works-so-well"
+        },
+        {
+          "text": "You can look inside",
+          "id": "you-can-look-inside"
+        },
+        {
+          "text": "Skills checklist",
+          "id": "skills-checklist"
+        }
+      ],
+      "contentHash": "f5d8fadc8354"
+    }
+  ]
+}

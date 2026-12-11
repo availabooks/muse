@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Hire Your First Agent</title>
+<!-- external libraries -->
+<script src="https://unpkg.com/turndown/dist/turndown.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/vanjs-org/van/public/van-1.6.1.nomodule.min.js" type="text/javascript"></script>
+<!-- font links -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet"/>
+<!-- button icon -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link rel="stylesheet" href="https://availabooks.org/dev/css.css"/>
+<script src="https://availabooks.org/dev/reader-store.js" defer></script>
+<script src="https://availabooks.org/dev/synced-storage.js" defer></script>
+<script src="https://availabooks.org/dev/notes-store.js" defer></script>
+<script src="https://availabooks.org/dev/save-status.js" defer></script>
+<script src="https://availabooks.org/dev/page-volume.js" defer></script>
+<script src="https://availabooks.org/dev/system.js" defer></script>
+<script src="https://availabooks.org/dev/muse-simulator.js" defer></script>
+<script src="https://availabooks.org/dev/audio-player.js" defer></script>
+<script src="https://availabooks.org/dev/tutor.js" defer></script>
+<script src="https://availabooks.org/dev/feedback.js" defer></script>
+<script src="https://availabooks.org/dev/learner-profile.js" defer></script>
+<script src="https://availabooks.org/dev/annotations-anchor.js" defer></script>
+<script src="https://availabooks.org/dev/annotations.js" defer></script>
+<script type="text/javascript">
+	// `|| location.origin` matters even though https://availabooks.org is
+	// usually "" (root-relative, see the <head> comment above): several
+	// frozen tools/system-files modules (assessment.js, sql.js) branch on
+	// `window.SYSTEM_FILES_BASE` being *truthy* to decide "are we
+	// Cloudflare-hosted at all" before building their own lazy-load URLs —
+	// an empty string would read as false and misroute them into decommissioned
+	// Blogger-JSONP code. This keeps the static tags above root-relative
+	// (fast, no extra hop) while still giving those modules a real,
+	// always-truthy origin to build their own dev-relative
+	// URLs from.
+	const SYSTEM_FILES_BASE = "https://availabooks.org" || location.origin
+	const SYSTEM_VERSION = "dev"
+	// Mirrored onto window so other system modules (sql.js, assessment.js,
+	// etc.) can still build SYSTEM_FILES_BASE/SYSTEM_VERSION-relative URLs
+	// for scripts they only decide to lazily load once the page is already
+	// running (e.g. sql-grader.js).
+	window.SYSTEM_FILES_BASE = SYSTEM_FILES_BASE
+	window.SYSTEM_VERSION = SYSTEM_VERSION
+
+    function loadCrossOrigin(src){
+        const script = document.createElement("script");
+        script.src = src
+        document.head.appendChild(script);
+    }
+
+    // Still needed: other frozen system modules (sql.js, websql.js,
+    // assessment.js) make their own independent Blogger JSONP calls with
+    // &callback=loadCode — this isn't dead code just because our own
+    // system.js/css.css loading stopped using it.
+    function loadCode(x){
+      injectJs(x.feed.entry[0].content.$t)
+    }
+
+    function injectJs(code){
+      const s = document.createElement(`script`)
+      s.replaceChildren(code)
+      document.head.appendChild(s)
+    }
+
+    function loadBook() {
+      // Unlike Blogger, this page's own origin serves book.json as a plain
+      // static JSON asset (see staticSite.js's buildBookJson) — no feed
+      // shape to unwrap, just fetch and hand it to initialize(). Relative
+      // (not root-relative) so it still resolves correctly when served
+      // under a path prefix (e.g. availabooks.org/js/).
+      fetch('book.json')
+        .then((response) => response.json())
+        .then((bookInfo) => initialize(bookInfo));
+    }
+  </script>
+<meta name="availabooks-clip-base" content="audio/">
+</head>
+<body>
+<div id="msg-galley"></div>
+<div class="index-boxnbt">
+<header class="entry-header" style="display:flex;align-items:center;justify-content:space-between;">
+<button type="button" class="material-symbols-outlined menu-button open-menu-button" onclick="showMenu()" aria-label="Contents and tools" aria-controls="menu" aria-expanded="false">menu</button>
+<h1 class="post-title entry-title" itemprop="headline"><span id='title'>Build and Share Your App</span></h1>
+<button type="button" class="material-symbols-outlined menu-button login-button" onclick="handleLogin()" title="Log in" aria-label="Log in" aria-expanded="false">person</button>
+</header>
+<div id="menu" role="dialog" aria-label="Contents and tools" hidden></div>
+<div class="post-body entry-content" data-pagefind-body><h1 data-pagefind-meta="title" data-block-id="334vda" data-audio-id="334vda">Chapter 3: Build and Share Your App</h1><div class="learning" data-block-id="52qh34" data-audio-id="52qh34">
+<p>Learning Objectives</p>
+<div class="objectives">
+<ol type="1">
+<li>Explain what a Space is in Muse, and how building in one works.</li>
+<li>Choose something small to build, inside what a Space can do.</li>
+<li>Write a brief for a build: the outcome, the audience, and what done means.</li>
+<li>Build step by step with Muse, steering with specific feedback, one fix at a time.</li>
+<li>Test what you built against the brief and direct the fixes.</li>
+<li>Share your Space: publish a page to a working link, or show a Space that keeps its information private.</li>
+<li>Keep control of a build: see a working version at each step, and approve before anything is published or shared.</li>
+</ol>
+</div>
+</div><div class="learner-profile-start"></div>
+<p data-block-id="hkbejt-2" data-audio-id="hkbejt-2"><a href="#skills-checklist">Jump down to the skills checklist</a></p>
+<p data-block-id="ot3fwa" data-audio-id="ot3fwa">Building software used to mean learning to code first. In Muse, it does not. Muse builds in a place called a Space, and it builds the way Muse works best: you describe what you want in plain words, Muse builds it, you look at it and say what to fix, and the two of you go around that loop until it matches what you pictured.</p>
+<p data-block-id="meyisr" data-audio-id="meyisr">You never write code, and you never touch code. Your job is to decide what to build and to judge whether it works. Muse's job is the building. That does not make it effortless: a vague idea gets you a vague result. The skill in this chapter is the same one from the rest of the book, applied to building: say clearly what you want and what done means, then check what comes back.</p>
+<div class="note" data-block-id="5yh919" data-audio-id="5yh919">
+<blockquote>
+<p><strong>This chapter keeps it simple, on purpose.</strong> Its aim is to get your feet wet: build a simple Space, from start to finish, and learn the building cycle by going through it once. You can build far more complex software with an agent, and you may reach a point where what you are asking for has grown too big or too tangled for Muse to maintain well. When that day comes, branch out to a tool that specializes in software engineering, such as Claude Code. The skills you learn here, a clear brief and careful checking, carry straight over.</p>
+</blockquote>
+</div>
+<h2 data-number="3.1" id="start-a-side-chat-for-this-chapter" data-block-id="21g1y7" data-audio-id="21g1y7"><span class="header-section-number">3.1</span> Start a side chat for this chapter</h2>
+<p data-block-id="7uy47n" data-audio-id="7uy47n">Open Muse and create a new side chat named "Chapter 3: Build and Share Your App". Do the examples and exercises in this chapter there, so they stay in one place and apart from your main chat. Your whole build, from brief to feedback, lives in this chat, so you can scroll back through every version.</p>
+<p data-block-id="5y3k6t" data-audio-id="5y3k6t">One distinction matters all through this chapter. The chat is where you talk. What you build lives somewhere else: Muse makes it as a Space. The side chat is where you give instructions, and the Space is the thing you are building.</p>
+<h2 data-number="3.2" id="what-a-space-is" data-block-id="5fqdmb" data-audio-id="5fqdmb"><span class="header-section-number">3.2</span> What a Space is</h2>
+
+<p data-block-id="rh2vz4" data-audio-id="rh2vz4">A Space is something Muse builds for you and keeps for you in Muse. You describe what you want in plain words, Muse builds it, and the finished Space lives in your Library, where you can open it any time. It can also sit in your sidebar, ready to open the way an app sits on your phone's home screen. Spaces come in two kinds:</p>
+<ol type="1">
+<li data-block-id="am4bu5" data-audio-id="am4bu5"><strong>A page.</strong> It shows content: text, pictures, a schedule, a sign-up sheet people can read. Pages are for looking at.</li>
+<li data-skills="z2g" data-block-id="9ugv44" data-audio-id="9ugv44"><strong>A Space that stores information.</strong> It does something and remembers things: it can hold a list, save entries, track sign-ups or keep scores. What it collects is stored inside that Space, in your own Muse, not scattered on the public internet.</li>
+</ol>
+
+<div class="term" data-block-id="9huc4j" data-audio-id="9huc4j">
+<blockquote>
+<p><strong>Space</strong>: Something Muse builds and keeps for you in your Library. A page shows content. A Space that stores information also collects and remembers things.</p>
+</blockquote>
+</div>
+<p data-block-id="14dubj" data-audio-id="14dubj">Here is how a Space comes into being, in three steps. Hover over each step, or tap it, and the panel under the picture tells you more about it.</p>
+<svg id="space-flow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 292" role="img" aria-label="How a Space is created, in three steps: you send a prompt to Muse, Muse generates the code, and your Space is created in your Library. Hover or tap a step to read more about it." style="width:100%;height:auto;display:block;" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" data-block-id="0954wk" data-audio-id="0954wk">
+<style>
+@media (prefers-reduced-motion: reduce) {
+  #space-flow animateMotion { display: none; }
+}
+#space-flow .card { transition: filter 0.25s ease; }
+#space-flow .step { cursor: pointer; outline: none; }
+#space-flow .step:hover .card, #space-flow .step:focus .card { filter: brightness(1.06) drop-shadow(0 0 6px rgba(3, 105, 161, 0.45)); }
+#space-flow .name { font-size: 15px; font-weight: 700; fill: #0f172a; }
+#space-flow .sub { font-size: 11.5px; fill: #334155; }
+#space-flow .node-num { font-size: 13px; font-weight: 700; fill: #0369a1; }
+#space-flow .node-num-green { fill: #15803d; }
+#space-flow .panel { fill: #f0f9ff; stroke: #0369a1; stroke-width: 1.5; }
+#space-flow .pname { font-size: 16px; font-weight: 700; fill: #0f172a; }
+#space-flow .ptext { font-size: 13px; fill: #334155; }
+#space-flow .desc { opacity: 0; }
+#space-flow .step:hover .desc, #space-flow .step:focus .desc { opacity: 1; }
+</style>
+<!-- timeline -->
+<line x1="70" y1="30" x2="710" y2="30" stroke="#7dd3fc" stroke-width="3" stroke-linecap="round"></line> <circle r="6" fill="#0369a1" stroke="#ffffff" stroke-width="2"> <animateMotion dur="7s" repeatCount="indefinite" path="M 70 30 H 710"></animateMotion> </circle> <!-- arrows between the cards --> <line x1="238" y1="106" x2="280" y2="106" stroke="#0369a1" stroke-width="3" stroke-linecap="round"></line> <polygon points="282,106 269,99 269,113" fill="#0369a1"></polygon> <line x1="498" y1="106" x2="540" y2="106" stroke="#0369a1" stroke-width="3" stroke-linecap="round"></line> <polygon points="542,106 529,99 529,113" fill="#0369a1"></polygon> <!-- default panel --> <g> <rect class="panel" x="14" y="176" width="752" height="92" rx="8"></rect> <text class="pname" x="34" y="208">How a Space is created</text> <text class="ptext" x="34" y="232">Hover over a step, or tap it, and this panel tells you what happens at that step.</text> <text class="ptext" x="34" y="252">Three steps, and only the first one is yours to do.</text> </g> <!-- step 1: prompt sent to Muse --> <g class="step" tabindex="0">
+<title>
+Prompt sent to Muse: You describe what you want in a chat, in plain words: who it is for, what it should do, and what done means. No code and no special commands.
+</title>
+<circle cx="130" cy="30" r="13" fill="#ffffff" stroke="#0369a1" stroke-width="2.5"></circle> <text class="node-num" x="130" y="35" text-anchor="middle">1</text> <rect class="card" x="28" y="58" width="204" height="96" rx="12" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"></rect> <rect x="112" y="68" width="36" height="26" rx="7" fill="#ffffff" stroke="#0369a1" stroke-width="2"></rect> <path d="M 122 94 l -3 8 l 10 -8" fill="#ffffff" stroke="#0369a1" stroke-width="2" stroke-linejoin="round"></path> <line x1="119" y1="78" x2="141" y2="78" stroke="#0369a1" stroke-width="2" stroke-linecap="round"></line> <line x1="119" y1="86" x2="134" y2="86" stroke="#0369a1" stroke-width="2" stroke-linecap="round"></line> <text class="name" x="130" y="124" text-anchor="middle">Prompt sent to Muse</text> <text class="sub" x="130" y="144" text-anchor="middle">You describe it in plain words</text> <g class="desc"> <rect class="panel" x="14" y="176" width="752" height="92" rx="8"></rect> <text class="pname" x="34" y="208">1. Prompt sent to Muse</text> <text class="ptext" x="34" y="232">You describe what you want in a chat, in plain words: who it is for,</text> <text class="ptext" x="34" y="252">what it should do, and what done means. No code and no special commands.</text> </g> </g> <!-- step 2: code generated --> <g class="step" tabindex="0">
+<title>
+Code generated: Muse turns your words into code and builds from it, behind the scenes. You never write, see, or touch the code, and you do not need to.
+</title>
+<circle cx="390" cy="30" r="13" fill="#ffffff" stroke="#0369a1" stroke-width="2.5"></circle> <text class="node-num" x="390" y="35" text-anchor="middle">2</text> <rect class="card" x="288" y="58" width="204" height="96" rx="12" fill="#dbeafe" stroke="#0369a1" stroke-width="2"></rect> <path d="M 378 72 L 365 82 L 378 92" fill="none" stroke="#0369a1" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path> <path d="M 402 72 L 415 82 L 402 92" fill="none" stroke="#0369a1" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path> <line x1="396" y1="70" x2="384" y2="94" stroke="#0369a1" stroke-width="2.5" stroke-linecap="round"></line> <text class="name" x="390" y="124" text-anchor="middle">Code generated</text> <text class="sub" x="390" y="144" text-anchor="middle">Muse does the coding for you</text> <g class="desc"> <rect class="panel" x="14" y="176" width="752" height="92" rx="8"></rect> <text class="pname" x="34" y="208">2. Code generated</text> <text class="ptext" x="34" y="232">Muse turns your words into code and builds from it, behind the scenes.</text> <text class="ptext" x="34" y="252">You never write, see, or touch the code, and you do not need to.</text> </g> </g> <!-- step 3: space created --> <g class="step" tabindex="0">
+<title>
+Space created: The finished Space appears in your Library, ready to open and use. Ask for a change in the chat, and Muse updates this same Space.
+</title>
+<circle cx="650" cy="30" r="13" fill="#ffffff" stroke="#15803d" stroke-width="2.5"></circle> <text class="node-num node-num-green" x="650" y="35" text-anchor="middle">3</text> <rect class="card" x="548" y="58" width="204" height="96" rx="12" fill="#dcfce7" stroke="#15803d" stroke-width="2"></rect> <rect x="622" y="66" width="56" height="36" rx="6" fill="#ffffff" stroke="#15803d" stroke-width="2"></rect> <line x1="622" y1="78" x2="678" y2="78" stroke="#15803d" stroke-width="2"></line> <circle cx="630" cy="72" r="2" fill="#15803d"></circle> <circle cx="638" cy="72" r="2" fill="#15803d"></circle> <text class="name" x="650" y="124" text-anchor="middle">Space created</text> <text class="sub" x="650" y="144" text-anchor="middle">Ready in your Library</text> <g class="desc"> <rect class="panel" x="14" y="176" width="752" height="92" rx="8"></rect> <text class="pname" x="34" y="208">3. Space created</text> <text class="ptext" x="34" y="232">The finished Space appears in your Library, ready to open and use.</text> <text class="ptext" x="34" y="252">Ask for a change in the chat, and Muse updates this same Space.</text> </g> </g>
+</svg>
+<p data-block-id="g4umh0" data-audio-id="g4umh0">Here is how working with one goes. You talk to Muse in a chat and describe a change in plain words. Muse updates the Space. You open the Space from your Library and try it, the way someone meeting it for the first time would. Chats scroll away; a Space stays put, ready to use.</p>
+<p data-block-id="44z2zu" data-audio-id="44z2zu">A Space is not a document either. A document is a file you download and keep. A Space is live: you open it, tap around in it, and use it. And you never edit it directly. Every change goes through the chat, in plain words, which is why specific requests work best.</p>
+<h2 data-number="3.3" id="decide-what-to-work-on" data-block-id="v0mssd" data-audio-id="v0mssd"><span class="header-section-number">3.3</span> Decide what to work on</h2>
+<p data-block-id="fgin5f" data-audio-id="fgin5f">Your first build should be small enough to finish and useful enough that someone else would use it.</p>
+
+<p data-skills="z2a" data-block-id="w7am3a" data-audio-id="w7am3a">Good first builds do one thing for one group of people. A page of volunteer dates for your club, a price calculator for your customers, a checklist for a recurring event, or a quiz for your group. If you can describe yours in one sentence, it is small enough. If you need three sentences and an "and also," split it and build the first part.</p>
+
+<p data-block-id="qwgduj" data-audio-id="qwgduj">Answer these before you start:</p>
+<ul>
+<li data-block-id="uc2pib" data-audio-id="uc2pib">Who will use it?</li>
+<li data-block-id="imovlw" data-audio-id="imovlw">What is the one thing it does?</li>
+<li data-block-id="yor3r0" data-audio-id="yor3r0">Is it a page, or does it need to collect or remember anything?</li>
+<li data-block-id="6g97va" data-audio-id="6g97va">How will people get to it? For a page, a link is enough. For a Space that stores information, plan to show it to people yourself.</li>
+<li data-block-id="e9rwsc" data-audio-id="e9rwsc">What does done look like?</li>
+</ul>
+<div class="tip" data-block-id="gs5yvp" data-audio-id="gs5yvp">
+<blockquote>
+<p>Pick something you can finish in an evening or two. A small Space that works and is shared beats a big one that is not.</p>
+</blockquote>
+</div>
+<p data-block-id="z172nx" data-audio-id="z172nx">Sometimes the hardest part is figuring out what to build at all. So for the rest of this chapter, we will build one example together: the Pantry Planner, a small Space that keeps a running list of what is in your pantry and what needs buying. Use it as a frame for your own idea. If you have something of your own in mind, build that instead, and follow the same steps. And if nothing comes to mind, that is fine too: build the Pantry Planner with your own Muse, exactly as shown, and you will learn the same skills.</p>
+<h2 data-number="3.4" id="build-it-with-muse" data-block-id="zb45uv" data-audio-id="zb45uv"><span class="header-section-number">3.4</span> Build it with Muse</h2>
+<p data-block-id="gt0l8f" data-audio-id="gt0l8f">Building in a Space runs in a cycle, and the cycle is the whole method:</p>
+<p><img src="images/build-cycle.svg"></p>
+<p data-block-id="97495d" data-audio-id="97495d">You write the brief. Muse builds. You test what came back against the brief. You say what to fix, in specific words, one fix at a time. Then around again. Each pass gets closer to what you pictured, and you stop when it matches what done means. The next two parts take the cycle one half at a time: first the brief, then the building.</p>
+<h3 data-number="3.4.1" id="write-the-brief" data-block-id="ailjmo" data-audio-id="ailjmo"><span class="header-section-number">3.4.1</span> Write the brief</h3>
+<p data-block-id="lzb0ch" data-audio-id="lzb0ch">Turn your answers into a brief, which is your instructions to your agent. A good brief for a build has three parts: the outcome, the audience, and what done means. Also say whether you want a page or a Space that stores information, and why. Muse builds your Space from this brief.</p>
+<blockquote data-block-id="0ocu4c" data-audio-id="0ocu4c">
+<p>Build me a Space called the Pantry Planner. It is a Space that stores information, because it has to remember my list between visits. I will use it on my phone, in the kitchen and at the store. Done means: I can add an item and how many I have, see at a glance what is running low, and check an item off when I buy it.</p>
+</blockquote>
+
+<p data-skills="z2e" data-block-id="xyu4o2" data-audio-id="xyu4o2">Before your agent starts a big job, have it say the brief back to you in its own words. If it got something wrong, you caught it before it built the wrong thing. You can make this a standing rule: before starting a big job, your agent restates the outcome and what done means so you can confirm it.</p>
+
+<h3 data-number="3.4.2" id="build-it-step-by-step" data-block-id="kn0xbs" data-audio-id="kn0xbs"><span class="header-section-number">3.4.2</span> Build it, step by step</h3>
+<p data-block-id="vpc6u0" data-audio-id="vpc6u0">Do not ask for the whole thing in one message and hope for the best. Build in steps.</p>
+
+<ol type="1">
+<li data-block-id="cgbcuu" data-audio-id="cgbcuu"><strong>Ask for a first version.</strong> Send your brief and let your agent build.</li>
+<li data-block-id="pmotfm" data-audio-id="pmotfm"><strong>Look at it.</strong> Open the Space. Does it match the brief?</li>
+<li data-block-id="wl8109" data-audio-id="wl8109"><strong>Correct one thing at a time.</strong> "Make the check-off boxes bigger" works better than "make it nicer."</li>
+<li data-skills="z2b" data-block-id="ptwiq8" data-audio-id="ptwiq8"><strong>Repeat</strong> until it matches what done means.</li>
+</ol>
+
+
+<p data-skills="z2d" data-block-id="cjkzhp" data-audio-id="cjkzhp">Keep control by asking your agent to show you a working version at each step and to ask before it publishes or shares anything. Save this as a standing preference so it applies to every build.</p>
+
+<p data-block-id="eyz0vd" data-audio-id="eyz0vd"><strong>Simulator: Keep It Small and Build It.</strong> Give the agent instructions for a small build, watch the build steps, and test the result.</p>
+<p data-block-id="8xzjm5-11" data-audio-id="8xzjm5-11"><strong>Follow along in your own Muse.</strong> Open the app and make the same taps on your phone as the lesson makes them on the practice phone, one step at a time.</p>
+<div id="simulator-pantry-planner-build" class="simulator" data-setup="pantry-planner-build" data-block-id="3k54rp" data-audio-id="3k54rp">
+<em>The interactive simulator appears here.</em>
+<script type="application/json" class="muse-setup">
+{
+  "id": "pantry-planner-build",
+  "title": "Keep It Small and Build It",
+  "checklist": [
+    "Send the brief for the Pantry Planner",
+    "Hear the brief said back and confirm it",
+    "Let Muse build the first version",
+    "Open the Pantry Planner and test it",
+    "Ask for one specific fix",
+    "See the fixed version in your Library"
+  ],
+  "intro": "This is a practice build. You will brief me on a small Space, the Pantry Planner, and I will build it while you watch. Nothing here is real, so feel free to tap around.",
+  "steps": [
+    {
+      "user": "Build me a Space called the Pantry Planner. It is a Space that stores information, because it has to remember my list between visits. I will use it on my phone, in the kitchen and at the store. Done means: I can add an item and how many I have, see at a glance what is running low, and check an item off when I buy it.",
+      "muse": [
+        "Here is the brief as I understand it, in my own words. You want a Space called the Pantry Planner that stores information, so your list is still there when you come back. You will use it on your phone, in the kitchen and at the store. It is done when you can add an item and how many you have, spot what is running low at a glance, and check an item off when you buy it. Did I get that right?"
+      ],
+      "check": 0
+    },
+    {
+      "user": "That is right. Build the first version.",
+      "muse": [
+        "Building it now. I will keep it to the one job in the brief: your list, your counts, and what is running low.",
+        {
+          "card": {
+            "type": "space",
+            "id": "pantry-planner",
+            "title": "Pantry Planner",
+            "body": "Your first version is ready. Open it and try it out."
+          }
+        }
+      ],
+      "apply": {
+        "addLibrary": {
+          "id": "pantry-planner",
+          "icon": "🧺",
+          "title": "Pantry Planner",
+          "kind": "stores",
+          "html": "<div style='font-family:system-ui;padding:14px;color:#0f172a'><h2 style='margin:0 0 4px;font-size:19px'>Pantry Planner</h2><p style='margin:0 0 6px;color:#475569;font-size:13px'>What is in the pantry, and what is running low.</p><div style='display:flex;justify-content:space-between;border-top:1px solid #e2e8f0;padding:8px 0'><span><span style='display:inline-block;width:14px;height:14px;border:2px solid #0369a1;border-radius:3px;margin-right:8px'></span>Eggs</span><span>12</span></div><div style='display:flex;justify-content:space-between;border-top:1px solid #e2e8f0;padding:8px 0'><span><span style='display:inline-block;width:14px;height:14px;border:2px solid #0369a1;border-radius:3px;margin-right:8px'></span>Milk</span><span>1, running low</span></div><div style='display:flex;justify-content:space-between;border-top:1px solid #e2e8f0;padding:8px 0'><span><span style='display:inline-block;width:14px;height:14px;border:2px solid #0369a1;border-radius:3px;margin-right:8px'></span>Bread</span><span>2</span></div><div style='display:flex;justify-content:space-between;border-top:1px solid #e2e8f0;border-bottom:1px solid #e2e8f0;padding:8px 0'><span><span style='display:inline-block;width:14px;height:14px;border:2px solid #0369a1;border-radius:3px;margin-right:8px'></span>Rice</span><span>4</span></div><p style='color:#b45309;font-size:13px;margin:10px 0 0'>Running low: Milk</p></div>"
+        }
+      },
+      "check": 1
+    },
+    {
+      "space": "pantry-planner",
+      "muse": [
+        "That is the first version. Try the three things done promised: picture adding an item, find what is running low, and imagine checking an item off at the store."
+      ],
+      "check": 2
+    },
+    {
+      "user": "It works, but the check-off boxes are too small to tap. Make the check-off boxes bigger.",
+      "muse": [
+        "Good catch, and nicely specific. Bigger check-off boxes, coming up. Nothing else changes, so you can tell exactly what this fix did."
+      ],
+      "apply": {
+        "updateSpace": {
+          "id": "pantry-planner",
+          "html": "<div style='font-family:system-ui;padding:14px;color:#0f172a'><h2 style='margin:0 0 4px;font-size:19px'>Pantry Planner</h2><p style='margin:0 0 6px;color:#475569;font-size:13px'>What is in the pantry, and what is running low.</p><div style='display:flex;justify-content:space-between;align-items:center;border-top:1px solid #e2e8f0;padding:10px 0'><span><span style='display:inline-block;width:30px;height:30px;border:3px solid #0369a1;border-radius:6px;margin-right:10px;vertical-align:-8px'></span>Eggs</span><span>12</span></div><div style='display:flex;justify-content:space-between;align-items:center;border-top:1px solid #e2e8f0;padding:10px 0'><span><span style='display:inline-block;width:30px;height:30px;border:3px solid #0369a1;border-radius:6px;margin-right:10px;vertical-align:-8px'></span>Milk</span><span>1, running low</span></div><div style='display:flex;justify-content:space-between;align-items:center;border-top:1px solid #e2e8f0;padding:10px 0'><span><span style='display:inline-block;width:30px;height:30px;border:3px solid #0369a1;border-radius:6px;margin-right:10px;vertical-align:-8px'></span>Bread</span><span>2</span></div><div style='display:flex;justify-content:space-between;align-items:center;border-top:1px solid #e2e8f0;border-bottom:1px solid #e2e8f0;padding:10px 0'><span><span style='display:inline-block;width:30px;height:30px;border:3px solid #0369a1;border-radius:6px;margin-right:10px;vertical-align:-8px'></span>Rice</span><span>4</span></div><p style='color:#b45309;font-size:13px;margin:10px 0 0'>Running low: Milk</p></div>"
+        }
+      },
+      "check": 3
+    },
+    {
+      "space": "pantry-planner",
+      "muse": [
+        "There it is, fixed. This is now version 2 of the same Space, updated in place. Your list and your counts are still there, because a Space that stores information keeps what it remembers between visits."
+      ],
+      "check": 4
+    },
+    {
+      "tab": "library",
+      "muse": [
+        "And here is where it lives: your Library, next to everything else Muse keeps for you. Open it any time, and ask in the chat whenever you want a change."
+      ],
+      "check": 5
+    }
+  ],
+  "outro": "You have run the whole build cycle once: brief, build, test, one specific fix. In your own Muse, the same cycle builds your real first Space.",
+  "world": {
+    "library": [
+      {
+        "icon": "📅",
+        "title": "Volunteer dates",
+        "meta": "A page from the club"
+      }
+    ]
+  },
+  "instructions": "This is a practice build of the Pantry Planner, a Space that stores information. It cannot be published to a public link. Keep replies short and in character as Muse."
+}
+</script>
+</div>
+<div class="availatutor-lesson" data-lesson="{&quot;version&quot;:1,&quot;target&quot;:null,&quot;steps&quot;:[{&quot;say&quot;:&quot;A build starts with a brief, so that is where we start too. You will send the Pantry Planner brief from this chapter, hear Muse say it back, watch the first version arrive as a Space, and steer it with one specific fix.&quot;,&quot;action&quot;:&quot;script&quot;,&quot;args&quot;:&quot;pantry-planner-build&quot;},{&quot;say&quot;:&quot;Here is our path: send the brief, hear it said back, let Muse build, open the Space and test it, ask for one specific fix, then see the fixed version waiting in the Library.&quot;,&quot;action&quot;:&quot;goals&quot;,&quot;args&quot;:{}},{&quot;say&quot;:&quot;That message is the brief itself: what to build, that it stores information and why, who uses it and where, and what done means. Notice Muse does not build yet. It says the brief back in its own words, so a wrong turn gets caught while it is still just words.&quot;,&quot;action&quot;:&quot;do&quot;,&quot;args&quot;:{}},{&quot;say&quot;:&quot;You confirmed the brief, and Muse built the first version. That card in the chat is the build arriving: the Pantry Planner now exists as a Space. In your own Muse the same thing happens, a card you can open the moment the build finishes.&quot;,&quot;action&quot;:&quot;do&quot;,&quot;args&quot;:{}},{&quot;say&quot;:&quot;Now open it and look with your own eyes, the way a first time user would. Test it against done from the brief: picture adding an item and its count, spot what is running low, and imagine checking something off at the store.&quot;,&quot;action&quot;:&quot;do&quot;,&quot;args&quot;:{}},{&quot;say&quot;:&quot;Here is the steering skill in one line: the boxes are too small to tap, so the fix names exactly that. Specific feedback, one fix at a time, means you can tell whether the fix worked without wondering what else changed underneath you.&quot;,&quot;action&quot;:&quot;do&quot;,&quot;args&quot;:{}},{&quot;say&quot;:&quot;Same Space, now version 2, and your list survived the edit, because a Space that stores information keeps what it remembers. That is the difference this chapter keeps coming back to: a page shows things, and this kind keeps them.&quot;,&quot;action&quot;:&quot;do&quot;,&quot;args&quot;:{}},{&quot;say&quot;:&quot;And there it sits in your Library, ready whenever you are, next to everything else Muse keeps for you. You have run the whole cycle once now: brief, build, test, fix. The next section tests a build harder, and the one after that shares it.&quot;,&quot;action&quot;:&quot;do&quot;,&quot;args&quot;:{}}]}"></div>
+<p data-block-id="mhlooa" data-audio-id="mhlooa">Now build yours. If you are following the example, send the Pantry Planner brief in your side chat. If you are building your own idea, send your brief instead. Get a first version started before you read the next section if you can. It does not have to be perfect. It should work.</p>
+<h2 data-number="3.5" id="test-it-and-fix-it" data-block-id="0q2doh" data-audio-id="0q2doh"><span class="header-section-number">3.5</span> Test it and fix it</h2>
+<p data-block-id="pxaxh4" data-audio-id="pxaxh4">A build is not done when it exists. It is done when it does what the brief says. This is the second half of the cycle, and it deserves the same care as the first.</p>
+<p data-block-id="5j9avp" data-audio-id="5j9avp">Go back to your definition of done and test each part as a real user would. If you built the Pantry Planner, that means adding an item, saying how many are left, and checking it off at the store. Use your Space on your phone and on a computer if you can. Try something unexpected, such as leaving a field blank or turning your phone sideways.</p>
+<p data-block-id="ssou68" data-audio-id="ssou68">When you find a problem, describe it clearly: what you did, what you expected, and what happened.</p>
+<blockquote data-block-id="f0qh5x" data-audio-id="f0qh5x">
+<p>I added eggs to the Pantry Planner and left the number blank. It saved the item with no count, so I cannot tell whether I have twelve eggs or none. It should ask how many before it saves.</p>
+</blockquote>
+<p data-block-id="ccwof1" data-audio-id="ccwof1">That is much easier for your agent to act on than "it's broken." Ask for the fix, then test again. Around the cycle once more, until the tests pass.</p>
+<h2 data-number="3.6" id="share-your-space" data-block-id="9udmx8" data-audio-id="9udmx8"><span class="header-section-number">3.6</span> Share your Space</h2>
+<p data-block-id="tchk78" data-audio-id="tchk78">Sharing means other people can use what you built. How you share depends on which kind of Space it is.</p>
+<ul>
+<li data-block-id="laqz7q" data-audio-id="laqz7q"><strong>A page can be published to a public link that anyone can open.</strong> When your page matches the brief, ask Muse to publish it. Muse asks you to approve before anything is published, every time, including later updates to a link you already shared. A published page is a snapshot of how it looks at that moment. It does not keep updating itself, so after you change the Space, you publish again.</li>
+<li data-block-id="0efltb" data-audio-id="0efltb"><strong>A Space that stores information cannot be made public that way.</strong> It stays in your Library, yours to use. That is on purpose: what it remembers stays yours. To share one, show it to people in person, or share screenshots and the story of how you built it.</li>
+</ul>
+<p data-block-id="ozwkzu" data-audio-id="ozwkzu">Before you publish, take a moment to check what you are about to share. Make sure it has no private information in it, and make sure it says what it is.</p>
+
+<p data-skills="z2c" data-block-id="mi374e" data-audio-id="mi374e">Share your work with a few real people, such as a friend, a customer, or someone in the club. Send the link to a page, or show them your Space. Ask them to try it and tell you what confused them. Their feedback is your next brief. Fix one or two things, approve the new version, and share it again. Sharing is not a one-time event. It is the cycle, one more time around.</p>
+
+<p data-block-id="jdncof" data-audio-id="jdncof"><strong>Simulator: Share It and Publish Again.</strong> Share the link, read the feedback, and publish the one change it asked for.</p>
+<p data-block-id="8xzjm5-12" data-audio-id="8xzjm5-12"><strong>Follow along in your own Muse.</strong> Open the app and make the same taps on your phone as the lesson makes them on the practice phone, one step at a time.</p>
+<div id="simulator-club-page-share" class="simulator" data-setup="club-page-share" data-block-id="1f5hnr" data-audio-id="1f5hnr">
+<em>The interactive simulator appears here.</em>
+<script type="application/json" class="muse-setup">
+{
+  "id": "club-page-share",
+  "title": "Share It and Publish Again",
+  "checklist": [
+    "Open the Volunteer Dates page and check it",
+    "Open its Share sheet",
+    "Approve publishing it to a public link",
+    "Ask for the one change a reader wanted",
+    "Open the page again and see the bigger lines",
+    "Open the Share sheet and see it is out of date",
+    "Publish again and approve the new version"
+  ],
+  "intro": [
+    "This practice Space is a page, the club's Volunteer Dates. You will publish it to a link, hear what a reader says, fix one thing, and publish again. Nothing here is real.",
+    {
+      "card": {
+        "type": "space",
+        "id": "volunteer-dates",
+        "title": "Volunteer Dates",
+        "body": "The club page from the last section. Open it to check it before sharing."
+      }
+    }
+  ],
+  "steps": [
+    {
+      "space": "volunteer-dates",
+      "muse": [
+        "Here is the page, just as your club members will see it. The Saturdays, who is leading, and what each crew is doing. Give it one careful read before anyone else gets it."
+      ],
+      "check": 0
+    },
+    {
+      "share": "volunteer-dates",
+      "muse": [
+        "This is the Share sheet. Because this Space is a page, it can be published to a public link that anyone can open. Publishing always asks for your approval first, every time."
+      ],
+      "check": 1
+    },
+    {
+      "publish": "volunteer-dates",
+      "muse": [
+        "Published. That link now shows this version of the page, exactly as it looks right now. A published page is a snapshot: it does not change when the Space does."
+      ],
+      "check": 2
+    },
+    {
+      "user": "A club member read it on her phone and said the day and time lines are hard to read. Make those lines bigger.",
+      "muse": [
+        "One change, as asked: bigger day and time lines. The Space is updated, but remember, the link still shows the older snapshot until you publish again."
+      ],
+      "apply": {
+        "updateSpace": {
+          "id": "volunteer-dates",
+          "html": "<div style='font-family:system-ui;padding:14px;color:#0f172a'><h2 style='margin:0 0 4px;font-size:19px'>Volunteer Dates</h2><p style='margin:0 0 10px;color:#475569;font-size:13px'>Garden Club clean-up crew. Just show up; tools are provided.</p><div style='border-top:1px solid #e2e8f0;padding:10px 0'><div style='font-size:21px;font-weight:700'>Saturday, 9 AM</div><div>Park beds, led by Ana</div></div><div style='border-top:1px solid #e2e8f0;padding:10px 0'><div style='font-size:21px;font-weight:700'>Saturday, 9 AM</div><div>Tool shed, led by Marcus</div></div><div style='border-top:1px solid #e2e8f0;border-bottom:1px solid #e2e8f0;padding:10px 0'><div style='font-size:21px;font-weight:700'>Saturday, 10 AM</div><div>Flower beds, led by Priya</div></div></div>"
+        }
+      },
+      "check": 3
+    },
+    {
+      "space": "volunteer-dates",
+      "muse": [
+        "There is the page again, with the bigger day and time lines your reader asked for. The Space itself is new, but the public link still shows the first version. Open the Share sheet and see what it says."
+      ],
+      "check": 4
+    },
+    {
+      "share": "volunteer-dates",
+      "muse": [
+        "See the note on the sheet: the published link is out of date, because the Space changed after it was published. That note is your reminder that sharing the new version takes one more publish."
+      ],
+      "check": 5
+    },
+    {
+      "publish": "volunteer-dates",
+      "muse": [
+        "Approved and published again. The link now shows the new version, with the bigger lines your reader asked for. Same link, fresh snapshot."
+      ],
+      "check": 6
+    }
+  ],
+  "outro": "You have shared the way the cycle intends: publish, listen, fix one thing, publish again. A Space that stores information, like the Pantry Planner, cannot take a public link; you show it in person instead.",
+  "world": {
+    "library": [
+      {
+        "id": "volunteer-dates",
+        "icon": "📅",
+        "title": "Volunteer Dates",
+        "kind": "page",
+        "html": "<div style='font-family:system-ui;padding:14px;color:#0f172a'><h2 style='margin:0 0 4px;font-size:19px'>Volunteer Dates</h2><p style='margin:0 0 10px;color:#475569;font-size:13px'>Garden Club clean-up crew. Just show up; tools are provided.</p><div style='border-top:1px solid #e2e8f0;padding:8px 0'><div style='font-size:15px;font-weight:700'>Saturday, 9 AM</div><div>Park beds, led by Ana</div></div><div style='border-top:1px solid #e2e8f0;padding:8px 0'><div style='font-size:15px;font-weight:700'>Saturday, 9 AM</div><div>Tool shed, led by Marcus</div></div><div style='border-top:1px solid #e2e8f0;border-bottom:1px solid #e2e8f0;padding:8px 0'><div style='font-size:15px;font-weight:700'>Saturday, 10 AM</div><div>Flower beds, led by Priya</div></div></div>"
+      }
+    ]
+  },
+  "instructions": "This is a practice page called Volunteer Dates. It is a page, so it can be published to a public link, with approval each time. Keep replies short and in character as Muse."
+}
+</script>
+</div>
+<div class="availatutor-lesson" data-lesson="{&quot;version&quot;:1,&quot;target&quot;:null,&quot;steps&quot;:[{&quot;say&quot;:&quot;Sharing is part of the cycle, not the end of it. This time the practice Space is a page, the club's Volunteer Dates, and you will publish it to a link, take one reader's feedback, and publish the fix, approving every step yourself.&quot;,&quot;action&quot;:&quot;script&quot;,&quot;args&quot;:&quot;club-page-share&quot;},{&quot;say&quot;:&quot;Here is our path: open the page and check it, open the Share sheet, approve the publish, ask for the one change a reader wanted, open the page again, see the sheet say the link is out of date, and publish once more.&quot;,&quot;action&quot;:&quot;goals&quot;,&quot;args&quot;:{}},{&quot;say&quot;:&quot;First, open the page and read it the way a club member would. This checking habit matters more here than anywhere: once a link is out, anyone can open what it shows, so the last careful read happens before you share, not after.&quot;,&quot;action&quot;:&quot;do&quot;,&quot;args&quot;:{}},{&quot;say&quot;:&quot;The Share sheet is where sharing starts. Because this Space is a page, it can be published to a public link. Read what the sheet offers before you approve anything, the same way you read an approval card in the last chapter.&quot;,&quot;action&quot;:&quot;do&quot;,&quot;args&quot;:{}},{&quot;say&quot;:&quot;You approved, and it is published. That link shows this exact version, frozen as a snapshot. If you change the Space tomorrow, the link does not follow along, and that gap is exactly what the next steps are about.&quot;,&quot;action&quot;:&quot;do&quot;,&quot;args&quot;:{}},{&quot;say&quot;:&quot;A real reader tried it on her phone and asked for one thing: bigger day and time lines. So that is the one change you ask for, nothing else. Feedback from a real person is the next brief, and one change at a time keeps the cycle honest.&quot;,&quot;action&quot;:&quot;do&quot;,&quot;args&quot;:{}},{&quot;say&quot;:&quot;Now open the page again from its card and look at the fix with your own eyes. The bigger lines are right there in the Space, but remember, the public link is still showing the first version. That gap between the Space and its link is the whole point of this section.&quot;,&quot;action&quot;:&quot;do&quot;,&quot;args&quot;:{}},{&quot;say&quot;:&quot;Back at the Share sheet, it tells you plainly that the published link is out of date. I like this moment: the tool does not quietly update the link behind your back. It waits for you, because publishing is yours to approve.&quot;,&quot;action&quot;:&quot;do&quot;,&quot;args&quot;:{}},{&quot;say&quot;:&quot;Approved again, and the same link now shows the new version. That is the sharing rhythm: publish, listen, fix one thing, publish again. Remember the contrast, too: the Pantry Planner stores information, so it never gets a link like this, and you share it in person instead.&quot;,&quot;action&quot;:&quot;do&quot;,&quot;args&quot;:{}}]}"></div>
+<p data-block-id="mwqzeq" data-audio-id="mwqzeq">You have finished this chapter's project when you have shared what you built with at least one other person: a working link to your page, or your Space shown in person or through screenshots and your story. That is the shared Space you take away from this chapter.</p>
+<h2 data-number="3.7" id="your-learner-profile" data-block-id="yhf2fp" data-audio-id="yhf2fp"><span class="header-section-number">3.7</span> Your Learner Profile</h2>
+<p data-block-id="4s32b5" data-audio-id="4s32b5">Your learner profile now includes building in Spaces. It lists what you know: what a Space is and the difference between a page and a Space that stores information, how to choose something small to build, building in steps and testing against the brief, and sharing and improving from feedback. It also gains two rules: show a working version at each step and ask before publishing, and restate the outcome and what done means before starting a big job.</p>
+<p data-block-id="gwz64j" data-audio-id="gwz64j">Copy the updated profile from the learner profile panel and use it at the start of your next build in this side chat.</p>
+<div class="tip" data-block-id="qaaoqq" data-audio-id="qaaoqq">
+<blockquote>
+<p><strong>Beyond the exercises.</strong> The best way to get better at building is to build more. Ask Muse for a tiny tool you would use yourself this week, such as a checklist, a calculator or a tracker, and see how fast you can get from idea to a working Space.</p>
+</blockquote>
+</div>
+<h2 data-number="3.8" id="summary" data-block-id="wspp9y" data-audio-id="wspp9y"><span class="header-section-number">3.8</span> Summary</h2>
+<p data-block-id="pm9lo5" data-audio-id="pm9lo5">In this chapter you learned to build the way Muse works:</p>
+<ul>
+<li data-block-id="on0a5j" data-audio-id="on0a5j">A Space is what Muse builds and keeps for you in your Library: a page that shows content, or a Space that also stores information.</li>
+<li data-block-id="jk0l95" data-audio-id="jk0l95">You chose something small, inside what a Space can do, and wrote a brief: outcome, audience, and what done means.</li>
+<li data-block-id="8ucona" data-audio-id="8ucona">You built in a cycle: brief, build, test, fix, and around again, steering with specific feedback, one fix at a time.</li>
+<li data-block-id="r9wihi" data-audio-id="r9wihi">You tested against the brief, fixed what the tests found, and shared the result: a page published to a link, or a Space shown in person.</li>
+</ul>
+<p data-block-id="2v35ww" data-audio-id="2v35ww">You did not need to learn to code. You needed to decide clearly and check carefully. In the last chapter, you use the same skills for the everyday business of life.</p>
+<h2 data-number="3.9" id="skills-checklist" data-block-id="oim84u" data-audio-id="oim84u"><span class="header-section-number">3.9</span> Skills checklist</h2>
+<p data-block-id="hoet7e-3" data-audio-id="hoet7e-3">You have finished this chapter when you can do everything on this list:</p>
+<ul class="task-list">
+<li data-block-id="q7b8e4-2" data-audio-id="q7b8e4-2"><label><input type="checkbox">Started this chapter's side chat in Muse</label></li>
+<li data-block-id="esevq9" data-audio-id="esevq9"><label><input type="checkbox">Chose something small to build, or decided to build the Pantry Planner along with the chapter</label></li>
+<li data-block-id="d13e4j" data-audio-id="d13e4j"><label><input type="checkbox">Wrote a brief that says what your Space does, who it is for, and what done means</label></li>
+<li data-block-id="mehbuq" data-audio-id="mehbuq"><label><input type="checkbox">Heard Muse say your brief back and corrected it in your own words</label></li>
+<li data-block-id="mgkcaj" data-audio-id="mgkcaj"><label><input type="checkbox">Built the first version and opened it</label></li>
+<li data-block-id="9i1wqe" data-audio-id="9i1wqe"><label><input type="checkbox">Tested your Space against your brief and found what did not work</label></li>
+<li data-block-id="2khj87" data-audio-id="2khj87"><label><input type="checkbox">Fixed problems one at a time, with specific feedback, until your tests passed</label></li>
+<li data-block-id="bm4qxy" data-audio-id="bm4qxy"><label><input type="checkbox">Shared what you built: a page published to a working link, or a Space that stores information shown to someone in person</label></li>
+</ul>
+<div class="learner-profile-end"></div><script type="application/json" id="audio-manifest">[{"id":"334vda","src":"/audio/muse/334vda.mp3"},{"id":"52qh34","src":"/audio/muse/52qh34.mp3"},{"id":"hkbejt-2","src":"/audio/muse/hkbejt-2.mp3"},{"id":"ot3fwa","src":"/audio/muse/ot3fwa.mp3"},{"id":"meyisr","src":"/audio/muse/meyisr.mp3"},{"id":"5yh919","src":"/audio/muse/5yh919.mp3"},{"id":"21g1y7","src":"/audio/muse/21g1y7.mp3"},{"id":"7uy47n","src":"/audio/muse/7uy47n.mp3"},{"id":"5y3k6t","src":"/audio/muse/5y3k6t.mp3"},{"id":"5fqdmb","src":"/audio/muse/5fqdmb.mp3"},{"id":"rh2vz4","src":"/audio/muse/rh2vz4.mp3"},{"id":"am4bu5","src":"/audio/muse/am4bu5.mp3"},{"id":"9ugv44","src":"/audio/muse/9ugv44.mp3"},{"id":"9huc4j","src":"/audio/muse/9huc4j.mp3"},{"id":"14dubj","src":"/audio/muse/14dubj.mp3"},{"id":"0954wk","src":"/audio/muse/0954wk.mp3"},{"id":"g4umh0","src":"/audio/muse/g4umh0.mp3"},{"id":"44z2zu","src":"/audio/muse/44z2zu.mp3"},{"id":"v0mssd","src":"/audio/muse/v0mssd.mp3"},{"id":"fgin5f","src":"/audio/muse/fgin5f.mp3"},{"id":"w7am3a","src":"/audio/muse/w7am3a.mp3"},{"id":"qwgduj","src":"/audio/muse/qwgduj.mp3"},{"id":"uc2pib","src":"/audio/muse/uc2pib.mp3"},{"id":"imovlw","src":"/audio/muse/imovlw.mp3"},{"id":"yor3r0","src":"/audio/muse/yor3r0.mp3"},{"id":"6g97va","src":"/audio/muse/6g97va.mp3"},{"id":"e9rwsc","src":"/audio/muse/e9rwsc.mp3"},{"id":"gs5yvp","src":"/audio/muse/gs5yvp.mp3"},{"id":"z172nx","src":"/audio/muse/z172nx.mp3"},{"id":"zb45uv","src":"/audio/muse/zb45uv.mp3"},{"id":"gt0l8f","src":"/audio/muse/gt0l8f.mp3"},{"id":"97495d","src":"/audio/muse/97495d.mp3"},{"id":"ailjmo","src":"/audio/muse/ailjmo.mp3"},{"id":"lzb0ch","src":"/audio/muse/lzb0ch.mp3"},{"id":"0ocu4c","src":"/audio/muse/0ocu4c.mp3"},{"id":"xyu4o2","src":"/audio/muse/xyu4o2.mp3"},{"id":"kn0xbs","src":"/audio/muse/kn0xbs.mp3"},{"id":"vpc6u0","src":"/audio/muse/vpc6u0.mp3"},{"id":"cgbcuu","src":"/audio/muse/cgbcuu.mp3"},{"id":"pmotfm","src":"/audio/muse/pmotfm.mp3"},{"id":"wl8109","src":"/audio/muse/wl8109.mp3"},{"id":"ptwiq8","src":"/audio/muse/ptwiq8.mp3"},{"id":"cjkzhp","src":"/audio/muse/cjkzhp.mp3"},{"id":"eyz0vd","src":"/audio/muse/eyz0vd.mp3"},{"id":"8xzjm5-11","src":"/audio/muse/8xzjm5-11.mp3"},{"id":"3k54rp","src":"/audio/muse/3k54rp.mp3"},{"id":"mhlooa","src":"/audio/muse/mhlooa.mp3"},{"id":"0q2doh","src":"/audio/muse/0q2doh.mp3"},{"id":"pxaxh4","src":"/audio/muse/pxaxh4.mp3"},{"id":"5j9avp","src":"/audio/muse/5j9avp.mp3"},{"id":"ssou68","src":"/audio/muse/ssou68.mp3"},{"id":"f0qh5x","src":"/audio/muse/f0qh5x.mp3"},{"id":"ccwof1","src":"/audio/muse/ccwof1.mp3"},{"id":"9udmx8","src":"/audio/muse/9udmx8.mp3"},{"id":"tchk78","src":"/audio/muse/tchk78.mp3"},{"id":"laqz7q","src":"/audio/muse/laqz7q.mp3"},{"id":"0efltb","src":"/audio/muse/0efltb.mp3"},{"id":"ozwkzu","src":"/audio/muse/ozwkzu.mp3"},{"id":"mi374e","src":"/audio/muse/mi374e.mp3"},{"id":"jdncof","src":"/audio/muse/jdncof.mp3"},{"id":"8xzjm5-12","src":"/audio/muse/8xzjm5-12.mp3"},{"id":"1f5hnr","src":"/audio/muse/1f5hnr.mp3"},{"id":"mwqzeq","src":"/audio/muse/mwqzeq.mp3"},{"id":"yhf2fp","src":"/audio/muse/yhf2fp.mp3"},{"id":"4s32b5","src":"/audio/muse/4s32b5.mp3"},{"id":"gwz64j","src":"/audio/muse/gwz64j.mp3"},{"id":"qaaoqq","src":"/audio/muse/qaaoqq.mp3"},{"id":"wspp9y","src":"/audio/muse/wspp9y.mp3"},{"id":"pm9lo5","src":"/audio/muse/pm9lo5.mp3"},{"id":"on0a5j","src":"/audio/muse/on0a5j.mp3"},{"id":"jk0l95","src":"/audio/muse/jk0l95.mp3"},{"id":"8ucona","src":"/audio/muse/8ucona.mp3"},{"id":"r9wihi","src":"/audio/muse/r9wihi.mp3"},{"id":"2v35ww","src":"/audio/muse/2v35ww.mp3"},{"id":"oim84u","src":"/audio/muse/oim84u.mp3"},{"id":"hoet7e-3","src":"/audio/muse/hoet7e-3.mp3"},{"id":"q7b8e4-2","src":"/audio/muse/q7b8e4-2.mp3"},{"id":"esevq9","src":"/audio/muse/esevq9.mp3"},{"id":"d13e4j","src":"/audio/muse/d13e4j.mp3"},{"id":"mehbuq","src":"/audio/muse/mehbuq.mp3"},{"id":"mgkcaj","src":"/audio/muse/mgkcaj.mp3"},{"id":"9i1wqe","src":"/audio/muse/9i1wqe.mp3"},{"id":"2khj87","src":"/audio/muse/2khj87.mp3"},{"id":"bm4qxy","src":"/audio/muse/bm4qxy.mp3"}]</script></div>
+</div>
+</body>
+</html>

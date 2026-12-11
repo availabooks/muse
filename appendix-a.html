@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Hire Your First Agent</title>
+<!-- external libraries -->
+<script src="https://unpkg.com/turndown/dist/turndown.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/vanjs-org/van/public/van-1.6.1.nomodule.min.js" type="text/javascript"></script>
+<!-- font links -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet"/>
+<!-- button icon -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link rel="stylesheet" href="https://availabooks.org/dev/css.css"/>
+<script src="https://availabooks.org/dev/reader-store.js" defer></script>
+<script src="https://availabooks.org/dev/synced-storage.js" defer></script>
+<script src="https://availabooks.org/dev/notes-store.js" defer></script>
+<script src="https://availabooks.org/dev/save-status.js" defer></script>
+<script src="https://availabooks.org/dev/page-volume.js" defer></script>
+<script src="https://availabooks.org/dev/system.js" defer></script>
+<script src="https://availabooks.org/dev/muse-simulator.js" defer></script>
+<script src="https://availabooks.org/dev/audio-player.js" defer></script>
+<script src="https://availabooks.org/dev/tutor.js" defer></script>
+<script src="https://availabooks.org/dev/feedback.js" defer></script>
+<script src="https://availabooks.org/dev/learner-profile.js" defer></script>
+<script src="https://availabooks.org/dev/annotations-anchor.js" defer></script>
+<script src="https://availabooks.org/dev/annotations.js" defer></script>
+<script type="text/javascript">
+	// `|| location.origin` matters even though https://availabooks.org is
+	// usually "" (root-relative, see the <head> comment above): several
+	// frozen tools/system-files modules (assessment.js, sql.js) branch on
+	// `window.SYSTEM_FILES_BASE` being *truthy* to decide "are we
+	// Cloudflare-hosted at all" before building their own lazy-load URLs —
+	// an empty string would read as false and misroute them into decommissioned
+	// Blogger-JSONP code. This keeps the static tags above root-relative
+	// (fast, no extra hop) while still giving those modules a real,
+	// always-truthy origin to build their own dev-relative
+	// URLs from.
+	const SYSTEM_FILES_BASE = "https://availabooks.org" || location.origin
+	const SYSTEM_VERSION = "dev"
+	// Mirrored onto window so other system modules (sql.js, assessment.js,
+	// etc.) can still build SYSTEM_FILES_BASE/SYSTEM_VERSION-relative URLs
+	// for scripts they only decide to lazily load once the page is already
+	// running (e.g. sql-grader.js).
+	window.SYSTEM_FILES_BASE = SYSTEM_FILES_BASE
+	window.SYSTEM_VERSION = SYSTEM_VERSION
+
+    function loadCrossOrigin(src){
+        const script = document.createElement("script");
+        script.src = src
+        document.head.appendChild(script);
+    }
+
+    // Still needed: other frozen system modules (sql.js, websql.js,
+    // assessment.js) make their own independent Blogger JSONP calls with
+    // &callback=loadCode — this isn't dead code just because our own
+    // system.js/css.css loading stopped using it.
+    function loadCode(x){
+      injectJs(x.feed.entry[0].content.$t)
+    }
+
+    function injectJs(code){
+      const s = document.createElement(`script`)
+      s.replaceChildren(code)
+      document.head.appendChild(s)
+    }
+
+    function loadBook() {
+      // Unlike Blogger, this page's own origin serves book.json as a plain
+      // static JSON asset (see staticSite.js's buildBookJson) — no feed
+      // shape to unwrap, just fetch and hand it to initialize(). Relative
+      // (not root-relative) so it still resolves correctly when served
+      // under a path prefix (e.g. availabooks.org/js/).
+      fetch('book.json')
+        .then((response) => response.json())
+        .then((bookInfo) => initialize(bookInfo));
+    }
+  </script>
+<meta name="availabooks-clip-base" content="audio/">
+</head>
+<body>
+<div id="msg-galley"></div>
+<div class="index-boxnbt">
+<header class="entry-header" style="display:flex;align-items:center;justify-content:space-between;">
+<button type="button" class="material-symbols-outlined menu-button open-menu-button" onclick="showMenu()" aria-label="Contents and tools" aria-controls="menu" aria-expanded="false">menu</button>
+<h1 class="post-title entry-title" itemprop="headline"><span id='title'>Watch a Real Build</span></h1>
+<button type="button" class="material-symbols-outlined menu-button login-button" onclick="handleLogin()" title="Log in" aria-label="Log in" aria-expanded="false">person</button>
+</header>
+<div id="menu" role="dialog" aria-label="Contents and tools" hidden></div>
+<div class="post-body entry-content" data-pagefind-body><h1 data-pagefind-meta="title" data-block-id="ps6okw" data-audio-id="ps6okw">Appendix A: Watch a Real Build</h1><div class="learner-profile-start"></div><p data-block-id="hkbejt-4" data-audio-id="hkbejt-4"><a href="#skills-checklist">Jump down to the skills checklist</a></p>
+<p data-block-id="jw1gsx" data-audio-id="jw1gsx">The best way to learn how a build goes is to watch one. This one is real. The practice phones in this book were built with Muse, in one long chat, by Eli, the author. He wanted a simulator to use in place of videos, and he built it by talking to his agent the way you are about to talk to yours.</p>
+<p data-block-id="enftm1" data-audio-id="enftm1">The phone below replays that chat in a shortened form. Eli's lines and Muse's replies are trimmed from the real conversation, so it reads quickly. Press Play and watch it go. Pause at any point and tap around if you like, since the phone is yours to use.</p>
+<div class="term" data-block-id="bhb8av" data-audio-id="bhb8av">
+<blockquote>
+<p><strong>GitHub</strong>: A website where people store and share computer code. Near the end of this chat, Eli wants to save his finished code there.</p>
+</blockquote>
+</div>
+<p data-block-id="t3etim" data-audio-id="t3etim"><strong>Simulator: How the simulator was built.</strong> Watch a real build, from the first request to the finished code.</p>
+<p data-block-id="8xzjm5-13" data-audio-id="8xzjm5-13"><strong>Follow along in your own Muse.</strong> Open the app and make the same taps on your phone as the lesson makes them on the practice phone, one step at a time.</p>
+<div id="simulator-how-it-was-built" class="simulator" data-setup="first-five-minutes" data-block-id="wox7c2" data-audio-id="wox7c2">
+<p><em>The interactive simulator appears here. If it does not load, read the lessons below, which cover the same chat.</em></p>
+</div>
+<div class="availatutor-lesson" data-lesson="{&quot;version&quot;:1,&quot;target&quot;:null,&quot;steps&quot;:[{&quot;say&quot;:&quot;This is a shortened replay of the real chat. Eli did not write any code. He described what he wanted, looked at what came back, and corrected it.&quot;,&quot;action&quot;:&quot;script&quot;,&quot;args&quot;:[{&quot;user&quot;:&quot;I want to build a Muse simulator. Like a video, but interactive. Can you put together a plan with screenshots of how Muse works on the phone?&quot;,&quot;muse&quot;:[&quot;The plan is done. It describes a tappable copy of the Muse phone app that runs as one web page. The agent's replies are pre-written, the data is made up, no accounts are needed, and it takes about 20 to 30 minutes.&quot;,&quot;It also lists 27 Muse features, each marked as fully working, partly working, only shown, or left out, so we know what the practice phone will and will not do.&quot;]},{&quot;user&quot;:&quot;The goal is to use it instead of videos in the textbook. Each lesson gets a practice scenario that shows certain topics.&quot;,&quot;muse&quot;:&quot;That changes the shape of it in a good way. One shared phone for the whole book, and every lesson loads its own practice scenario. I updated the plan with ten scenarios matched to your chapters.&quot;},{&quot;user&quot;:&quot;The plan should be built for the phone screen. That makes it easy to fit a computer or a phone.&quot;,&quot;muse&quot;:&quot;Done. The replica copies the phone app at phone width. On a computer the same column sits centered, so nothing needs redesigning per device.&quot;},{&quot;user&quot;:&quot;Let's build it so it can drop onto any page with one line, and give it a light look and a dark look.&quot;,&quot;muse&quot;:&quot;Both are in the plan. One line will put a practice phone on any lesson page, and the light and dark looks are each fully designed.&quot;},{&quot;user&quot;:&quot;Can you give a crack at building this?&quot;,&quot;muse&quot;:[&quot;Built it, and it works. Six scenarios are ready, and I ran every one of them from start to finish on my own to test them.&quot;,&quot;Testing found two problems with timing, where taps landed while the agent was still typing. Both are fixed.&quot;]},{&quot;user&quot;:&quot;Messages and goals should be outside of the simulator itself, so they are not distracting from the real features.&quot;,&quot;muse&quot;:&quot;Done. The phone is now just the app. The instructions moved into a panel above it. I ran all six scenarios again and they still work.&quot;},{&quot;user&quot;:&quot;Here is a real screenshot of the main chat in dark mode. It could help you be more accurate about where things go. [screenshot attached]&quot;,&quot;muse&quot;:&quot;Comparing it side by side, I changed four things. Agent messages are plain text with no bubbles, the tabs are icons only, the top bar matches yours, and the message box is one rounded pill.&quot;},{&quot;user&quot;:&quot;Show one goal at a time with a drop down to see the rest. Put the message area under that. Then the your move area should say instructions and stand out more.&quot;,&quot;muse&quot;:&quot;Done. The goal row shows only the goal you are on, with a drop down for the full list. The block now says Instructions and has a colored edge so your eye lands on it.&quot;},{&quot;user&quot;:&quot;In free explore I should be able to open the sidebar and every view, even if some are not fully supported. Use a simple chat script so we can pretend to chat with a real agent, with a little fake delay.&quot;,&quot;muse&quot;:&quot;Free Explore is a playground now. The sidebar opens every view, the chat runs on a simple script, and every reply follows the same rhythm: an emoji reaction, a short answer, then a longer follow up.&quot;},{&quot;user&quot;:&quot;Support this real onboarding flow for sure. [pastes the real first conversation] We do not need the tips part. Just the initial onboarding.&quot;,&quot;muse&quot;:&quot;Supported, and kept to the size you said. It is a new practice scenario called Your First Run, with the greeting, the name picker and the Connect your apps card, and no tips series anywhere.&quot;},{&quot;user&quot;:&quot;Can you finish out the rest of the features we planned?&quot;,&quot;muse&quot;:&quot;Done. All ten scenarios are built and each was tested from start to finish, including four finished in this pass.&quot;},{&quot;user&quot;:&quot;Can you save this code to my GitHub account?&quot;,&quot;muse&quot;:&quot;Your GitHub connection cannot set up a new place to keep code, and when I tried, it refused. That is a hard limit, not something you skipped. If you create an empty one yourself, I can put the code in it.&quot;},{&quot;user&quot;:&quot;I do not really want to set that up now. Is there another way to get this code into my GitHub?&quot;,&quot;muse&quot;:&quot;Yes. Create a new, empty place for the code on github.com. Then say done, and I will put the code, the practice page and a short guide into it through the connection you already have.&quot;},{&quot;user&quot;:&quot;Here it is: the new place for the code.&quot;,&quot;muse&quot;:&quot;Your code is on GitHub. I checked it against my copy, so nothing was cut off or changed.&quot;}]},{&quot;say&quot;:&quot;Eli starts with the outcome and the reason, a simulator that replaces videos. He asks for a plan first. A plan is cheap to change, and finished code is not.&quot;,&quot;action&quot;:&quot;do&quot;,&quot;args&quot;:{}},{&quot;say&quot;:&quot;His second message adds the real purpose. Each lesson gets its own setup. Notice that Muse reshapes the whole plan around it.&quot;,&quot;action&quot;:&quot;do&quot;,&quot;args&quot;:{}},{&quot;say&quot;:&quot;Constraints arrive one at a time. Phone width first. Each one is a small, easy decision, and each one is checked before the next.&quot;,&quot;action&quot;:&quot;do&quot;,&quot;args&quot;:{}},{&quot;say&quot;:&quot;One line to add it to any page, a light look and a dark look. Four messages in, and the plan is clear enough to build from.&quot;,&quot;action&quot;:&quot;do&quot;,&quot;args&quot;:{}},{&quot;say&quot;:&quot;Only now does he ask for a first version, and he asks casually. Muse builds it, tests it and reports what it fixed. Eli reviews something real.&quot;,&quot;action&quot;:&quot;do&quot;,&quot;args&quot;:{}},{&quot;say&quot;:&quot;His first feedback is specific and gives a reason. Messages and goals do not belong inside the phone, because they distract from the real features.&quot;,&quot;action&quot;:&quot;do&quot;,&quot;args&quot;:{}},{&quot;say&quot;:&quot;Then he shows instead of describes. A real screenshot lets Muse correct details that words could never pin down.&quot;,&quot;action&quot;:&quot;do&quot;,&quot;args&quot;:{}},{&quot;say&quot;:&quot;More feedback, still small. Two or three changes in one message, each one clear enough to check by looking.&quot;,&quot;action&quot;:&quot;do&quot;,&quot;args&quot;:{}},{&quot;say&quot;:&quot;Now he adds features, one area at a time. A side menu, a chat script, a little fake delay. The rhythm is ask, look, adjust.&quot;,&quot;action&quot;:&quot;do&quot;,&quot;args&quot;:{}},{&quot;say&quot;:&quot;Eli pastes the real thing and then decides on purpose what to leave out. We do not need the tips. Deciding what to leave out is as important as deciding what to include.&quot;,&quot;action&quot;:&quot;do&quot;,&quot;args&quot;:{}},{&quot;say&quot;:&quot;With the plan proven, he tells Muse to finish the rest. This is the trust loop from Chapter 2. After enough good laps, he hands over a bigger job.&quot;,&quot;action&quot;:&quot;do&quot;,&quot;args&quot;:{}},{&quot;say&quot;:&quot;Here is the agent's limit. Muse cannot set up a new place to keep code, and it says so plainly, with the reason. A good agent tells you what it cannot do instead of pretending.&quot;,&quot;action&quot;:&quot;do&quot;,&quot;args&quot;:{}},{&quot;say&quot;:&quot;Eli decides not to set up the sign-in. He is allowed to say no, and he asks for another way. Muse finds one.&quot;,&quot;action&quot;:&quot;do&quot;,&quot;args&quot;:{}},{&quot;say&quot;:&quot;One step belongs only to Eli, creating the empty place for the code. He does it, and the agent takes it from there. Then Muse checks the result instead of just saying done.&quot;,&quot;action&quot;:&quot;do&quot;,&quot;args&quot;:{}}]}"></div>
+<p data-block-id="hrdh62" data-audio-id="hrdh62">Look at what Eli did and did not do. He never wrote code, and he never started with a long, perfect description. He worked in a loop: plan first, build in small steps, and check the work. Those three habits are written out in <a href="3.html#build-and-share-your-app" class="book-link">Chapter 3. Build and Share Your App</a>, where you use them on your own build.</p>
+<h2 id="skills-checklist" data-block-id="q9i8qa" data-audio-id="q9i8qa">Skills checklist</h2>
+<p data-block-id="ut0ss3" data-audio-id="ut0ss3">You have finished this appendix when you can do everything on this list:</p>
+<ul class="task-list">
+<li data-block-id="izuxf3" data-audio-id="izuxf3"><label><input type="checkbox">Watched the whole replay of the real build, from the first request to the finished code</label></li>
+<li data-block-id="cqamy4" data-audio-id="cqamy4"><label><input type="checkbox">Noticed the loop the author worked in: plan first, build in small steps, check the work</label></li>
+<li data-block-id="5qo6wy" data-audio-id="5qo6wy"><label><input type="checkbox">Spotted a moment where the author said no or changed direction, and what his agent did next</label></li>
+</ul>
+<div class="learner-profile-end"></div><script type="application/json" id="audio-manifest">[{"id":"ps6okw","src":"/audio/muse/ps6okw.mp3"},{"id":"hkbejt-4","src":"/audio/muse/hkbejt-4.mp3"},{"id":"jw1gsx","src":"/audio/muse/jw1gsx.mp3"},{"id":"enftm1","src":"/audio/muse/enftm1.mp3"},{"id":"bhb8av","src":"/audio/muse/bhb8av.mp3"},{"id":"t3etim","src":"/audio/muse/t3etim.mp3"},{"id":"8xzjm5-13","src":"/audio/muse/8xzjm5-13.mp3"},{"id":"wox7c2","src":"/audio/muse/wox7c2.mp3"},{"id":"hrdh62","src":"/audio/muse/hrdh62.mp3"},{"id":"q9i8qa","src":"/audio/muse/q9i8qa.mp3"},{"id":"ut0ss3","src":"/audio/muse/ut0ss3.mp3"},{"id":"izuxf3","src":"/audio/muse/izuxf3.mp3"},{"id":"cqamy4","src":"/audio/muse/cqamy4.mp3"},{"id":"5qo6wy","src":"/audio/muse/5qo6wy.mp3"}]</script></div>
+</div>
+</body>
+</html>
