@@ -31,6 +31,10 @@ The skills in this book apply to any AI agent. We practice them with Muse, Meta'
 A note for readers.
 :::
 
+::: {.note}
+> A note for readers.
+:::
+
 ::: {.caution}
 :::
 
