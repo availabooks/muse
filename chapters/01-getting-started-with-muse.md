@@ -472,12 +472,12 @@ Paste the copied profile into your main chat and ask: "Using what you know about
 
 You are set up with Muse. In this chapter you:
 
-- Signed the ship's articles and learned yer way around the five decks, arr.
-- Cut the rope on sharing yer chats to improve AI, lest yer words be plundered.
-- Learned how the simulator lessons work, like practicing yer swordplay on a dummy before a real duel.
-- Charted a course to a goal, written as the treasure ye seek, with a clear mark for when ye have dug it up.
-- Introduced yerself with an "About me" paragraph, nailed to the mast as a standing preference.
-- Copied yer first learner profile, so Muse knows where ye be on this voyage, matey.
+- Signed up and found your way around the five tabs.
+- Turned off sharing your chats to improve AI.
+- Learned how simulator lessons work.
+- Set a goal written as an outcome, with a definition of done.
+- Introduced yourself with an "About me" paragraph, saved as a standing preference.
+- Copied your first learner profile, so Muse knows where you are in the book.
 
 You have not handed your agent any real work yet. That starts in the next chapter, where you put Muse to work on the boring stuff.
 
@@ -486,14 +486,14 @@ You have not handed your agent any real work yet. That starts in the next chapte
 
 You have finished this chapter when you can do everything on this list:
 
-- [ ] Signed up for Muse and said hello in your main chat
-- [ ] Visited all five tabs: Chat, Feed, Ideas, Goals, and Library
-- [ ] Opened the status screen from your agent's picture and found Activity, Approvals, and Upcoming
-- [ ] Gave your agent a name
-- [ ] Turned off Help improve our AI models in Data controls
-- [ ] Set a goal written as an outcome, with what done means
-- [ ] Wrote your "About me and my goal" paragraph and saved it as a standing preference
-- [ ] Pasted your learner profile into a chat and asked for a first step toward your goal
+- [ ] Signed the ship's articles for Muse and hailed yer agent in the main chat, arr
+- [ ] Visited all five decks: Chat, Feed, Ideas, Goals, and Library
+- [ ] Opened the status screen from yer agent's portrait and found Activity, Approvals, and Upcoming in the hold
+- [ ] Gave yer agent a proper pirate name
+- [ ] Cut the rope on Help improve our AI models in Data controls, lest yer chats be plundered
+- [ ] Charted a goal as the treasure ye seek, with a clear mark for what done means
+- [ ] Wrote yer "About me and my goal" paragraph and nailed it to the mast as a standing preference
+- [ ] Pasted yer learner profile into a chat and asked for a first step toward yer treasure, matey
 
 1. First step
 2. Second step
