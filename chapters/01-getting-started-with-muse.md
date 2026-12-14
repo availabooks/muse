@@ -3,7 +3,7 @@ _$_import: muse-simulator
 ---
 
 ::: {.learning}
-Learning Objectives
+Learning Objectives!
 
 ::: {.objectives}
 1. Set up Muse and find your way around its main screens.
