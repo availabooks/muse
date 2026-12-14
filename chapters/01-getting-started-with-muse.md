@@ -34,9 +34,9 @@ A note for readers.
 ::: {.caution}
 ::: {.tip}
 A tip for readers.
-:::
 
 Something to be careful about.
+:::
 :::
 
 Here is the difference you should notice by the end.
