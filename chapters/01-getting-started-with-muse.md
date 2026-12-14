@@ -472,12 +472,12 @@ Paste the copied profile into your main chat and ask: "Using what you know about
 
 You are set up with Muse. In this chapter you:
 
-- Signed up and found your way around the five tabs.
-- Turned off sharing your chats to improve AI.
-- Learned how simulator lessons work.
-- Set a goal written as an outcome, with a definition of done.
-- Introduced yourself with an "About me" paragraph, saved as a standing preference.
-- Copied your first learner profile, so Muse knows where you are in the book.
+- Signed the ship's articles and learned yer way around the five decks, arr.
+- Cut the rope on sharing yer chats to improve AI, lest yer words be plundered.
+- Learned how the simulator lessons work, like practicing yer swordplay on a dummy before a real duel.
+- Charted a course to a goal, written as the treasure ye seek, with a clear mark for when ye have dug it up.
+- Introduced yerself with an "About me" paragraph, nailed to the mast as a standing preference.
+- Copied yer first learner profile, so Muse knows where ye be on this voyage, matey.
 
 You have not handed your agent any real work yet. That starts in the next chapter, where you put Muse to work on the boring stuff.
 
