@@ -69,7 +69,7 @@ Muse is not the only AI agent. Others include [Grok Bot](https://x.ai/bot) from 
 
 If you use a different agent, expect to translate the examples to its screens, and look for the same ideas under nearby names.
 
-#### Setting up Muse
+## Setting up Muse
 
 ::: {.q3e}
 Install Muse on your phone and sign in. You can also use Muse on the web at [muse.ai](https://muse.ai), or in the Mac app. Muse works like texting a friend: you talk to your agent in a chat, and the work it does shows up right in the conversation, such as documents it filled out, reminders it set, and follow-up questions it asks.
