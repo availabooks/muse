@@ -12,6 +12,8 @@ Learning Objectives
 4.  State a goal as an outcome, with what "done" means.
 5.  Save an "About me and my goal" paragraph as a standing preference in Muse.
 6.  Copy the learner profile and begin a Muse chat with it.
+
+![hi there](images/preview-hazard.png)
 :::
 :::
 
