@@ -78,12 +78,12 @@ Install Muse on your phone and sign in. You can also use Muse on the web at [mus
 Take a moment to look at the five tabs along the bottom of the screen. You will use all of them in this book.
 
 | Icon | Tab | What it is for |
-|---|---|---|
+|----|----|----|
 | ![Chat icon](images/tab-chat.svg) | Chat | Home base. Talk to your agent and see its work right in the conversation. |
 | ![Feed icon](images/tab-feed.svg) | Feed | Short posts your agent writes for you. |
 | ![Ideas icon](images/tab-ideas.svg) | Ideas | Things your agent offers to take on, waiting for your yes or no. |
 | ![Goals icon](images/tab-goals.svg) | Goals | What you are working toward, what your agent is tracking, and progress. |
-| ![Library icon](images/tab-library.svg) | Library | Documents and other things your agent made, collected in one place. |
+| ![Library icon](images/tab-library.svg) | Library  cc | Documents and other things your agent made, collected in one place. |
 
 ::: {.q3a}
 Tap your agent's picture to open the status screen, which shows what your agent has done (Activity), what is waiting for you (Approvals), and what is scheduled (Upcoming). Settings is there too, and it is Muse's own Settings, inside the app, not your phone's Settings app. Settings is where you manage Connectors (the apps you let Muse reach, such as email), Wallet (how Muse pays for things), the secure credentials store (a locked place for your passwords), Permissions (what Muse is allowed to do), Devices, and Data controls (your privacy choices).
