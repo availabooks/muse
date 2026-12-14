@@ -89,7 +89,6 @@ Install Muse on your phone and sign in. You can also use Muse on the web at [mus
 :::
 
 ::: {.caution}
-> Something to be careful about.
 :::
 
 Take a moment to look at the five tabs along the bottom of the screen. You will use all of them in this book.
