@@ -88,6 +88,10 @@ Install Muse on your phone and sign in. You can also use Muse on the web at [mus
 > **Token**: A small unit Muse uses to measure how much you use it. The more work you ask your agent to do, the more tokens it uses.
 :::
 
+::: {.caution}
+> Something to be careful about.
+:::
+
 Take a moment to look at the five tabs along the bottom of the screen. You will use all of them in this book.
 
 | Icon | Tab | What it is for |
