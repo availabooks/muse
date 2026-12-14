@@ -17,7 +17,7 @@ Learning Objectives
 
 Every chapter ends with a [skills checklist](#skills-checklist) of what you should know how to do. If you would rather learn by doing, jump down and work from the list.
 
-#### Welcome
+## Welcome
 
 Most people use AI like a search box. They type a question, read the answer, and start over the next time. That works for quick questions. It does not work for getting things done.
 
@@ -49,7 +49,7 @@ You will leave with five things to show for it:
 - one approved draft routine
 - one app you shared with other people
 
-#### How to use this book
+### How to use this book
 
 Three things run through this book.
 
