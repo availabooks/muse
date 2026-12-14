@@ -6,14 +6,14 @@ _$_import: muse-simulator
 Learning Objectives
 
 ::: {.objectives}
+![hi there](images/preview-hazard.png)
+
 1.  Set up Muse and find your way around its main screens.
 2.  Turn off Help improve our AI models so your chats are not used to improve AI at Meta.
 3.  *Use a simulator lesson and explain how it relates to the real Muse.*
 4.  State a goal as an outcome, with what "done" means.
 5.  Save an "About me and my goal" paragraph as a standing preference in Muse.
 6.  Copy the learner profile and begin a Muse chat with it.
-
-![hi there](images/preview-hazard.png)
 :::
 :::
 
