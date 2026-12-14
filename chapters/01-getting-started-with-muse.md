@@ -32,14 +32,15 @@ A note for readers.
 :::
 
 ::: {.caution}
+:::
+
+Here is the difference you should notice by the end.
+
 ::: {.tip}
 A tip for readers.
 
 Something to be careful about.
 :::
-:::
-
-Here is the difference you should notice by the end.
 
 **Before:** you ask one-off questions, you check your email and repeat boring tasks by hand, you either trust what the AI produces without checking, or never hand it anything, and you think building an app means learning to code first.
 
