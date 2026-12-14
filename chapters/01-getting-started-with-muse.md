@@ -27,6 +27,10 @@ This book is about the other way to use AI: hiring an agent. An agent is an AI t
 
 The skills in this book apply to any AI agent. We practice them with Muse, Meta's personal AI agent. You do not need any experience, and you do not need to know how to code.
 
+::: {.caution}
+Something to be careful about.
+:::
+
 Here is the difference you should notice by the end.
 
 **Before:** you ask one-off questions, you check your email and repeat boring tasks by hand, you either trust what the AI produces without checking, or never hand it anything, and you think building an app means learning to code first.
