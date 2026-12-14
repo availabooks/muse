@@ -483,3 +483,6 @@ You have finished this chapter when you can do everything on this list:
 - [ ] Set a goal written as an outcome, with what done means
 - [ ] Wrote your "About me and my goal" paragraph and saved it as a standing preference
 - [ ] Pasted your learner profile into a chat and asked for a first step toward your goal
+
+1. First step
+2. Second step
