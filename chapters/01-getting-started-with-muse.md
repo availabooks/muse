@@ -34,11 +34,11 @@ A note for readers.
 ::: {.caution}
 :::
 
+A tip for readers.
+
 Here is the difference you should notice by the end.
 
 ::: {.tip}
-A tip for readers.
-
 Something to be careful about.
 :::
 
