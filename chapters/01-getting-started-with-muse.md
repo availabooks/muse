@@ -259,7 +259,7 @@ When you finish, check that you can do these in the simulator, and then in your 
 - give your agent a name
 - open each of the five tabs and say what it is for
 
-## Set your goal
+### Set your goal
 
 A goal is the first real thing you will give your agent instructions about, so it is worth doing well.
 
