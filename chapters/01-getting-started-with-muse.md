@@ -7,6 +7,10 @@ Learning Objectives
 
 ::: {.objectives}
 ![hi there](images/preview-hazard.png)
+:::
+:::
+
+Every chapter ends with a [skills checklist](#skills-checklist) of what you should know how to do. If you would rather learn by doing, jump down and work from the list.
 
 1.  Set up Muse and find your way around its main screens.
 2.  Turn off Help improve our AI models so your chats are not used to improve AI at Meta.
@@ -14,10 +18,6 @@ Learning Objectives
 4.  State a goal as an outcome, with what "done" means.
 5.  Save an "About me and my goal" paragraph as a standing preference in Muse.
 6.  Copy the learner profile and begin a Muse chat with it.
-:::
-:::
-
-Every chapter ends with a [skills checklist](#skills-checklist) of what you should know how to do. If you would rather learn by doing, jump down and work from the list.
 
 ## Welcome
 
