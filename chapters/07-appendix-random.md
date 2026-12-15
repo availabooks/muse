@@ -2,11 +2,12 @@
 
 This appendix is called Random. It is a place for things that do not fit anywhere else in the book.
 
-## Three jokes
+## Four jokes
 
 1. Why did the agent bring a ladder to work? It heard the job had high expectations, and it wanted to check what "done" looked like from the top.
 2. Why do agents make terrible secret keepers? Because everything you tell them goes straight into a file called MEMORY.md.
 3. What did the approval card say to the agent? "Not so fast. The human gets the final word around here."
+4. Why did the agent schedule a daily watch? So it could check on the boring stuff while you were off doing the interesting stuff.
 
 <svg id="joke-ladder" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="A cartoon agent climbing a ladder toward a sign that says DONE, because the job had high expectations." style="width:100%;height:auto;display:block;">
 <rect x="0" y="0" width="640" height="360" fill="#FBF8F2"/>
