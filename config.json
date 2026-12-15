@@ -42,6 +42,12 @@
           "title": "How Muse Understands You",
           "filename": "appendix-b.html",
           "appendix": true
+        },
+        {
+          "id": "appendix-random",
+          "title": "Random",
+          "filename": "appendix-c.html",
+          "appendix": true
         }
       ]
     }
