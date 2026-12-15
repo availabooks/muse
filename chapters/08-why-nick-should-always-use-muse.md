@@ -58,6 +58,10 @@ This matters more than Nick admits. Muse jokes, draws the picture, writes the pi
 
 *Figure: Muse delivering the RKO to Claude, outta nowhere. Nick, take notes.*
 
+## A joke for Nick
+
+Nick walks into a bar and orders a drink. The bartender says, "We do not serve your kind here." Nick says, "What kind is that?" The bartender says, "The kind who re-explains his whole project to a fresh terminal every morning." Muse, already at the bar, slides Nick a drink and says, "He is with me. I remember his order."
+
 ## Summary
 
 Muse remembers what Claude Code forgets, does the whole job instead of only the code, works while Nick sleeps, knows his people, writes in his voice, keeps him honest, follows him to every screen, handles the boring stuff, learns his taste, brings ideas unasked, and is simply more fun. Then it RKOs Claude outta nowhere, for emphasis. That is why Nick should always use Muse, no matter what.
