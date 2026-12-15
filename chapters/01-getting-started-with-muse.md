@@ -6,12 +6,12 @@ _$_import: muse-simulator
 Learning Objectives
 
 ::: {.objectives}
-1.  Set up Muse and find your way around its main screens.
-2.  Turn off Help improve our AI models so your chats are not used to improve AI at Meta.
-3.  *Use a simulator lesson and explain how it relates to the real Muse.!!!*
-4.  State a goal as an outcome, with what "done" means.
-5.  Save an "About me and my goal" paragraph as a standing preference in Muse.
-6.  Copy the learner profile and begin a Muse chat with it.
+1.  Rig up Muse and learn yer way around its main decks, arr.
+2.  Cut the rope on Help improve our AI models, lest yer chats be plundered to improve AI at Meta.
+3.  Practice in a simulator lesson, like swordplay on a dummy, and say how it relates to the real Muse.
+4.  Chart yer goal as the treasure ye seek, with a clear mark for what "done" means.
+5.  Stow an "About me and my goal" paragraph in Muse as a standing preference, nailed to the mast.
+6.  Copy the learner profile and set sail on a Muse chat with it, matey.
 :::
 :::
 
