@@ -51,6 +51,54 @@ This appendix is called Random. It is a place for things that do not fit anywher
 </g>
 </svg>
 
+<svg id="joke-memory" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="A cartoon agent writing a secret into a big file labeled MEMORY.md, because agents are terrible secret keepers." style="width:100%;height:auto;display:block;">
+<rect x="0" y="0" width="640" height="360" fill="#FBF8F2"/>
+<rect x="0" y="318" width="640" height="42" fill="#E8DFC8"/>
+<line x1="0" y1="318" x2="640" y2="318" stroke="#1B2A4A" stroke-width="3"/>
+<g>
+<path d="M392 52 L528 52 L576 100 L576 318 L392 318 Z" fill="#FFFFFF" stroke="#1B2A4A" stroke-width="3"/>
+<path d="M528 52 L528 100 L576 100" fill="#F3C98B" stroke="#1B2A4A" stroke-width="3"/>
+<text x="484" y="92" text-anchor="middle" font-family="Verdana,sans-serif" font-size="19" font-weight="bold" fill="#C2662D">MEMORY.md</text>
+<g stroke="#5D6575" stroke-width="4" stroke-linecap="round">
+<line x1="416" y1="126" x2="552" y2="126"/>
+<line x1="416" y1="152" x2="552" y2="152"/>
+<line x1="416" y1="178" x2="510" y2="178"/>
+</g>
+<text x="416" y="222" font-family="Georgia,serif" font-size="17" font-style="italic" fill="#1B2A4A">the secret:</text>
+<text x="416" y="250" font-family="Georgia,serif" font-size="17" font-style="italic" fill="#1B2A4A">"he hides snacks</text>
+<text x="416" y="274" font-family="Georgia,serif" font-size="17" font-style="italic" fill="#1B2A4A">in his desk"</text>
+</g>
+<g>
+<circle cx="318" cy="168" r="26" fill="#FFFFFF" stroke="#1B2A4A" stroke-width="3"/>
+<circle cx="309" cy="164" r="3.5" fill="#1B2A4A"/>
+<circle cx="327" cy="164" r="3.5" fill="#1B2A4A"/>
+<path d="M308 180 Q318 188 328 180" fill="none" stroke="#1B2A4A" stroke-width="3" stroke-linecap="round"/>
+<line x1="318" y1="142" x2="318" y2="128" stroke="#1B2A4A" stroke-width="3"/>
+<circle cx="318" cy="123" r="5" fill="#C2662D"/>
+<rect x="292" y="194" width="52" height="58" rx="12" fill="#1B2A4A"/>
+<text x="318" y="230" text-anchor="middle" font-family="Verdana,sans-serif" font-size="15" fill="#FFFFFF">AI</text>
+<line x1="340" y1="206" x2="396" y2="196" stroke="#1B2A4A" stroke-width="8" stroke-linecap="round"/>
+<g transform="rotate(35 402 192)">
+<rect x="396" y="168" width="9" height="40" fill="#F3C98B" stroke="#C2662D" stroke-width="2"/>
+<path d="M396 208 L400.5 222 L405 208 Z" fill="#1B2A4A"/>
+</g>
+<line x1="296" y1="208" x2="266" y2="240" stroke="#1B2A4A" stroke-width="8" stroke-linecap="round"/>
+<line x1="306" y1="252" x2="298" y2="292" stroke="#1B2A4A" stroke-width="9" stroke-linecap="round"/>
+<line x1="330" y1="252" x2="340" y2="292" stroke="#1B2A4A" stroke-width="9" stroke-linecap="round"/>
+</g>
+<g>
+<rect x="196" y="84" width="118" height="40" rx="18" fill="#FFFFFF" stroke="#5D6575" stroke-width="2.5"/>
+<path d="M262 124 L286 146 L244 124 Z" fill="#FFFFFF" stroke="#5D6575" stroke-width="2.5"/>
+<text x="255" y="110" text-anchor="middle" font-family="Georgia,serif" font-size="16" font-style="italic" fill="#1B2A4A">psst... secret!</text>
+</g>
+<g font-family="Georgia,serif" fill="#1B2A4A">
+<text x="36" y="170" font-size="21" font-weight="bold">Why do agents make</text>
+<text x="36" y="198" font-size="21" font-weight="bold">terrible secret keepers?</text>
+<text x="36" y="234" font-size="16">Everything you tell them goes</text>
+<text x="36" y="256" font-size="16">straight into MEMORY.md.</text>
+</g>
+</svg>
+
 ## Summary
 
 Random things live here.
