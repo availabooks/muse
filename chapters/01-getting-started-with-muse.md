@@ -145,7 +145,7 @@ The phone below is a practice copy of Muse. Press Play and it walks the five tab
   say: "And here we are, back in Chat, with the status screen open over it. Activity shows what your agent has done, Approvals shows what is waiting for you, and Upcoming shows what is scheduled. Settings lives here too. That is the whole map: five tabs, plus this screen. Now open your own Muse and take the same tour there."
 :::
 
-Now do it in your own Muse. Open it and tap through each tab, then tap your agent's picture and take a look at the status screen.
+No**w do it in your own Muse.** Open it and tap through each tab, then tap your agent's picture and take a look at the status screen.
 
 ## What to know about privacy
 
