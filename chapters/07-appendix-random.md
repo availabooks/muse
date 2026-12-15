@@ -100,6 +100,17 @@ This appendix is called Random. It is a place for things that do not fit anywher
 </g>
 </svg>
 
+## A typical agent to-do list
+
+- [ ] Check the inbox and flag anything urgent
+- [ ] Draft replies and wait for approval before sending
+- [ ] Watch for price drops, replies, and deadlines
+- [ ] Keep the calendar straight and warn about collisions
+- [ ] Research options and bring back the short list
+- [ ] Fill out the form, book the thing, track the package
+- [ ] Write down what it learned, so tomorrow starts smarter
+- [ ] Report back what got done, and what is still waiting
+
 ## Summary
 
 Random things live here.
