@@ -100,6 +100,51 @@ This appendix is called Random. It is a place for things that do not fit anywher
 </g>
 </svg>
 
+<svg id="joke-approval" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="A cartoon agent reaching for a big SEND button while an approval card holds up a stop hand, because the human gets the final word." style="width:100%;height:auto;display:block;">
+<rect x="0" y="0" width="640" height="360" fill="#FBF8F2"/>
+<rect x="0" y="318" width="640" height="42" fill="#E8DFC8"/>
+<line x1="0" y1="318" x2="640" y2="318" stroke="#1B2A4A" stroke-width="3"/>
+<g>
+<rect x="430" y="56" width="164" height="206" rx="16" fill="#FFFFFF" stroke="#1B2A4A" stroke-width="3"/>
+<text x="512" y="92" text-anchor="middle" font-family="Verdana,sans-serif" font-size="15" font-weight="bold" fill="#C2662D">APPROVAL</text>
+<g stroke="#5D6575" stroke-width="4" stroke-linecap="round">
+<line x1="452" y1="114" x2="572" y2="114"/>
+<line x1="452" y1="136" x2="540" y2="136"/>
+</g>
+<rect x="452" y="216" width="56" height="30" rx="15" fill="#2E7D4F"/>
+<text x="480" y="236" text-anchor="middle" font-family="Verdana,sans-serif" font-size="13" fill="#FFFFFF">Yes</text>
+<rect x="518" y="216" width="56" height="30" rx="15" fill="#FFFFFF" stroke="#5D6575" stroke-width="2"/>
+<text x="546" y="236" text-anchor="middle" font-family="Verdana,sans-serif" font-size="13" fill="#1B2A4A">No</text>
+<circle cx="512" cy="176" r="24" fill="#F3C98B" stroke="#C2662D" stroke-width="3"/>
+<g stroke="#C2662D" stroke-width="4" stroke-linecap="round">
+<line x1="500" y1="162" x2="500" y2="146"/>
+<line x1="512" y1="160" x2="512" y2="142"/>
+<line x1="524" y1="162" x2="524" y2="146"/>
+</g>
+</g>
+<g>
+<circle cx="330" cy="176" r="26" fill="#FFFFFF" stroke="#1B2A4A" stroke-width="3"/>
+<circle cx="321" cy="172" r="3.5" fill="#1B2A4A"/>
+<circle cx="339" cy="172" r="3.5" fill="#1B2A4A"/>
+<path d="M320 188 Q330 196 340 188" fill="none" stroke="#1B2A4A" stroke-width="3" stroke-linecap="round"/>
+<line x1="330" y1="150" x2="330" y2="136" stroke="#1B2A4A" stroke-width="3"/>
+<circle cx="330" cy="131" r="5" fill="#C2662D"/>
+<rect x="304" y="202" width="52" height="58" rx="12" fill="#1B2A4A"/>
+<text x="330" y="238" text-anchor="middle" font-family="Verdana,sans-serif" font-size="15" fill="#FFFFFF">AI</text>
+<line x1="352" y1="214" x2="404" y2="196" stroke="#1B2A4A" stroke-width="8" stroke-linecap="round"/>
+<line x1="308" y1="216" x2="278" y2="248" stroke="#1B2A4A" stroke-width="8" stroke-linecap="round"/>
+<line x1="318" y1="260" x2="310" y2="300" stroke="#1B2A4A" stroke-width="9" stroke-linecap="round"/>
+<line x1="342" y1="260" x2="352" y2="300" stroke="#1B2A4A" stroke-width="9" stroke-linecap="round"/>
+</g>
+<g font-family="Georgia,serif" fill="#1B2A4A">
+<text x="36" y="150" font-size="21" font-weight="bold">What did the approval</text>
+<text x="36" y="178" font-size="21" font-weight="bold">card say to the agent?</text>
+<text x="36" y="216" font-size="16">"Not so fast. The human</text>
+<text x="36" y="238" font-size="16">gets the final word</text>
+<text x="36" y="260" font-size="16">around here."</text>
+</g>
+</svg>
+
 ## A typical agent to-do list
 
 - [ ] Check the inbox and flag anything urgent
