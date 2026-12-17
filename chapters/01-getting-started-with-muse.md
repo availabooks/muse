@@ -1,5 +1,5 @@
 ---
-_$_import: muse-simulator
+_$_import: muse-simulator, a-quiz
 ---
 
 ::: {.learning}
@@ -16,6 +16,13 @@ Learning Objectives
 :::
 
 Every chapter ends with a [skills checklist](#skills-checklist) of what you should know how to do. If you would rather learn by doing, jump down and work from the list.
+
+```a-quiz {randomize="true"}
+1. What score do you need to pass?
+a) 60%
+*b) 75%
+> You need 75% to pass.
+```
 
 ## Welcome !!!!
 
