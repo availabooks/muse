@@ -15,9 +15,9 @@ Learning Objectives
 :::
 :::
 
-## Welcome !!!!
-
 Every chapter ends with a [skills checklist](#skills-checklist) of what you should know how to do. If you would rather learn by doing, jump down and work from the list.
+
+## Welcome !!!!
 
 Most people use AI like a search box. They type a question, read the answer, and start over the next time. That works for quick questions. It does not work for getting things done.
 
