@@ -17,8 +17,6 @@ Learning Objectives
 
 Every chapter ends with a [skills checklist](#skills-checklist) of what you should know how to do. If you would rather learn by doing, jump down and work from the list.
 
-## Welcome !!!!
-
 Most people use AI like a search box. They type a question, read the answer, and start over the next time. That works for quick questions. It does not work for getting things done.
 
 This book is about the other way to use AI: hiring an agent. An agent is an AI that can act, not just answer. It can check your email, fill out a form, shop on a website, or build a small app, and it can keep working on a goal over days and weeks. Like any new hire, it does its best work when you tell it clearly what you want, check what it does, and teach it how you like things done.
