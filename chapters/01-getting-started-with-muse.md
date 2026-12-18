@@ -24,10 +24,6 @@ Every chapter ends with a [skills checklist](#skills-checklist) of what you shou
   say: "Press Run. The greeting appears under the editor."
 :::
 
-```{.spreadsheet}
-{"sheetName": "Members", "rows": 16, "columns": 8, "data": [{"range": "A1:B2", "values": [["First Name", "Hours"], ["Maya", 24]]}], "formats": [{"range": "A1:B1", "fontWeight": "bold"}]}
-```
-
 ## Welcome !!!!
 
 Most people use AI like a search box. They type a question, read the answer, and start over the next time. That works for quick questions. It does not work for getting things done.
