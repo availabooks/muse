@@ -34,8 +34,6 @@ The skills in this book apply to any AI agent. We practice them with Muse, Meta'
 
 Here is the difference you should notice by the end.
 
-**Before:** you ask one-off questions, you check your email and repeat boring tasks by hand, you either trust what the AI produces without checking, or never hand it anything, and you think building an app means learning to code first.
-
 **After:** you give an agent clear instructions that say what you want and how you will know it is done, you work toward a real goal over several weeks, you have a daily check running, you hand off shopping and website work and approve the important steps, you review a draft before anything is sent, and you build and share a small app with a working link.
 
 You will leave with five things to show for it:
