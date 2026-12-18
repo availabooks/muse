@@ -17,6 +17,13 @@ Learning Objectives
 
 Every chapter ends with a [skills checklist](#skills-checklist) of what you should know how to do. If you would rather learn by doing, jump down and work from the list.
 
+```a-quiz {randomize="true"}
+1. What score do you need to pass?
+a) 60%
+*b) 75%
+> You need 75% to pass.
+```
+
 ::: {.tutor}
 - type: { text: "console.log(\"Hello from JavaScript\")" }
   say: "Let's start with one statement."
