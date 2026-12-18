@@ -17,11 +17,6 @@ Learning Objectives
 
 Every chapter ends with a [skills checklist](#skills-checklist) of what you should know how to do. If you would rather learn by doing, jump down and work from the list.
 
-```sql {.websql .data-art}
-SELECT name
-FROM   museum;
-```
-
 ::: {.tutor}
 - type: { text: "console.log(\"Hello from JavaScript\")" }
   say: "Let's start with one statement."
