@@ -19,7 +19,7 @@ Every chapter ends with a [skills checklist](#skills-checklist) of what you shou
 
 ```a-quiz {randomize="true"}
 1. What score do you need to pass?
-a) 60%
+a) 80%
 *b) 75%
 > You need 75% to pass.
 ```
