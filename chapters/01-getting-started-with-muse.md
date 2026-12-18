@@ -21,7 +21,7 @@ Every chapter ends with a [skills checklist](#skills-checklist) of what you shou
 1. What score do you need to pass?
 a) 60%
 *b) 75%
-c) 99%
+c) 100%
 > You need 75% to pass.
 ```
 
