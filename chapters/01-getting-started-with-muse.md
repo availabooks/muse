@@ -1,5 +1,5 @@
 ---
-_$_import: muse-simulator, a-quiz, websql, monaco, appsscript, andy, recap
+_$_import: muse-simulator, a-quiz, websql, monaco, appsscript, andy, recap, interview
 ---
 
 ::: {.learning}
@@ -16,6 +16,9 @@ Learning Objectives
 :::
 
 Every chapter ends with a [skills checklist](#skills-checklist) of what you should know how to do. If you would rather learn by doing, jump down and work from the list.
+
+::: {.interview #napkin-deal}
+:::
 
 ::: {.tutor}
 - type: { text: "console.log(\"Hello from JavaScript\")" }
