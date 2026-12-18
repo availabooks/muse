@@ -496,9 +496,3 @@ You have finished this chapter when you can do everything on this list:
 ```{.spreadsheet}
 {"sheetName": "Members", "rows": 16, "columns": 8, "data": [{"range": "A1:B2", "values": [["First Name", "Hours"], ["Maya", 24]]}], "formats": [{"range": "A1:B1", "fontWeight": "bold"}]}
 ```
-
-::: {.recap #offer-and-acceptance-recap scope="section" questions="5"}
-::: focus
-Make sure they can tell an offer from an invitation to negotiate.
-:::
-:::
