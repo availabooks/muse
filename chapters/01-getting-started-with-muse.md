@@ -17,6 +17,10 @@ Learning Objectives
 
 Every chapter ends with a [skills checklist](#skills-checklist) of what you should know how to do. If you would rather learn by doing, jump down and work from the list.
 
+```{.spreadsheet}
+{"sheetName": "Members", "rows": 16, "columns": 8, "data": [{"range": "A1:B2", "values": [["First Name", "Hours"], ["Maya", 24]]}], "formats": [{"range": "A1:B1", "fontWeight": "bold"}]}
+```
+
 ::: {.tutor}
 - type: { text: "console.log(\"Hello from JavaScript\")" }
   say: "Let's start with one statement."
