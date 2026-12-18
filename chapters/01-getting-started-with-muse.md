@@ -1,5 +1,5 @@
 ---
-_$_import: muse-simulator, a-quiz, websql, monaco, appsscript
+_$_import: muse-simulator, a-quiz, websql, monaco, appsscript, andy
 ---
 
 ::: {.learning}
@@ -23,6 +23,13 @@ a) 60%
 *b) 75%
 > You need 75% to pass.
 ```
+
+::: {.circuit-lab height="800"}
+title: Doorbell Demo Lab
+passMessage: Pass
+wires:
+  - { from: buttonFront.sig, to: chime.front, color: red }
+:::
 
 ::: {.tutor}
 - type: { text: "console.log(\"Hello from JavaScript\")" }
