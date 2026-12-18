@@ -1,5 +1,5 @@
 ---
-_$_import: muse-simulator, a-quiz, websql
+_$_import: muse-simulator, a-quiz, websql, monaco, appsscript
 ---
 
 ::: {.learning}
@@ -495,3 +495,7 @@ You have finished this chapter when you can do everything on this list:
 - [ ] Set a goal written as an outcome, with what done means
 - [ ] Wrote your "About me and my goal" paragraph and saved it as a standing preference
 - [ ] Pasted your learner profile into a chat and asked for a first step toward your goal
+
+```{.spreadsheet}
+{"sheetName": "Members", "rows": 16, "columns": 8, "data": [{"range": "A1:B2", "values": [["First Name", "Hours"], ["Maya", 24]]}], "formats": [{"range": "A1:B1", "fontWeight": "bold"}]}
+```
