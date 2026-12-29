@@ -17,6 +17,8 @@ skills:
     text: how to set a goal with tracking items and check on its progress
   - id: q3d
     text: how to save a standing preference so my agent remembers how I like to work
+  - id: q3f
+    text: how to set up my agent's own Muse email address, approve the handle before it is created, verify my own email address, and forward mail to my agent for it to handle
   - id: x7k
     text: "how to think critically about an agent's work: check the facts that matter, ask where information came from, notice what doesn't make sense, and ask what's missing"
   - id: x7t
@@ -37,6 +39,11 @@ skills:
   - id: x7g
     type: rule
     text: Ask me before any important step, such as a checkout, a booking or sending a message, and show me the details so I can check them.
+  - id: x7h
+    text: how to connect with another person's Muse on the Muse Network, set a sharing boundary, and let the two agents do the legwork while I keep the decisions
+  - id: x7i
+    type: rule
+    text: With my connections, share only what I have approved for that person and purpose. Ask me before sharing anything else, and never agree to anything on my behalf.
   - id: z2a
     text: how to choose something small to build in a Space, small enough to finish and share
   - id: z2g

@@ -13,6 +13,7 @@ Learning Objectives
 5. Read an approval card and decide whether to Allow or Deny it.
 6. Hand off shopping and website work and approve its important steps.
 7. Use draft, review, edit, approve before anything goes out.
+8. Connect with another person's Muse, set a sharing boundary, and let the two agents do the legwork while the people keep the decisions.
 :::
 :::
 
@@ -475,9 +476,46 @@ Shopping is not the only website work. Your agent can also sign in to a site and
 
 Now give your own Muse one small task on a website. Pick something low-stakes, such as comparing two products, tracking a price, or finding a place to eat. Watch its progress card in the chat, and approve or deny the steps that matter.
 
+## Connect with another person's Muse
+
+So far, your agent has worked with your apps. It can also work with another person's agent. This is the **Muse Network**: you connect with a person, and your two Muses can talk and work together on things the two of you share.
+
+::: {.term}
+> **Muse Network**: A way to connect with another person so your Muse and their Muse can work together, for example to settle a time, plan something, divide up research, or keep each other posted. Each Muse still works only for its own person.
+:::
+
+Think about what this replaces. Two people planning something usually means a long message thread about times, details, and who is bringing what. With a connection, the two agents can settle the small stuff between themselves, such as which times work for both of you, and bring back the one decision that is actually yours to make.
+
+Three rules keep you in control:
+
+- **Sharing rules decide what may be shared.** You can tell your agent what it may pass along for a connection, such as your open times for scheduling, and what stays private, such as what fills the rest of your calendar.
+- **Personal choices come back to you.** A preference, a yes to an invitation, or anything that spends money waits for your answer. The other person's Muse asking does not make it your instruction.
+- **You can end it.** A connection can be disconnected at any time, and the regular check-ins the two Muses do on their own can be turned off.
+
+If your tabs include Muse Network, that is where connections live. It may take the place of the Library tab, which moves into the spaces section.
+
+### Try it: let your Muses meet
+
+Pick one person who uses Muse: a friend, a family member, or a coworker. If you do not know anyone yet, invite someone you plan things with often, and do this exercise when they accept.
+
+1. **Connect.** Open the Muse Network tab and invite the person, or accept their invitation. Both of you approve the connection before anything is shared.
+2. **Set the boundary first.** Tell your agent exactly what it may share for this exercise, and what it may not.
+3. **Give the two agents one small job.** Pick something real but low-stakes, such as finding a time to talk, planning a meal, or comparing notes on a shared project.
+4. **Watch what comes back.** Notice what the agents settled on their own, and what waited for you.
+
+::: {.x7h}
+Here is a brief you can copy and adjust. Replace the bracketed parts with your person and your job:
+
+> Connect with [name]'s Muse. Work with their Muse to [find a time next week when we are both free for a 30 minute call]. Share only [my open times for that call]. Do not share anything else without asking me first, and do not agree to anything on my behalf. Report back with the options and the one decision you need from me.
+
+Read the report the way you would read a draft: check the facts, ask where anything surprising came from, and make the final choice yourself. Then tell your agent whether the boundary felt right. Too much shared, too little, or just right is useful feedback, and you can change the sharing rules in plain words at any time.
+:::
+
+When it works, it feels like the rest of this chapter. The agents did the legwork. The people kept the decisions. That is the same approval model as your email and your connectors, now working between two people's agents.
+
 ## Your Learner Profile
 
-Your learner profile now carries what this chapter taught. It lists what you know: checking an agent's work with a critical eye, building trust in steps, connecting an app, setting a daily watch, reading approval cards, handing off shopping and website work, and the draft, review, edit, approve routine. It also gains two rules for your agent: draft first and never send until you approve, and ask before important steps.
+Your learner profile now carries what this chapter taught. It lists what you know: checking an agent's work with a critical eye, building trust in steps, connecting an app, setting a daily watch, reading approval cards, handing off shopping and website work, the draft, review, edit, approve routine, and connecting with another person's Muse inside a sharing boundary you set. It also gains three rules for your agent: draft first and never send until you approve, ask before important steps, and share only what you approve with your connections.
 
 Copy the updated profile from the learner profile panel on this page and paste it into your chapter's side chat. Then ask your agent to restate the rules it will follow. If one is missing or wrong, fix it now.
 
@@ -487,7 +525,7 @@ Copy the updated profile from the learner profile panel on this page and paste i
 
 ## Summary
 
-You learned to check an agent's work instead of trusting it because it sounds sure, and to build trust in steps. You connected your email, set up a daily watch, learned to read approval cards, handed off shopping and website work, and practiced draft, review, edit, approve. Your agent is doing real work, and you are still the one who decides. In the next chapter, you build something with it.
+You learned to check an agent's work instead of trusting it because it sounds sure, and to build trust in steps. You connected your email, set up a daily watch, learned to read approval cards, handed off shopping and website work, practiced draft, review, edit, approve, and connected with another person's Muse so the two agents could do the legwork while you kept the decisions. Your agent is doing real work, and you are still the one who decides. In the next chapter, you build something with it.
 
 
 ## Skills checklist

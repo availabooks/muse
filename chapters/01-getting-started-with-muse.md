@@ -7,11 +7,12 @@ Learning Objectives
 
 ::: {.objectives}
 1. Set up Muse and find your way around its main screens.
-2. Turn off Help improve our AI models so your chats are not used to improve AI at Meta.
-3. Use a simulator lesson and explain how it relates to the real Muse.
-4. State a goal as an outcome, with what "done" means.
-5. Save an "About me and my goal" paragraph as a standing preference in Muse.
-6. Copy the learner profile and begin a Muse chat with it.
+2. Set up your agent's own Muse email address and verify your own email address.
+3. Turn off Help improve our AI models so your chats are not used to improve AI at Meta.
+4. Use a simulator lesson and explain how it relates to the real Muse.
+5. State a goal as an outcome, with what "done" means.
+6. Save an "About me and my goal" paragraph as a standing preference in Muse.
+7. Copy the learner profile and begin a Muse chat with it.
 :::
 :::
 
@@ -31,9 +32,9 @@ Here is the difference you should notice by the end.
 
 **After:** you give an agent clear instructions that say what you want and how you will know it is done, you work toward a real goal over several weeks, you have a daily check running, you hand off shopping and website work and approve the important steps, you review a draft before anything is sent, and you build and share a small app with a working link.
 
-You will leave with five things to show for it:
+You will leave with six things to show for it:
 
-- Muse set up and working for you
+- Muse set up and working for you, with an email address of its own
 - a completed goal
 - one daily check that runs on its own (we call it a daily watch)
 - one approved draft routine
@@ -81,7 +82,7 @@ Take a moment to look at the five tabs along the bottom of the screen. You will 
 | ![Feed icon](images/tab-feed.svg) | Feed | Short posts your agent writes for you. |
 | ![Ideas icon](images/tab-ideas.svg) | Ideas | Things your agent offers to take on, waiting for your yes or no. |
 | ![Goals icon](images/tab-goals.svg) | Goals | What you are working toward, what your agent is tracking, and progress. |
-| ![Library icon](images/tab-library.svg) | Library | Documents and other things your agent made, collected in one place. |
+| ![Library icon](images/tab-library.svg) | Library | Documents and other things your agent made, collected in one place. If you see a Muse Network tab instead, Library has moved into the spaces section. Chapter 2 explains Muse Network. |
 
 ::: {.q3a}
 Tap your agent's picture to open the status screen, which shows what your agent has done (Activity), what is waiting for you (Approvals), and what is scheduled (Upcoming). Settings is there too, and it is Muse's own Settings, inside the app, not your phone's Settings app. Settings is where you manage Connectors (the apps you let Muse reach, such as email), Wallet (how Muse pays for things), the secure credentials store (a locked place for your passwords), Permissions (what Muse is allowed to do), Devices, and Data controls (your privacy choices).
@@ -201,6 +202,32 @@ You can also create **side chats**. A side chat is a second, separate conversati
 In this book, the running examples live in side chats. This chapter's setup happens in your main chat. Starting with Chapter 2, **create a new side chat for each chapter you work on.** Name it after the chapter, for example "Chapter 2: Automate the Boring Stuff". Keep that chapter's exercises in it. That keeps the chapter's work together and out of your everyday chat, and you can look back at a chapter's work whenever you like.
 
 Your main chat stays yours. Use it for your real, everyday requests. The end of this chapter says more about why that matters.
+
+## Give your agent its own email address
+
+Your agent can have an email address of its own. This is called **Muse Mail**, and it is separate from your own inbox. People can email your agent directly, you can forward things to it, and mail it sends is clearly from your agent, on your behalf. Your inbox stays yours.
+
+::: {.term}
+> **Muse Mail**: Your agent's own mailbox, at an address ending in muse.ai. It is not your email account, and setting it up does not give your agent access to your inbox. Connecting your own email comes in Chapter 2.
+:::
+
+A few reasons this is worth doing early:
+
+- **A front door for jobs.** Forward a receipt, a booking, or a long thread to your agent and ask it to handle the next step.
+- **A clear line about who is acting.** Mail from your agent says it is from your agent. Nobody has to guess whether you wrote it yourself.
+- **An escape hatch.** If a website or email service will not work with an agent in your account, your agent can still receive and send mail from its own address, with your approval.
+
+::: {.q3f}
+Set it up from your main chat. Send your agent this message:
+
+> Set up your Muse email address. Propose a handle based on your name and show me the full address before creating it. After I approve, create it and help me verify my own email address.
+
+Your agent will propose an address, such as your agent's name at muse.ai. The part before the @ is called the handle. It can use lowercase letters, numbers, and hyphens. Choose one you will still like in a year, because the address cannot be changed later. The display name, the name people see next to the address, can be changed.
+
+When the address looks right, approve it and let your agent create the mailbox. Then verify your own email address. Your agent will point you to Muse Mail settings, where you enter a code sent to your own inbox. Verifying tells your agent that mail from that address is really from you, so it can treat your emailed instructions as yours. Mail from anyone else is treated with more care, and instructions quoted inside a forwarded email do not become your instructions unless you say so.
+:::
+
+Now test it. Forward one real email to your agent's new address, then ask in chat: "What did I just forward you, and does it need anything from me?" Read the answer and check it against the email you sent. That small loop, forward, ask, check, is the whole skill. Replies from your agent's address still wait for your approval before anything sends, the same rule you will practice in Chapter 2.
 
 ## How the simulator lessons work
 
@@ -449,7 +476,7 @@ This book keeps a **learner profile** for you. It is a short message you give to
 > **Learner profile**: A short note that tells Muse what you have learned and how you like to work. You paste it into a chat so Muse knows where you are in this book.
 :::
 
-Use the learner profile panel on this page to copy the profile as it stands now. It says you are a beginner who is just starting out, and it lists what you know so far. In this chapter, you learned your way around Muse, how to turn off sharing your chats to improve AI, how to give instructions that name an outcome and a definition of done, how to set a goal, and how to save a standing preference.
+Use the learner profile panel on this page to copy the profile as it stands now. It says you are a beginner who is just starting out, and it lists what you know so far. In this chapter, you learned your way around Muse, how to set up your agent's own Muse email address, how to turn off sharing your chats to improve AI, how to give instructions that name an outcome and a definition of done, how to set a goal, and how to save a standing preference.
 
 The profile and your "About me" paragraph do different jobs. The profile is the same for every reader and covers agent skills and rules. Your paragraph is personal and lives in Muse, where it is saved as a standing preference.
 
@@ -460,6 +487,7 @@ Paste the copied profile into your main chat and ask: "Using what you know about
 You are set up with Muse. In this chapter you:
 
 - Signed up and found your way around the five tabs.
+- Set up your agent's own Muse email address and verified your own email address.
 - Turned off sharing your chats to improve AI.
 - Learned how simulator lessons work.
 - Set a goal written as an outcome, with a definition of done.
