@@ -492,6 +492,10 @@ Three rules keep you in control:
 - **Personal choices come back to you.** A preference, a yes to an invitation, or anything that spends money waits for your answer. The other person's Muse asking does not make it your instruction.
 - **You can end it.** A connection can be disconnected at any time, and the regular check-ins the two Muses do on their own can be turned off.
 
+::: {.x7i}
+Save the boundary as a standing rule, so you do not have to repeat it: with your connections, your agent shares only what you have approved for that person and purpose, asks before sharing anything else, and never agrees to anything on your behalf.
+:::
+
 If your tabs include Muse Network, that is where connections live. It may take the place of the Library tab, which moves into the spaces section.
 
 ### Try it: let your Muses meet
