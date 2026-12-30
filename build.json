@@ -1,0 +1,17 @@
+{
+  "build": "2.0.0",
+  "converter": "remark",
+  "builtAt": "2026-12-30T16:18:23.197Z",
+  "slug": "muse",
+  "target": "availabooks",
+  "repository": "availabooks/muse",
+  "commit": "42ae5ec2084a5084dc7df397ba3ae397f383c259",
+  "catalog": {
+    "title": "Hire Your First Agent",
+    "authors": [
+      "Elijah Allen",
+      "Muse AI"
+    ],
+    "chapters": 6
+  }
+}
